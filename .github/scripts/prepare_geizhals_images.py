@@ -44,7 +44,7 @@ def prepare(item, folder):
             'source_sha256':item['source_sha256'],'matches_local_output':hashlib.sha256(saved).hexdigest()==item['output_sha256']}
 
 
-for manifest_path in sorted(Path('geizhals/asus').glob('*/source_images.json')):
+for manifest_path in sorted(Path('geizhals').glob('*/*/source_images.json')):
     folder=manifest_path.parent
     if (folder/'image_manifest.json').exists(): continue
     source=json.loads(manifest_path.read_text(encoding='utf-8'))
