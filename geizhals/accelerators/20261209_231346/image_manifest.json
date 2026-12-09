@@ -1,0 +1,2986 @@
+{
+  "images": [
+    {
+      "key": "850f6434f9d93fa7",
+      "repository_path": "geizhals/accelerators/20261209_231346/850f6434f9d93fa7_1254.jpg",
+      "sha256": "c40082a0e4df6d6dd48ef9065ef1218beba830c8497b756ed1e9b7190d94bce7",
+      "git_sha": "c9697d094904fb7a4ebd59c3b2d368e3157bc03e",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        368
+      ],
+      "content_size": [
+        1254,
+        659
+      ],
+      "offset": [
+        0,
+        297
+      ],
+      "source_sha256": "5a50df1835c27c05b797e5aa38cc8d16cc6499b2fd5f6f4d3ea3ea1702043c6c",
+      "matches_local_output": true
+    },
+    {
+      "key": "de266b3d95dd1616",
+      "repository_path": "geizhals/accelerators/20261209_231346/de266b3d95dd1616_1254.jpg",
+      "sha256": "c371a1f98026a8b9948695ddd950a0816c139acf146b587f8c181e5fd69ebded",
+      "git_sha": "f10bde3323c258c5388ddb4632d2eaaf648063fb",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        433
+      ],
+      "content_size": [
+        1254,
+        776
+      ],
+      "offset": [
+        0,
+        239
+      ],
+      "source_sha256": "0f44ae158fe7b7e9c47ea40536410d2b8b49fcfa656e9a13321c0b23c89904e2",
+      "matches_local_output": true
+    },
+    {
+      "key": "6aebdd0fd71d85c1",
+      "repository_path": "geizhals/accelerators/20261209_231346/6aebdd0fd71d85c1_1254.jpg",
+      "sha256": "8a306d9f3110d29bd9a8697b1ea3192c81ede93b3eea295e0b68c5930ce9c9bc",
+      "git_sha": "297a11a38bd8701eb3ce8ebeef9a81c970fa220c",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        564
+      ],
+      "content_size": [
+        1254,
+        1010
+      ],
+      "offset": [
+        0,
+        122
+      ],
+      "source_sha256": "624201a99abcc0114c899f769d3ccaed81a44d2d94d5e41aa038f2ad7ee3c31a",
+      "matches_local_output": true
+    },
+    {
+      "key": "d76c53ade892911e",
+      "repository_path": "geizhals/accelerators/20261209_231346/d76c53ade892911e_1254.jpg",
+      "sha256": "9464e604b01a7fce400ff88eb31c52104b0248eb9b22b00a98c04fcd3e2f1b4d",
+      "git_sha": "55e9e228f06bf78cd28d8b815deb2130ef9bf773",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        573
+      ],
+      "content_size": [
+        1254,
+        1026
+      ],
+      "offset": [
+        0,
+        114
+      ],
+      "source_sha256": "99d246b84ae696b61f5a365e3176ac72a99611e9d4698eb9026d9ce5fd3d1ada",
+      "matches_local_output": true
+    },
+    {
+      "key": "4e3246d955d89746",
+      "repository_path": "geizhals/accelerators/20261209_231346/4e3246d955d89746_1254.jpg",
+      "sha256": "dc2fb400caaa53a0d002d1957950d2bb38defcddc80ab5ebc2da47bd64bc36bf",
+      "git_sha": "5bffe9e206436e88f2baa99e412a5f942335d089",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        467
+      ],
+      "content_size": [
+        1254,
+        837
+      ],
+      "offset": [
+        0,
+        208
+      ],
+      "source_sha256": "c7f642b0edb0095ac3d1c5919b36294acb938c743aa600fe92aa6a5017bbc241",
+      "matches_local_output": true
+    },
+    {
+      "key": "a71e0388f1672e35",
+      "repository_path": "geizhals/accelerators/20261209_231346/a71e0388f1672e35_1254.jpg",
+      "sha256": "f00f5ec7628d1a23e08b86af70ab1ee3f852437c91b9422c9b1293127cafea50",
+      "git_sha": "f8cdda8f172abbfd806be4aa21dd992d7cfa9c51",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        535
+      ],
+      "content_size": [
+        1254,
+        958
+      ],
+      "offset": [
+        0,
+        148
+      ],
+      "source_sha256": "4cb64347c7c1eec825eccd43c3086bff80593fa902337ea9529badfc01df40ee",
+      "matches_local_output": true
+    },
+    {
+      "key": "6d89b80ff1a5b60e",
+      "repository_path": "geizhals/accelerators/20261209_231346/6d89b80ff1a5b60e_1254.jpg",
+      "sha256": "f79df7496ca6e516b0e1d9da245ff4f66763ba52db62c4beff003bf8e617cb71",
+      "git_sha": "2ed19b48a309c076df58647515e0186b5968aeab",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        485
+      ],
+      "content_size": [
+        1254,
+        869
+      ],
+      "offset": [
+        0,
+        192
+      ],
+      "source_sha256": "057239301e2ce3bc8eed661332a9cef58a3326cb7aa940f1f3b20f5f4a7359bf",
+      "matches_local_output": true
+    },
+    {
+      "key": "d86df2322e5eb9ef",
+      "repository_path": "geizhals/accelerators/20261209_231346/d86df2322e5eb9ef_1254.jpg",
+      "sha256": "ff4a014a37cfedc6e09ae9facca6f750a1dd8e7c6540fbcff2efb1e6cad48fbf",
+      "git_sha": "e82c9e64b13436d19fb9d93461ba4093495f1f64",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        607,
+        700
+      ],
+      "content_size": [
+        1087,
+        1254
+      ],
+      "offset": [
+        83,
+        0
+      ],
+      "source_sha256": "136375c5686f980bb62a35ab91321ff5f2d414abaa024c9995e711b0564dd5f7",
+      "matches_local_output": true
+    },
+    {
+      "key": "e268245eaa63e48f",
+      "repository_path": "geizhals/accelerators/20261209_231346/e268245eaa63e48f_1254.jpg",
+      "sha256": "2af0524c63bf4636d53a97b430c51469aab657d2fa318f0b96f6796374e67c42",
+      "git_sha": "35c24de2243920d504a78190186238746c88b111",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        663,
+        700
+      ],
+      "content_size": [
+        1188,
+        1254
+      ],
+      "offset": [
+        33,
+        0
+      ],
+      "source_sha256": "e2ed3f350e4ef19c3edbb552fcd36da1f6cd20279dd9d8b971e0c8fe476c4461",
+      "matches_local_output": true
+    },
+    {
+      "key": "06e8700869b9b2aa",
+      "repository_path": "geizhals/accelerators/20261209_231346/06e8700869b9b2aa_1254.jpg",
+      "sha256": "636975ce72abd492398aa9b27ad16f7d98d5e39f6ed0afb16d1e749e40aefd8c",
+      "git_sha": "a4d2e51c8c3c8c4d1412b14f487f12bc3e987702",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        588
+      ],
+      "content_size": [
+        1254,
+        1053
+      ],
+      "offset": [
+        0,
+        100
+      ],
+      "source_sha256": "f1c1b84ecfb02fd7ae562fb189079fcd5a1dd519278b6a9173d8629b8c0790a6",
+      "matches_local_output": true
+    },
+    {
+      "key": "4bbaa875313de4a8",
+      "repository_path": "geizhals/accelerators/20261209_231346/4bbaa875313de4a8_1254.jpg",
+      "sha256": "7897670b4f809eb91374fb67be44dfb939c490b820fba77e282f1d19aa0cf002",
+      "git_sha": "4bc1f1ada218fc01f349823c7b1d7efdcf42bcd3",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        692
+      ],
+      "content_size": [
+        1254,
+        1240
+      ],
+      "offset": [
+        0,
+        7
+      ],
+      "source_sha256": "ac8a58fb2ae153086ae2a6b23d50e12e8ce5094e86710a22037cfc1482d51e44",
+      "matches_local_output": true
+    },
+    {
+      "key": "20a43cd20bead7ca",
+      "repository_path": "geizhals/accelerators/20261209_231346/20a43cd20bead7ca_1254.jpg",
+      "sha256": "c0e2255f4ae5953b71eb35fbf0f29e4a5d707ed3eb63d22962dfd1ea070a7e30",
+      "git_sha": "b26ccbfd90058fffe6f0968dc99d66bc6ef55eea",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        672,
+        698
+      ],
+      "content_size": [
+        1207,
+        1254
+      ],
+      "offset": [
+        23,
+        0
+      ],
+      "source_sha256": "8a86fb22b57f34e060cc89668de977417790d0db93be3d9307e54895d146e24b",
+      "matches_local_output": true
+    },
+    {
+      "key": "fe12f516dcf1b1f1",
+      "repository_path": "geizhals/accelerators/20261209_231346/fe12f516dcf1b1f1_1254.jpg",
+      "sha256": "15162cf179804049ff9787aa99ad33aa5f3c01698adcfef596dcbae18d89dc16",
+      "git_sha": "7416b28b18710ab9fc1ff2cdd2a860e1854cbddc",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        317
+      ],
+      "content_size": [
+        1254,
+        568
+      ],
+      "offset": [
+        0,
+        343
+      ],
+      "source_sha256": "8c84b161768da72655f2112a2ae000732e7cec4aa3fc249a53613800b76e7d6d",
+      "matches_local_output": true
+    },
+    {
+      "key": "5a04f3eb51d788e2",
+      "repository_path": "geizhals/accelerators/20261209_231346/5a04f3eb51d788e2_1254.jpg",
+      "sha256": "b265ffae88c591b6e9f4b12fcba14c5df442f4ffd89e5607c380f82cfdeb70ea",
+      "git_sha": "bbd5a733922ffc5892bde94e0c33b95c1735f90d",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        593,
+        266
+      ],
+      "content_size": [
+        1254,
+        563
+      ],
+      "offset": [
+        0,
+        345
+      ],
+      "source_sha256": "0ef35ecffcb605030bab56fe101e3fa8d841b08fe34e87100ace321820cf1306",
+      "matches_local_output": true
+    },
+    {
+      "key": "2f66eed451a8b0c7",
+      "repository_path": "geizhals/accelerators/20261209_231346/2f66eed451a8b0c7_1254.jpg",
+      "sha256": "45178d2d5eaa30120817e4e10bfc42d15359eb50d22284542f1350ebbaf5b5bd",
+      "git_sha": "38970e28dcc5f57acb6b3609578cb6b39ead275e",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        492
+      ],
+      "content_size": [
+        1254,
+        881
+      ],
+      "offset": [
+        0,
+        186
+      ],
+      "source_sha256": "df7bf1222b19284f74d0cfb57d4e98499df7c599fb5567fd744eaad6a4ab8642",
+      "matches_local_output": true
+    },
+    {
+      "key": "197777dfb8265a3e",
+      "repository_path": "geizhals/accelerators/20261209_231346/197777dfb8265a3e_1254.jpg",
+      "sha256": "b745f76d00782793fd1cfd3300fc1f195183d026a136d39aac43794b92f704d5",
+      "git_sha": "34780940467da83b27b19199e6693cafa7576573",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        666,
+        344
+      ],
+      "content_size": [
+        1254,
+        648
+      ],
+      "offset": [
+        0,
+        303
+      ],
+      "source_sha256": "f757d651db2251ded73e6440b5111bcaa02c1e4b109c8b2b7103d6426a464293",
+      "matches_local_output": true
+    },
+    {
+      "key": "c5057b179e4756df",
+      "repository_path": "geizhals/accelerators/20261209_231346/c5057b179e4756df_1254.jpg",
+      "sha256": "6ef7fa41881250345abe479fff0aba7a62e7c37d0952cfd8903f0d31486dd4d7",
+      "git_sha": "1a03768233d3d6a5c4bcc3e11d5a923f9029e22d",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        687,
+        311
+      ],
+      "content_size": [
+        1254,
+        568
+      ],
+      "offset": [
+        0,
+        343
+      ],
+      "source_sha256": "01952d12f2461acf343cb93ffd440fc0082d0a37596736d737ada4af4189ac2b",
+      "matches_local_output": true
+    },
+    {
+      "key": "7a5382200660aeb2",
+      "repository_path": "geizhals/accelerators/20261209_231346/7a5382200660aeb2_1254.jpg",
+      "sha256": "cfb7cd3cd031245d0371cfb25917b8c1768e8d911e2dcaa15ed3a9de4be5201a",
+      "git_sha": "5ab33bc101eaacd63301a7834d50afd5ffe4a882",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        601,
+        612
+      ],
+      "content_size": [
+        1231,
+        1254
+      ],
+      "offset": [
+        11,
+        0
+      ],
+      "source_sha256": "a2746835e68c168f638b1aeeed8888216e321cf0486dd5aad849c27eecc5162a",
+      "matches_local_output": true
+    },
+    {
+      "key": "b6f0b94fa51767fa",
+      "repository_path": "geizhals/accelerators/20261209_231346/b6f0b94fa51767fa_1254.jpg",
+      "sha256": "c67921f840f0ee60ce6b0f442696406218ef20cfd1e0716c096f0443b7a5175d",
+      "git_sha": "b2a827258ce621d2e17d3bd2c674a585600da9ae",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        166
+      ],
+      "content_size": [
+        1254,
+        297
+      ],
+      "offset": [
+        0,
+        478
+      ],
+      "source_sha256": "33a41eb1e31224a02d5cec28f154ce522fca27fa4e848cae6cf0eb92a63690ab",
+      "matches_local_output": true
+    },
+    {
+      "key": "8ff3c598b7d7655b",
+      "repository_path": "geizhals/accelerators/20261209_231346/8ff3c598b7d7655b_1254.jpg",
+      "sha256": "2d9ee3c854284dbc9e8206ec6da6ec346cb0c4bd53a5039da379f92747fec25b",
+      "git_sha": "b11ca5aab309704a999d1e0716c1fabd7894d122",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        394
+      ],
+      "content_size": [
+        1254,
+        706
+      ],
+      "offset": [
+        0,
+        274
+      ],
+      "source_sha256": "aafcde7f9b9c547c97ec30480102afe8b780458d577773f10f7a12c6282351c8",
+      "matches_local_output": true
+    },
+    {
+      "key": "f1a59db0d02d9fd4",
+      "repository_path": "geizhals/accelerators/20261209_231346/f1a59db0d02d9fd4_1254.jpg",
+      "sha256": "e7bf34f40d8cef22741ee0c7277b79482fa315957dc935e5e0cd490e2e91ec2b",
+      "git_sha": "c01bead02d6498f5266558e1023be2ef3d03acc3",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        652
+      ],
+      "content_size": [
+        1254,
+        1168
+      ],
+      "offset": [
+        0,
+        43
+      ],
+      "source_sha256": "8c886bb2064676ceb9c5d8c9e5aed81107f4016120f0a68c98763420031604df",
+      "matches_local_output": true
+    },
+    {
+      "key": "945363f85e1e7ce2",
+      "repository_path": "geizhals/accelerators/20261209_231346/945363f85e1e7ce2_1254.jpg",
+      "sha256": "fd874524f7e62ead2dd62322cb536a66949624ce53ab2e9bce4813e7ab951da0",
+      "git_sha": "c80c8f6a8547d9f0ded1261a44c4970fb78d45cd",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        540,
+        506
+      ],
+      "content_size": [
+        1254,
+        1175
+      ],
+      "offset": [
+        0,
+        39
+      ],
+      "source_sha256": "0fa9562f7a38df9b5e379124899352b0fa27bf8c6fb8fe7a69d4ef1162b23b1b",
+      "matches_local_output": true
+    },
+    {
+      "key": "4fc431292af47065",
+      "repository_path": "geizhals/accelerators/20261209_231346/4fc431292af47065_1254.jpg",
+      "sha256": "077843cedee5952531304669b91ebb7bd138fbd963ad4f4ddb2e0606ca75b761",
+      "git_sha": "40e59ffe8ffb5030631d020ba70302758be214e1",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        577,
+        494
+      ],
+      "content_size": [
+        1254,
+        1074
+      ],
+      "offset": [
+        0,
+        90
+      ],
+      "source_sha256": "5e90ca4393c085d34d00a55c6b30ebc9627d83163ffae23f55b8f87ff488df88",
+      "matches_local_output": true
+    },
+    {
+      "key": "bd06cadbea5f8f95",
+      "repository_path": "geizhals/accelerators/20261209_231346/bd06cadbea5f8f95_1254.jpg",
+      "sha256": "123c1a82f821f4cb6754474a1542c2b58cf6116dd5033e8463a08f3f290e91b6",
+      "git_sha": "fe68aa838f93e393b58ece480be8b0ed332a3112",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        675,
+        400
+      ],
+      "content_size": [
+        1254,
+        743
+      ],
+      "offset": [
+        0,
+        255
+      ],
+      "source_sha256": "7fc0a0c28a9ab78c6e0db2ce747d0f6027ef0234c5c98bb82be9fd732001adbe",
+      "matches_local_output": true
+    },
+    {
+      "key": "5f811be989b6c6ad",
+      "repository_path": "geizhals/accelerators/20261209_231346/5f811be989b6c6ad_1254.jpg",
+      "sha256": "9011a9793cf32a0ca2cc440567b91d80fca96a047037a657ba2b58311728f366",
+      "git_sha": "d4f32d79653d1b970f53fb2642786906430390a7",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        393
+      ],
+      "content_size": [
+        1254,
+        704
+      ],
+      "offset": [
+        0,
+        275
+      ],
+      "source_sha256": "b0b2a173789598cde9329797c87a41143faa87799cad4e2f7083c7f7dc111865",
+      "matches_local_output": true
+    },
+    {
+      "key": "166d80802df5a077",
+      "repository_path": "geizhals/accelerators/20261209_231346/166d80802df5a077_1254.jpg",
+      "sha256": "6b7631d200d9636c2f292d0661d9408e1749dd67cfdb782e881e0bf40e0dabdf",
+      "git_sha": "dc62952c8da65a8f756756d43ac73b9a9cd1c85d",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        566
+      ],
+      "content_size": [
+        1254,
+        1014
+      ],
+      "offset": [
+        0,
+        120
+      ],
+      "source_sha256": "885d2e0abe073a98bc052287473b84c1a20a72b4ab2fa2a3454e07af3f27ce27",
+      "matches_local_output": true
+    },
+    {
+      "key": "932758450c4f03d0",
+      "repository_path": "geizhals/accelerators/20261209_231346/932758450c4f03d0_1254.jpg",
+      "sha256": "9746344cd9fb1000907d764526de11afcd29606b24d52657e8fe90f820486f56",
+      "git_sha": "4b6e7ae039f89a8e35a93122ddd8494e89adf14e",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        234
+      ],
+      "content_size": [
+        1254,
+        419
+      ],
+      "offset": [
+        0,
+        417
+      ],
+      "source_sha256": "6bcf0835962bd7562d53d8ecc893f2b6a555711b5f460b0e56ba38b49a971ef9",
+      "matches_local_output": true
+    },
+    {
+      "key": "37dbd1c7cb82eea0",
+      "repository_path": "geizhals/accelerators/20261209_231346/37dbd1c7cb82eea0_1254.jpg",
+      "sha256": "a67432892b03e549d39db9a4b7233b30dea06fc332d869ea364faa19943e2e1d",
+      "git_sha": "6eb35364e2e9c3b0ca240c4ca3fe5c76eaad5850",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        313
+      ],
+      "content_size": [
+        1254,
+        561
+      ],
+      "offset": [
+        0,
+        346
+      ],
+      "source_sha256": "6b3ae5b63136fc47b0cee6856a5fb6eaa26e171c0c2f6bbef8826a646750f57c",
+      "matches_local_output": true
+    },
+    {
+      "key": "1e2fffd81c4d8b02",
+      "repository_path": "geizhals/accelerators/20261209_231346/1e2fffd81c4d8b02_1254.jpg",
+      "sha256": "eff5cf587987ba00d6a493a23cfd9b960104bd3d219db2943e5ab898d9374c82",
+      "git_sha": "19a2d96d47aeea1bb7e7771836ec382db599f7db",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        481
+      ],
+      "content_size": [
+        1254,
+        862
+      ],
+      "offset": [
+        0,
+        196
+      ],
+      "source_sha256": "1ae9ac55436ba5f016ea14634461592bcfe33cea21fb429f75cbabd34ea743a2",
+      "matches_local_output": true
+    },
+    {
+      "key": "df5a29477f73c035",
+      "repository_path": "geizhals/accelerators/20261209_231346/df5a29477f73c035_1254.jpg",
+      "sha256": "3e0aa146b3049f5f0273f770f2a45bfbf331a2e8e01a25cda1a6487f295255a1",
+      "git_sha": "3159eebec433941876dafe6b63d69f724e3edcef",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        631,
+        700
+      ],
+      "content_size": [
+        1130,
+        1254
+      ],
+      "offset": [
+        62,
+        0
+      ],
+      "source_sha256": "48fc1cd7e68184d64361ab7c3287d7ec21112584c2fce5404d94c8bcaf0cabd2",
+      "matches_local_output": true
+    },
+    {
+      "key": "4a2ddf3214fea644",
+      "repository_path": "geizhals/accelerators/20261209_231346/4a2ddf3214fea644_1254.jpg",
+      "sha256": "466dd82f53180cbd69a07da08091d4e4bd01e7ad52c57353d2c7fdf23067bace",
+      "git_sha": "1584fa6cfd68b90c537b55afddc51716319f468d",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        401
+      ],
+      "content_size": [
+        1254,
+        718
+      ],
+      "offset": [
+        0,
+        268
+      ],
+      "source_sha256": "476ba713bfb530bc6101cecec7c80f7c9e92fa2b192d2e1c567d64b8cfd64fd1",
+      "matches_local_output": true
+    },
+    {
+      "key": "ba1d59e24ac6c67b",
+      "repository_path": "geizhals/accelerators/20261209_231346/ba1d59e24ac6c67b_1254.jpg",
+      "sha256": "28bb48cb7975b1c8480b69cd002f298ef188b1fb1caa1e730154056aff2967ac",
+      "git_sha": "a9314f05d1c0c3009eb90c5bffe5d8df3fb2ac17",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        609
+      ],
+      "content_size": [
+        1254,
+        1091
+      ],
+      "offset": [
+        0,
+        81
+      ],
+      "source_sha256": "e933b267c1974b0d04b202d4a30fa9a88273435d804914e4381327a56d97ced1",
+      "matches_local_output": true
+    },
+    {
+      "key": "2e8f724fb1248c4d",
+      "repository_path": "geizhals/accelerators/20261209_231346/2e8f724fb1248c4d_1254.jpg",
+      "sha256": "8a2965c5cd0cb58154481ed93f3a3d56cc0aa910f336a0f547340e6928c707f6",
+      "git_sha": "5909c29b7bee8908a53019fbdb55bdd7952bb801",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        593,
+        77
+      ],
+      "content_size": [
+        1254,
+        163
+      ],
+      "offset": [
+        0,
+        545
+      ],
+      "source_sha256": "699263dce0f5c9f83d7cf19f15e9806da406d11d4ce64d358d54f2d0eb0958e1",
+      "matches_local_output": true
+    },
+    {
+      "key": "8f6d55fd9080e55e",
+      "repository_path": "geizhals/accelerators/20261209_231346/8f6d55fd9080e55e_1254.jpg",
+      "sha256": "c0aa7eca548b323a68ad3b32a54423585c6b2c89cf6d9b733611f33c17a88831",
+      "git_sha": "c04cf1c613b7db7ca630a0407a2c520b6da5a70c",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        337
+      ],
+      "content_size": [
+        1254,
+        604
+      ],
+      "offset": [
+        0,
+        325
+      ],
+      "source_sha256": "77fd077847ae35e29aa24e8db19f8c2ef6ab6c4aaf554adbfdd55454d5ce73cc",
+      "matches_local_output": true
+    },
+    {
+      "key": "e8723b4a7e99d72d",
+      "repository_path": "geizhals/accelerators/20261209_231346/e8723b4a7e99d72d_1254.jpg",
+      "sha256": "729332f40ed3c4035a194e61315c1ec9d242d6ff8d9a8f79e0a6bd4c044330ef",
+      "git_sha": "d6fb317186a7f2498f41cab229a2cb763eb228ec",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        592,
+        263
+      ],
+      "content_size": [
+        1254,
+        557
+      ],
+      "offset": [
+        0,
+        348
+      ],
+      "source_sha256": "843308b5f250f9ce5b881c25aba64cc4e07c1907130df63517e3aa20b7f8a4b8",
+      "matches_local_output": true
+    },
+    {
+      "key": "4998931945e34657",
+      "repository_path": "geizhals/accelerators/20261209_231346/4998931945e34657_1254.jpg",
+      "sha256": "25228a18bbc32143ec6bfafe2fca7565034e5c471c5b6bb86cb08c965008a2d0",
+      "git_sha": "4c78b8362eb4aab24a87b4c28b3b9af56c30c4ec",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        326
+      ],
+      "content_size": [
+        1254,
+        584
+      ],
+      "offset": [
+        0,
+        335
+      ],
+      "source_sha256": "7a252dfb08afc17aa4a9d81744b909fcb8a523d557ea68d99ac5fcdba774d341",
+      "matches_local_output": true
+    },
+    {
+      "key": "a8604c10ab91c5a4",
+      "repository_path": "geizhals/accelerators/20261209_231346/a8604c10ab91c5a4_1254.jpg",
+      "sha256": "2e7cc83124b4820896114aae25a0a12158d9287a6617c548d9e2cf0b0dfe9860",
+      "git_sha": "69589977a7cec12e98c84240ea045f258eac0eb7",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        543
+      ],
+      "content_size": [
+        1254,
+        973
+      ],
+      "offset": [
+        0,
+        140
+      ],
+      "source_sha256": "85413a9a1be28a3ed276e9b1bd482896eed74fc82aaf1e3f95acb234e9171634",
+      "matches_local_output": true
+    },
+    {
+      "key": "1d3486b24e1cf6ae",
+      "repository_path": "geizhals/accelerators/20261209_231346/1d3486b24e1cf6ae_1254.jpg",
+      "sha256": "a0261752d19db7f1dcd6152d82a694a17a8ad26a8def645734025226026a0400",
+      "git_sha": "ccc5dc990dc99d79818a59faa13ae62b03e67a83",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        508,
+        408
+      ],
+      "content_size": [
+        1254,
+        1007
+      ],
+      "offset": [
+        0,
+        123
+      ],
+      "source_sha256": "37d7e21eb4c7c393b47507748b579a6ec92bd2377d0d2c1ec53076513bca5681",
+      "matches_local_output": true
+    },
+    {
+      "key": "0e0c7e02c53b6aba",
+      "repository_path": "geizhals/accelerators/20261209_231346/0e0c7e02c53b6aba_1254.jpg",
+      "sha256": "2853184e51fe7d6bfdf6375db9dab16d99e50bdafecc2019ff5fe8b890b3aaaa",
+      "git_sha": "cf4bd21545b6b70953761d9155f86aadfa98d945",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        528,
+        700
+      ],
+      "content_size": [
+        946,
+        1254
+      ],
+      "offset": [
+        154,
+        0
+      ],
+      "source_sha256": "54b3a23599489f83f32c93e0610fdd4995e69f17a646d6d188e0cb2aee4ac1d2",
+      "matches_local_output": true
+    },
+    {
+      "key": "157b40f55ac5c592",
+      "repository_path": "geizhals/accelerators/20261209_231346/157b40f55ac5c592_1254.jpg",
+      "sha256": "ffeb57867c058b15070c5e7275e48e2acb856e41aaf11f8dcf8055b50a6b389e",
+      "git_sha": "7a97e41fe493d489711317baab8743bb25479074",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        456
+      ],
+      "content_size": [
+        1254,
+        817
+      ],
+      "offset": [
+        0,
+        218
+      ],
+      "source_sha256": "2d4d6ec090567f565773bf79caa175140908ae344747a22c067caca4aa882eb6",
+      "matches_local_output": true
+    },
+    {
+      "key": "ad08004ab82a7bb2",
+      "repository_path": "geizhals/accelerators/20261209_231346/ad08004ab82a7bb2_1254.jpg",
+      "sha256": "a0740de0e11985aa726584186a1a07d144d368e82db69529ce173a5d6d5cebb5",
+      "git_sha": "2ecc23c05d89a62841c8f2b8ddc723a51f0e0989",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        513,
+        529
+      ],
+      "content_size": [
+        1216,
+        1254
+      ],
+      "offset": [
+        19,
+        0
+      ],
+      "source_sha256": "cd2b6da89c637a5ec13310eb593a667f45451b42b7c318957eb091c80ed179ca",
+      "matches_local_output": true
+    },
+    {
+      "key": "01ffa9e9d93fe7bd",
+      "repository_path": "geizhals/accelerators/20261209_231346/01ffa9e9d93fe7bd_1254.jpg",
+      "sha256": "d058562a3ea0a2cc7e7548a71072f77306506fe8f16fe71242ab6b097064ec60",
+      "git_sha": "f35b2ba753bfda932ea48ee7ee0571c98325a280",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        504,
+        487
+      ],
+      "content_size": [
+        1254,
+        1212
+      ],
+      "offset": [
+        0,
+        21
+      ],
+      "source_sha256": "1ff8060d183d33fc442a39d274201badb155b1beea57a62616f7047692dcff80",
+      "matches_local_output": true
+    },
+    {
+      "key": "459dd19edf3ef242",
+      "repository_path": "geizhals/accelerators/20261209_231346/459dd19edf3ef242_1254.jpg",
+      "sha256": "bd52027e7b83b8150fa5549e9c763f9be0b9ef10cfa97482fda9aa16f1dfcd93",
+      "git_sha": "a9dd46ed6d436f59b7ea9a2023098b9e72730fcb",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        510,
+        404
+      ],
+      "content_size": [
+        1254,
+        993
+      ],
+      "offset": [
+        0,
+        130
+      ],
+      "source_sha256": "2adde6f15d9fd5c812398e32f80d617ad4b03224c0b47cfbb80ba3b6cd459c09",
+      "matches_local_output": true
+    },
+    {
+      "key": "250a72a8970f28ef",
+      "repository_path": "geizhals/accelerators/20261209_231346/250a72a8970f28ef_1254.jpg",
+      "sha256": "e7d0c3948d1d7768f7d3e694cdb6ea05483bac2e725c0d0f11f7964f775e8795",
+      "git_sha": "b20e0b90b4374c30c9c2203debd42576192b88b4",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        486
+      ],
+      "content_size": [
+        1254,
+        871
+      ],
+      "offset": [
+        0,
+        191
+      ],
+      "source_sha256": "4e13c0f1606c63e6baff746f701cf61969df2ce4145577492219baf9b2ead42c",
+      "matches_local_output": true
+    },
+    {
+      "key": "ac5623f837b489a1",
+      "repository_path": "geizhals/accelerators/20261209_231346/ac5623f837b489a1_1254.jpg",
+      "sha256": "f95a3065f187ce8f5855f153ff0b0528d3cf87b8401c183c3c3ce7d046cfb8fb",
+      "git_sha": "94c2396fe35d7e327228969d44240de2a956866c",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        563
+      ],
+      "content_size": [
+        1254,
+        1009
+      ],
+      "offset": [
+        0,
+        122
+      ],
+      "source_sha256": "49497c8d31b38ca7f7538901b5c8c452485e4bcbfd5eee2718638d4d998f8e7d",
+      "matches_local_output": true
+    },
+    {
+      "key": "98a0cd7bf131d49f",
+      "repository_path": "geizhals/accelerators/20261209_231346/98a0cd7bf131d49f_1254.jpg",
+      "sha256": "392c7aa1bfab7f05ced53fb993a5b923a2f4404b29b593dc1a804a5fa8a676e0",
+      "git_sha": "77419f52dd47627344593601dd68e0def9cd6754",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        627,
+        210
+      ],
+      "content_size": [
+        1254,
+        420
+      ],
+      "offset": [
+        0,
+        417
+      ],
+      "source_sha256": "7e465cb053bcd7a761c7fb806d334dec635e08acce75396bf83e1b27ed34a13a",
+      "matches_local_output": true
+    },
+    {
+      "key": "466c290d469d6e35",
+      "repository_path": "geizhals/accelerators/20261209_231346/466c290d469d6e35_1254.jpg",
+      "sha256": "065c4604d10346deb9d90fec02c64d02da869d8351a3bd26f258a888339bb5c3",
+      "git_sha": "c6718f68cf664729c9efbefc9b4b02469dd308cd",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        311
+      ],
+      "content_size": [
+        1254,
+        557
+      ],
+      "offset": [
+        0,
+        348
+      ],
+      "source_sha256": "837b96a1fcaa9a2c27cb17bf6f98f84d69f25f27bc0178a4ea02aa400fa6ea17",
+      "matches_local_output": true
+    },
+    {
+      "key": "aee98111c94aa168",
+      "repository_path": "geizhals/accelerators/20261209_231346/aee98111c94aa168_1254.jpg",
+      "sha256": "9150ece38b05ae33ca3fa9b6f8b65f6ae473641c19f953adad2eeabd66f49a6e",
+      "git_sha": "1ca05d1ad207ae0bc04b2ddcddb1a0107f93971e",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        384
+      ],
+      "content_size": [
+        1254,
+        688
+      ],
+      "offset": [
+        0,
+        283
+      ],
+      "source_sha256": "310280d657c9e543bd5780c3498ccadcc9bb25906721c7fdf041ae9ae745dc92",
+      "matches_local_output": true
+    },
+    {
+      "key": "c06b2aef4ce81e4e",
+      "repository_path": "geizhals/accelerators/20261209_231346/c06b2aef4ce81e4e_1254.jpg",
+      "sha256": "27b565ba6bbddccef2da3f35fa679584c3c71dea6c1fff8b2361ce2370c88f5b",
+      "git_sha": "83cf407a37152b017c7b9ff3d3d62be752c06a15",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        316
+      ],
+      "content_size": [
+        1254,
+        566
+      ],
+      "offset": [
+        0,
+        344
+      ],
+      "source_sha256": "db98507e509eb7c44fc456ffeb64fd5b04f9dfb75b79bad861ba2924e52b984c",
+      "matches_local_output": true
+    },
+    {
+      "key": "55be989080c13bbc",
+      "repository_path": "geizhals/accelerators/20261209_231346/55be989080c13bbc_1254.jpg",
+      "sha256": "2286e1cd68437ae99353860b6926b47e2266455ba5bc91d3dd9536958c6f7780",
+      "git_sha": "5d5693f5788d098860ced6659193f7e81102890b",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        533,
+        700
+      ],
+      "content_size": [
+        955,
+        1254
+      ],
+      "offset": [
+        149,
+        0
+      ],
+      "source_sha256": "6e325210dd47068e3c91621bce188f63c25b35e1b51067a321425321f9a64f5a",
+      "matches_local_output": true
+    },
+    {
+      "key": "6751c4323b2086e4",
+      "repository_path": "geizhals/accelerators/20261209_231346/6751c4323b2086e4_1254.jpg",
+      "sha256": "aa29d1e065599546679bab4ae5996ad6840a9c35276d6e9fa3c3100148194711",
+      "git_sha": "f7a8f79dd4fac42331039c230151cacf2c9db7cf",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        520
+      ],
+      "content_size": [
+        1254,
+        932
+      ],
+      "offset": [
+        0,
+        161
+      ],
+      "source_sha256": "86b2faf76e192ce8f9be36b46d38c3037baa05b62adb599538937bd5be0d7407",
+      "matches_local_output": true
+    },
+    {
+      "key": "6f2a5131d1036450",
+      "repository_path": "geizhals/accelerators/20261209_231346/6f2a5131d1036450_1254.jpg",
+      "sha256": "e7bf34f40d8cef22741ee0c7277b79482fa315957dc935e5e0cd490e2e91ec2b",
+      "git_sha": "c01bead02d6498f5266558e1023be2ef3d03acc3",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        652
+      ],
+      "content_size": [
+        1254,
+        1168
+      ],
+      "offset": [
+        0,
+        43
+      ],
+      "source_sha256": "8c886bb2064676ceb9c5d8c9e5aed81107f4016120f0a68c98763420031604df",
+      "matches_local_output": true
+    },
+    {
+      "key": "d38fdb4a6a4e1b84",
+      "repository_path": "geizhals/accelerators/20261209_231346/d38fdb4a6a4e1b84_1254.jpg",
+      "sha256": "2c66be2c04666dec6ddb6512d9415fbe473b1929cf43faaac0a8c8f17991a764",
+      "git_sha": "3b42ebb98badd01874eb5310b2d957f168fb567c",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        594,
+        700
+      ],
+      "content_size": [
+        1064,
+        1254
+      ],
+      "offset": [
+        95,
+        0
+      ],
+      "source_sha256": "49ba50e7f621b66d82de8387522ecca4a97bae55286373bd6848f4b444cab8cd",
+      "matches_local_output": true
+    },
+    {
+      "key": "a342a9c082824b02",
+      "repository_path": "geizhals/accelerators/20261209_231346/a342a9c082824b02_1254.jpg",
+      "sha256": "85078727b7f4b80aeae6a7cf65c339e9f4dd4e1778bcfd5f9bfd3133c5d289b3",
+      "git_sha": "7780cb527bdc4288f7c9e20a0fe59cfb0ccee836",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        682,
+        647
+      ],
+      "content_size": [
+        1254,
+        1190
+      ],
+      "offset": [
+        0,
+        32
+      ],
+      "source_sha256": "ff28bf12a101655320782499c74efc4964964132591776247dc46a319fb92953",
+      "matches_local_output": true
+    },
+    {
+      "key": "c7108513d26dd52b",
+      "repository_path": "geizhals/accelerators/20261209_231346/c7108513d26dd52b_1254.jpg",
+      "sha256": "e955dd61a6133f119c7fab4faa6a4fac91d1432d6bf7ca92ab4c9387debc264c",
+      "git_sha": "a143668269a65b8a5c2f20e5cdae58ad0b1768c0",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        510,
+        454
+      ],
+      "content_size": [
+        1254,
+        1116
+      ],
+      "offset": [
+        0,
+        69
+      ],
+      "source_sha256": "2d20439a1a72383369bffe6a7cf0fc2d464d3a409366bbadc0639acf1cf0ae50",
+      "matches_local_output": true
+    },
+    {
+      "key": "1a524b7860abce90",
+      "repository_path": "geizhals/accelerators/20261209_231346/1a524b7860abce90_1254.jpg",
+      "sha256": "cc7453d5716746e0e1876e6c1fa29f9877b96d1e53e074aae18cd15f56958dd4",
+      "git_sha": "6753e6d31e5220b3c066d83fade64ac53222603c",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        667,
+        682
+      ],
+      "content_size": [
+        1226,
+        1254
+      ],
+      "offset": [
+        14,
+        0
+      ],
+      "source_sha256": "2bea3f76bb07a79dd97f13ee1ff031112caa8eecda3bbfa3e2cc8f669604d2d1",
+      "matches_local_output": true
+    },
+    {
+      "key": "7407e07815246dff",
+      "repository_path": "geizhals/accelerators/20261209_231346/7407e07815246dff_1254.jpg",
+      "sha256": "e16b272ff6deadeb6deedd4cec24dafde2840020c4388e4b886b2e59471a3ca7",
+      "git_sha": "5871baf2c764c3436f080fb395d6fab62d78fbe3",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        458,
+        482
+      ],
+      "content_size": [
+        1192,
+        1254
+      ],
+      "offset": [
+        31,
+        0
+      ],
+      "source_sha256": "3c2d4c07d9e731c97a2a805ab77475273b7fd3347ff45f6f948aa8ebdbb6ef34",
+      "matches_local_output": true
+    },
+    {
+      "key": "689fdcf3390a497b",
+      "repository_path": "geizhals/accelerators/20261209_231346/689fdcf3390a497b_1254.jpg",
+      "sha256": "a19e1e75866b1469bb495349f8bad6eecb9039a57e28978eb4974f06365710e3",
+      "git_sha": "e32ac8427b1fa4d60cfe8fcf01d439d90d8347ee",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        461,
+        209
+      ],
+      "content_size": [
+        1254,
+        569
+      ],
+      "offset": [
+        0,
+        342
+      ],
+      "source_sha256": "daace57e0bf8697900cda29c8c4d5d56aaa0abf6626a701161c71e6721291dea",
+      "matches_local_output": true
+    },
+    {
+      "key": "c6eada7345b2044d",
+      "repository_path": "geizhals/accelerators/20261209_231346/c6eada7345b2044d_1254.jpg",
+      "sha256": "c613d854358db9f284d9f21a5d36b80ec1d5f63cad63f3bbc2b07811808551c4",
+      "git_sha": "7357acd3b3a87ca78daa494b2c0a1abef58ee5d4",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        522,
+        514
+      ],
+      "content_size": [
+        1254,
+        1235
+      ],
+      "offset": [
+        0,
+        9
+      ],
+      "source_sha256": "5f7d4c1bf6be0da1d7455442f7f8a64c8b901692476c64239ed7397eaf499fc0",
+      "matches_local_output": true
+    },
+    {
+      "key": "cec48281291d481d",
+      "repository_path": "geizhals/accelerators/20261209_231346/cec48281291d481d_1254.jpg",
+      "sha256": "10b717b9f498138fa9b0cea00c2c4a4af031f2602c9a2b8b9f3e6411914fdee2",
+      "git_sha": "1befa8f6eca44cb722fe6c757fb9a3cab99c7096",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        320,
+        285
+      ],
+      "content_size": [
+        1254,
+        1117
+      ],
+      "offset": [
+        0,
+        68
+      ],
+      "source_sha256": "df1005118dbc64429a67581b0bfa9184473793026b8aa602cb34e19e66cb41d3",
+      "matches_local_output": true
+    },
+    {
+      "key": "5eef11adcc11a2c9",
+      "repository_path": "geizhals/accelerators/20261209_231346/5eef11adcc11a2c9_1254.jpg",
+      "sha256": "5ffc0578c0c2daa8df1453d5e277316196c7bcc39a3edb1199abb5d270c913be",
+      "git_sha": "0d9698be0adac7dca22e98c31500ff318196d43e",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        319,
+        181
+      ],
+      "content_size": [
+        1254,
+        712
+      ],
+      "offset": [
+        0,
+        271
+      ],
+      "source_sha256": "7d1bdcc532f5fae7bb93e2d977f329bc84f4051c95e27b8b8f5d938ff4ab4cb9",
+      "matches_local_output": true
+    },
+    {
+      "key": "f225b8b0cf07188f",
+      "repository_path": "geizhals/accelerators/20261209_231346/f225b8b0cf07188f_1254.jpg",
+      "sha256": "84bdf5ecf89b795d0e1bc5bd3eefdd743cd6559cbd768db21d3291f462410668",
+      "git_sha": "38dfd4bbf9591d65f8cab03f5557fe4666f71060",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        286,
+        301
+      ],
+      "content_size": [
+        1192,
+        1254
+      ],
+      "offset": [
+        31,
+        0
+      ],
+      "source_sha256": "58367152b452d5b1170f477cf8648ddcec8d9962d151cfbddd0587edc1e33e7e",
+      "matches_local_output": true
+    },
+    {
+      "key": "a05d44536daeefee",
+      "repository_path": "geizhals/accelerators/20261209_231346/a05d44536daeefee_1254.jpg",
+      "sha256": "ba6432247c10fed916342edd498dfdc326cd89c692c8e536b32752c49d7b1730",
+      "git_sha": "d91fdab390778093bc77faa13b072ce83b6f589b",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        310
+      ],
+      "content_size": [
+        1254,
+        555
+      ],
+      "offset": [
+        0,
+        349
+      ],
+      "source_sha256": "2536efd26ad986c20fb0eef1e79bbbe452764052713cf6e3be1828f1c54578a7",
+      "matches_local_output": true
+    },
+    {
+      "key": "4a27dec775b2d2bb",
+      "repository_path": "geizhals/accelerators/20261209_231346/4a27dec775b2d2bb_1254.jpg",
+      "sha256": "9435e6d882e4919f0e00a4fc7faa434886188b821c0f1100c0efb77b9817a57e",
+      "git_sha": "937ed64fc1c7a5e18c9cb37b2d4375c0a1c83b64",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        554,
+        396
+      ],
+      "content_size": [
+        1254,
+        896
+      ],
+      "offset": [
+        0,
+        179
+      ],
+      "source_sha256": "f7b5decd5678cf6ecb2a002f5c491bce5260e69f922444cf70a8239603a4801d",
+      "matches_local_output": true
+    },
+    {
+      "key": "e3b9eeb7f0d5d302",
+      "repository_path": "geizhals/accelerators/20261209_231346/e3b9eeb7f0d5d302_1254.jpg",
+      "sha256": "b3c12e76a7e79b1afaddb9761b575501cf28443c27cc38e69c88a5fb3680111d",
+      "git_sha": "890e61acc40e4227aaaa64633f063988d5c31828",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        205
+      ],
+      "content_size": [
+        1254,
+        367
+      ],
+      "offset": [
+        0,
+        443
+      ],
+      "source_sha256": "1a0eafcedf67c3617bf79f44251df6fbc84bc110be0007b8bfe7e0070854df04",
+      "matches_local_output": true
+    },
+    {
+      "key": "708dd420bba108a2",
+      "repository_path": "geizhals/accelerators/20261209_231346/708dd420bba108a2_1254.jpg",
+      "sha256": "929bfe0571d537c97a455808cef1c669a48aeecee7146f3f8675e49f50ef6355",
+      "git_sha": "cf43265f7b7f527545c5f96b14f676abb5f894ba",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        207,
+        700
+      ],
+      "content_size": [
+        371,
+        1254
+      ],
+      "offset": [
+        441,
+        0
+      ],
+      "source_sha256": "071d2ef3823c5dac2a8c77290b34addaad7551f9fa843b6b8cf8242baaa8ff29",
+      "matches_local_output": true
+    },
+    {
+      "key": "704206ff600c4d49",
+      "repository_path": "geizhals/accelerators/20261209_231346/704206ff600c4d49_1254.jpg",
+      "sha256": "b89e1b712a65d5bbd12b5d08b4619fc9f03a8efdbe7ce2c1ae3f4ac75ee680db",
+      "git_sha": "02e2b24393d8c8754afbeba19af872c0ebeece2b",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        204,
+        700
+      ],
+      "content_size": [
+        365,
+        1254
+      ],
+      "offset": [
+        444,
+        0
+      ],
+      "source_sha256": "3502945d52565469a95fac9607bd1043bb5a57257212cc3d653954ed07495861",
+      "matches_local_output": true
+    },
+    {
+      "key": "ac1f954248e868a7",
+      "repository_path": "geizhals/accelerators/20261209_231346/ac1f954248e868a7_1254.jpg",
+      "sha256": "91d5823aba9e388b599c3cb9d3afe1bdbecffbb27ee217763bf553f7881dcf1b",
+      "git_sha": "449410b7d275c247aaa276314bb5cc2a170e96c2",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        406
+      ],
+      "content_size": [
+        1254,
+        727
+      ],
+      "offset": [
+        0,
+        263
+      ],
+      "source_sha256": "7c921c9e931285fd93dabb57f1b2148820c3098e273d89870b612d97f89df523",
+      "matches_local_output": true
+    },
+    {
+      "key": "312175188cb551a0",
+      "repository_path": "geizhals/accelerators/20261209_231346/312175188cb551a0_1254.jpg",
+      "sha256": "d6e14c418b06e49dcde4ce3d59f96208ace3df14976ddb842db721b9c5dd85dd",
+      "git_sha": "e367a5a73a0d8fd1b48387bd8d6528cc67e54a73",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        669
+      ],
+      "content_size": [
+        1254,
+        1198
+      ],
+      "offset": [
+        0,
+        28
+      ],
+      "source_sha256": "0f01bb7064caee87a05d441974fbcdf0e4a0609e8e8d38aabacf3669d4017239",
+      "matches_local_output": true
+    },
+    {
+      "key": "b89a8cdebc9740d6",
+      "repository_path": "geizhals/accelerators/20261209_231346/b89a8cdebc9740d6_1254.jpg",
+      "sha256": "7265d9463d154879b15544fbc4e5289d72c5802fa25335860d4209f36735b476",
+      "git_sha": "296355383fd7dd2b92e0bd15afa8e264d9c62243",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        521,
+        700
+      ],
+      "content_size": [
+        933,
+        1254
+      ],
+      "offset": [
+        160,
+        0
+      ],
+      "source_sha256": "e619f3eee3b2f54a48865af0a3fdb204d14a152a75ec30a459522b5ce2fbedbb",
+      "matches_local_output": true
+    },
+    {
+      "key": "961d566157b208cd",
+      "repository_path": "geizhals/accelerators/20261209_231346/961d566157b208cd_1254.jpg",
+      "sha256": "3a2a569ebd1506be84fab9ba5dc1c3d981676c93b62392219aeddec222eb31af",
+      "git_sha": "9970b3c9b045db5e9c20aa2ad7ea5b78f173c0e7",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        552,
+        700
+      ],
+      "content_size": [
+        989,
+        1254
+      ],
+      "offset": [
+        132,
+        0
+      ],
+      "source_sha256": "56fcc2d7e643e62bba4baad7bff37b183ff08fc4e5c053adcc3d4ea1750a8329",
+      "matches_local_output": true
+    },
+    {
+      "key": "286ae4027da266fc",
+      "repository_path": "geizhals/accelerators/20261209_231346/286ae4027da266fc_1254.jpg",
+      "sha256": "ed9a79eb169401f87502647463065a6ee24721aaf9be36f76fa28a8552d19aa8",
+      "git_sha": "9686c37a4f1252cfc421022dd2720ffa1592c687",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        481,
+        163
+      ],
+      "content_size": [
+        1254,
+        425
+      ],
+      "offset": [
+        0,
+        414
+      ],
+      "source_sha256": "b21649b405c6c1169bf9af273cffae942dccdff1145281771ce30bcc8a2efdaa",
+      "matches_local_output": true
+    },
+    {
+      "key": "313498ed71467de3",
+      "repository_path": "geizhals/accelerators/20261209_231346/313498ed71467de3_1254.jpg",
+      "sha256": "39264797268a14aa937b828d23e8447f6e6f14ce06ccebe3ba7a378823bc1281",
+      "git_sha": "1b5626d668265b2a4223a99f39cfd60bf9c873ec",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        683,
+        626
+      ],
+      "content_size": [
+        1254,
+        1149
+      ],
+      "offset": [
+        0,
+        52
+      ],
+      "source_sha256": "8fdcf8e825e36da6ba36e5d0faedf30ec5b30cd523b48927ccd3c35c4710f547",
+      "matches_local_output": true
+    },
+    {
+      "key": "eaefef8151fad339",
+      "repository_path": "geizhals/accelerators/20261209_231346/eaefef8151fad339_1254.jpg",
+      "sha256": "e18a7b10fee9a2a3fc3728dbdee2bea7de9313828aa78df4517cf25c0ea1a9b0",
+      "git_sha": "d372f92738b32ec3935e85b75bb947dd58a93e57",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        311
+      ],
+      "content_size": [
+        1254,
+        557
+      ],
+      "offset": [
+        0,
+        348
+      ],
+      "source_sha256": "091c8b9313eefea236a96b192a73980938c5ef84190def36347b279faee862ab",
+      "matches_local_output": true
+    },
+    {
+      "key": "cfca20d9adc83f62",
+      "repository_path": "geizhals/accelerators/20261209_231346/cfca20d9adc83f62_1254.jpg",
+      "sha256": "2e9d94d4ced9ef54f4212fc643788ca3c26d07d18de5302d471d6ace74a31beb",
+      "git_sha": "11c11970a098aaf1246bdccc6f610a149dd339c0",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        311
+      ],
+      "content_size": [
+        1254,
+        557
+      ],
+      "offset": [
+        0,
+        348
+      ],
+      "source_sha256": "40805908d5191f413dc3f500a5f9cbaff221a1e1998fe3581a463626feae32ae",
+      "matches_local_output": true
+    },
+    {
+      "key": "5f2ba3a3df7fb1a3",
+      "repository_path": "geizhals/accelerators/20261209_231346/5f2ba3a3df7fb1a3_1254.jpg",
+      "sha256": "7c48d539f11780ecf8b1f3915c8304e04eb366509afeb727bcb3e33df46dc1cd",
+      "git_sha": "efe33bf5a8fdc48fb64bfd6b404c6dd7253af1b3",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        511,
+        487
+      ],
+      "content_size": [
+        1254,
+        1195
+      ],
+      "offset": [
+        0,
+        29
+      ],
+      "source_sha256": "fda8f9d2ac08c4cb682587ffb1e2b4a4573c27f1d149b29ea87a385140278fe5",
+      "matches_local_output": true
+    },
+    {
+      "key": "056bfc735073db86",
+      "repository_path": "geizhals/accelerators/20261209_231346/056bfc735073db86_1254.jpg",
+      "sha256": "22234742fe9979b595010605995c11861719d70f9be61410a4d06af42c6f7f71",
+      "git_sha": "89b65db3d0391a60aaa87d99d90d873957b1aaab",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        312
+      ],
+      "content_size": [
+        1254,
+        559
+      ],
+      "offset": [
+        0,
+        347
+      ],
+      "source_sha256": "924fae7175095542741295a3a8b7df5c2e1ba4fc4ec36e2d51b072db3553bcc0",
+      "matches_local_output": true
+    },
+    {
+      "key": "f922763f3e4f6f61",
+      "repository_path": "geizhals/accelerators/20261209_231346/f922763f3e4f6f61_1254.jpg",
+      "sha256": "cc9d536136270c2ed07da2195ae78fece7a10d934ace3e4cbfdbfe8381bffaa2",
+      "git_sha": "8bd75494aa78fa912e029e9145887d45eceec869",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        562
+      ],
+      "content_size": [
+        1254,
+        1007
+      ],
+      "offset": [
+        0,
+        123
+      ],
+      "source_sha256": "83c2e14d37bd900888cda36b82a547612a76a8876eb5763a5028bad0c32c001a",
+      "matches_local_output": true
+    },
+    {
+      "key": "ea8dd40a4937aa3b",
+      "repository_path": "geizhals/accelerators/20261209_231346/ea8dd40a4937aa3b_1254.jpg",
+      "sha256": "3efe9a32bd5100f007a0a44be921bf4445d4197917d3d807b2248d41af9ab577",
+      "git_sha": "5aa93776928f816f0d927551a00113a6431689a3",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        441
+      ],
+      "content_size": [
+        1254,
+        790
+      ],
+      "offset": [
+        0,
+        232
+      ],
+      "source_sha256": "45c943b1c8f7227af2a77b17d81961b19f863cad4f895fb8d4d83b2a8b3ab911",
+      "matches_local_output": true
+    },
+    {
+      "key": "a1ec6815de6167dc",
+      "repository_path": "geizhals/accelerators/20261209_231346/a1ec6815de6167dc_1254.jpg",
+      "sha256": "e37503c52991958fa01ce6251d716f7095dcf68c24c503d63e4a5ffcf2dc969e",
+      "git_sha": "3383bb38750ad951f5f0351ad0294c27ae812201",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        655,
+        700
+      ],
+      "content_size": [
+        1173,
+        1254
+      ],
+      "offset": [
+        40,
+        0
+      ],
+      "source_sha256": "b6298887b4732b476e45c0fe471fa6ad8847a6c46f58d44cec26d626241b2787",
+      "matches_local_output": true
+    },
+    {
+      "key": "1e6a892253426628",
+      "repository_path": "geizhals/accelerators/20261209_231346/1e6a892253426628_1254.jpg",
+      "sha256": "ba8b440628ff7569a52e5d23eea5d70cbebfdd51a093a07e0c4442775d75b76b",
+      "git_sha": "beb51fe79d8a38bf4f4a99fddbe16782d11eda56",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        313
+      ],
+      "content_size": [
+        1254,
+        561
+      ],
+      "offset": [
+        0,
+        346
+      ],
+      "source_sha256": "e616705d71469f8384adc327a9a8cd55a7be5be75d54565ad13102e6f802f8b6",
+      "matches_local_output": true
+    },
+    {
+      "key": "64084238a1984a21",
+      "repository_path": "geizhals/accelerators/20261209_231346/64084238a1984a21_1254.jpg",
+      "sha256": "8841d985ba7ae38697b991a2245af9ef4b2b277ce883180130df021c68f73897",
+      "git_sha": "705c2a5d3f213ab27032e78ddbc8abda94e6ef00",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        431,
+        571
+      ],
+      "content_size": [
+        947,
+        1254
+      ],
+      "offset": [
+        153,
+        0
+      ],
+      "source_sha256": "39a7e9657b8a3092eb2687bb24e13da509e19bfe76d2c6ed9ab2819662e9388d",
+      "matches_local_output": true
+    },
+    {
+      "key": "f75beb231fae00be",
+      "repository_path": "geizhals/accelerators/20261209_231346/f75beb231fae00be_1254.jpg",
+      "sha256": "14d004ab1aab7df7a4dc313a876ef4e1fac5bc20df54666dbc355aa049a1f72a",
+      "git_sha": "142451f490f852a8c06e96661728c411f345f4e9",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        377
+      ],
+      "content_size": [
+        1254,
+        675
+      ],
+      "offset": [
+        0,
+        289
+      ],
+      "source_sha256": "a6a7300e960c4cbf8125a5e01311bb57b6d6dcf069bda10d7425515001f07300",
+      "matches_local_output": true
+    },
+    {
+      "key": "bd20e593a8d3c126",
+      "repository_path": "geizhals/accelerators/20261209_231346/bd20e593a8d3c126_1254.jpg",
+      "sha256": "4b1906cc49c0b6c6731dbdee4b20643bed1743c499ab2b739b9b8aa7b7e29678",
+      "git_sha": "cea38ddf5440d1c943b3ef4d905c84215bb1651d",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        448,
+        593
+      ],
+      "content_size": [
+        947,
+        1254
+      ],
+      "offset": [
+        153,
+        0
+      ],
+      "source_sha256": "32e3277f905dae99431904d210e17b87880c3dd366552d9a44c6df78a2de4661",
+      "matches_local_output": true
+    },
+    {
+      "key": "96bdd07c8d1f7c67",
+      "repository_path": "geizhals/accelerators/20261209_231346/96bdd07c8d1f7c67_1254.jpg",
+      "sha256": "b32fae8c2ff7c72d181361cb15991c2f914360e43baa51d4becc25f35932efee",
+      "git_sha": "594283d1f51d94cc5945ae952758df036d623db6",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        593,
+        266
+      ],
+      "content_size": [
+        1254,
+        563
+      ],
+      "offset": [
+        0,
+        345
+      ],
+      "source_sha256": "87a66746990e060b39642082bcf2aad2fe6272df451f2efbe2e848345e4f5ecf",
+      "matches_local_output": true
+    },
+    {
+      "key": "d31c4f46a0a6b972",
+      "repository_path": "geizhals/accelerators/20261209_231346/d31c4f46a0a6b972_1254.jpg",
+      "sha256": "7ca4182247f4d707c906a06a6a530945835d905959c5c26cb2d698c2cf586a43",
+      "git_sha": "15c491404c80c1550a89549a5eecf0244af470bc",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        411
+      ],
+      "content_size": [
+        1254,
+        736
+      ],
+      "offset": [
+        0,
+        259
+      ],
+      "source_sha256": "42d80dc517dae7c546c150bc1c30ba65d8280eb8dfe23b213c40ad4a32e33ba8",
+      "matches_local_output": true
+    },
+    {
+      "key": "ed39a34928218dab",
+      "repository_path": "geizhals/accelerators/20261209_231346/ed39a34928218dab_1254.jpg",
+      "sha256": "4339178719bbdd9558c82569cc6fdf00197b32031a475c56850cb0a17af3886e",
+      "git_sha": "6fa65df66551ef6c45d444f4401c665f8487eea4",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        531
+      ],
+      "content_size": [
+        1254,
+        951
+      ],
+      "offset": [
+        0,
+        151
+      ],
+      "source_sha256": "b5e19b9cdff9c55426e4df8c9d92983fb9aa706471eeb576de7e4b7a0fc7c545",
+      "matches_local_output": true
+    },
+    {
+      "key": "bc68b1b54c734dc2",
+      "repository_path": "geizhals/accelerators/20261209_231346/bc68b1b54c734dc2_1254.jpg",
+      "sha256": "34d8252fe3a9349035ac8fcff10f3572b164ef30c3772b2bc4abaa46ebe2438c",
+      "git_sha": "271f651f9de1bfbcbd24d9ddc85c2e6a531a072f",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        586,
+        686
+      ],
+      "content_size": [
+        1071,
+        1254
+      ],
+      "offset": [
+        91,
+        0
+      ],
+      "source_sha256": "1487eac0f2e961febe09f10fa3c3f76205337b88e2411cc4e483fb4d9481900c",
+      "matches_local_output": true
+    },
+    {
+      "key": "c3df25dbfb54d870",
+      "repository_path": "geizhals/accelerators/20261209_231346/c3df25dbfb54d870_1254.jpg",
+      "sha256": "42f5291fc3601f5625b3aec99dfb1e61e2faf7343c7a2f07c961254a2604221a",
+      "git_sha": "17f6815d0a580a07d332e27ba6d10324f6153285",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        635
+      ],
+      "content_size": [
+        1254,
+        1138
+      ],
+      "offset": [
+        0,
+        58
+      ],
+      "source_sha256": "16da10660010a753b361f0177a294f16644c8a104022812b579e661be5edce59",
+      "matches_local_output": true
+    },
+    {
+      "key": "7450df867d3b5b5f",
+      "repository_path": "geizhals/accelerators/20261209_231346/7450df867d3b5b5f_1254.jpg",
+      "sha256": "fb131ecdfc62fa55ab3fafc79539d37cad5a698267cec1216588be5f04e79d15",
+      "git_sha": "bbeccd9a4766d08115e3b9b9644d87cc02d3caa6",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        564
+      ],
+      "content_size": [
+        1254,
+        1010
+      ],
+      "offset": [
+        0,
+        122
+      ],
+      "source_sha256": "f168d4bf32e6716bf1d35f9c9ccb94b57fd665a44e4bed83b88f070a263d42c2",
+      "matches_local_output": true
+    },
+    {
+      "key": "d971ed46ba355be8",
+      "repository_path": "geizhals/accelerators/20261209_231346/d971ed46ba355be8_1254.jpg",
+      "sha256": "b416b8ccde2af23649ccedef8d99effe5ff4ffd97d4cf14ea9f87658a25b2c5e",
+      "git_sha": "111c838c111ef8c99843d30ff65a224a8b893d70",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        655,
+        700
+      ],
+      "content_size": [
+        1173,
+        1254
+      ],
+      "offset": [
+        40,
+        0
+      ],
+      "source_sha256": "58f29e6b8432335b978b1dc4fdc31095a26fd0d96044e5eef3bbb667e891bcb2",
+      "matches_local_output": true
+    },
+    {
+      "key": "9331fbe4fa48f90f",
+      "repository_path": "geizhals/accelerators/20261209_231346/9331fbe4fa48f90f_1254.jpg",
+      "sha256": "4613228b9cd9e392e5ff7729f24577b118d1cc44123c46fa285750ffad977e74",
+      "git_sha": "b03f03b09b910e1aa8b3ddec996172b4b1c4a70d",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        686,
+        657
+      ],
+      "content_size": [
+        1254,
+        1201
+      ],
+      "offset": [
+        0,
+        26
+      ],
+      "source_sha256": "9bad3daf28ef1cca1e1ef45ff277f18c7b1f44f509bdbc1c5d9c237e39aa7136",
+      "matches_local_output": true
+    },
+    {
+      "key": "7231674f32db8103",
+      "repository_path": "geizhals/accelerators/20261209_231346/7231674f32db8103_1254.jpg",
+      "sha256": "712c81fc5dbf9d38f2705e084811fa802ef83a95ae21a32895ef244b62f5232d",
+      "git_sha": "1415729e63ab1eff40e8438f1a0e4a326c8b7523",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        687,
+        700
+      ],
+      "content_size": [
+        1231,
+        1254
+      ],
+      "offset": [
+        11,
+        0
+      ],
+      "source_sha256": "2dd77312cee731fb64b86efceb705e44ad22bd803f76cd6d5fb32934d5214b2e",
+      "matches_local_output": true
+    },
+    {
+      "key": "b8d9dcbfda3a562f",
+      "repository_path": "geizhals/accelerators/20261209_231346/b8d9dcbfda3a562f_1254.jpg",
+      "sha256": "e7bf34f40d8cef22741ee0c7277b79482fa315957dc935e5e0cd490e2e91ec2b",
+      "git_sha": "c01bead02d6498f5266558e1023be2ef3d03acc3",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        652
+      ],
+      "content_size": [
+        1254,
+        1168
+      ],
+      "offset": [
+        0,
+        43
+      ],
+      "source_sha256": "8c886bb2064676ceb9c5d8c9e5aed81107f4016120f0a68c98763420031604df",
+      "matches_local_output": true
+    },
+    {
+      "key": "9b871b7ede7ca7c0",
+      "repository_path": "geizhals/accelerators/20261209_231346/9b871b7ede7ca7c0_1254.jpg",
+      "sha256": "a635f4dd61dbeee27f381de1c558aaedac167120632bcf3c6816c0a02f3bcf33",
+      "git_sha": "21e653525717037b716a08bbbf3a2e59a6168edf",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        239
+      ],
+      "content_size": [
+        1254,
+        428
+      ],
+      "offset": [
+        0,
+        413
+      ],
+      "source_sha256": "7856cee608f12f59eb2c953dce5a426504032582cadf3c0b63b3179c1a76e6ff",
+      "matches_local_output": true
+    },
+    {
+      "key": "4849030c3361f001",
+      "repository_path": "geizhals/accelerators/20261209_231346/4849030c3361f001_1254.jpg",
+      "sha256": "c67921f840f0ee60ce6b0f442696406218ef20cfd1e0716c096f0443b7a5175d",
+      "git_sha": "b2a827258ce621d2e17d3bd2c674a585600da9ae",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        166
+      ],
+      "content_size": [
+        1254,
+        297
+      ],
+      "offset": [
+        0,
+        478
+      ],
+      "source_sha256": "33a41eb1e31224a02d5cec28f154ce522fca27fa4e848cae6cf0eb92a63690ab",
+      "matches_local_output": true
+    },
+    {
+      "key": "249bc072de40be18",
+      "repository_path": "geizhals/accelerators/20261209_231346/249bc072de40be18_1254.jpg",
+      "sha256": "6ac6a60122205a705ac5d0625fa27541e521a633065b91c66ba7d279445a8fb2",
+      "git_sha": "5440e8446fdba0ad9e634b489d5ed1798d8830b0",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        548
+      ],
+      "content_size": [
+        1254,
+        982
+      ],
+      "offset": [
+        0,
+        136
+      ],
+      "source_sha256": "c60c83c200891ad45f42cd0a7cb166560433cb8b36f1104cb60bcdc469dd3118",
+      "matches_local_output": true
+    },
+    {
+      "key": "66b979f53b729762",
+      "repository_path": "geizhals/accelerators/20261209_231346/66b979f53b729762_1254.jpg",
+      "sha256": "b4b5b3be8c528f1a65a830fc93294a7f70341c53f83fe7481d5e82d94e56fe1a",
+      "git_sha": "96b7f2f2cc6281051990451aea50294b63f921d8",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        666,
+        344
+      ],
+      "content_size": [
+        1254,
+        648
+      ],
+      "offset": [
+        0,
+        303
+      ],
+      "source_sha256": "f6d3864412cb9d1e816a9b36e234c4ef9b9c9828270b72921f766f5bb2bd7da1",
+      "matches_local_output": true
+    },
+    {
+      "key": "61f6e093665a63f2",
+      "repository_path": "geizhals/accelerators/20261209_231346/61f6e093665a63f2_1254.jpg",
+      "sha256": "e5af7519bf924ec5db0866f06aec1617e4248ccdaefa687f658dac83e9af84f2",
+      "git_sha": "8b1bf8e7d4aa0200ed9e069a4fcbb3d4f0d2bfb1",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        323
+      ],
+      "content_size": [
+        1254,
+        579
+      ],
+      "offset": [
+        0,
+        337
+      ],
+      "source_sha256": "b961ad0ad9016681684e97524ba7ba71a52bfde70854ab3ea42a588a430b79ab",
+      "matches_local_output": true
+    },
+    {
+      "key": "2d8e4985d4fd1e90",
+      "repository_path": "geizhals/accelerators/20261209_231346/2d8e4985d4fd1e90_1254.jpg",
+      "sha256": "c2adb6297f6693439ecdcdde7fad77248254b7c239c85ab78bc8e2dcc2e58d0a",
+      "git_sha": "84e42679882ef82529be653f25a013a2b61382e0",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        394
+      ],
+      "content_size": [
+        1254,
+        706
+      ],
+      "offset": [
+        0,
+        274
+      ],
+      "source_sha256": "860660dc82c5cdc1fd032c7ddd450e01a4f7cf4f5038c69a3585548881487533",
+      "matches_local_output": true
+    },
+    {
+      "key": "1c0176d5263b6601",
+      "repository_path": "geizhals/accelerators/20261209_231346/1c0176d5263b6601_1254.jpg",
+      "sha256": "1e842f2ae798af8b0e539a0e0b34a1608c63451eb24d8c529b92f834f6ddbb67",
+      "git_sha": "b24aa111ba8ed35c3fb79024eafc71b5d9dee0ec",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        523
+      ],
+      "content_size": [
+        1254,
+        937
+      ],
+      "offset": [
+        0,
+        158
+      ],
+      "source_sha256": "ac41b5d7d7c0444637b618d8781a3a5b09f61585b7fda41978eed6451ce8ea55",
+      "matches_local_output": true
+    },
+    {
+      "key": "06d003739b2bc644",
+      "repository_path": "geizhals/accelerators/20261209_231346/06d003739b2bc644_1254.jpg",
+      "sha256": "7bece538183da17c74ab0f77faae047be95ba4705ee4e0684c423c973704fbbb",
+      "git_sha": "371b4238e1bc15aacc42950e986415bd88c3ceae",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        561
+      ],
+      "content_size": [
+        1254,
+        1005
+      ],
+      "offset": [
+        0,
+        124
+      ],
+      "source_sha256": "2b4003ab97fd93f2d96ae72080b1d03427a15e43a75c10ac65f5f13a7d3455d8",
+      "matches_local_output": true
+    },
+    {
+      "key": "0623ef1acd500cf8",
+      "repository_path": "geizhals/accelerators/20261209_231346/0623ef1acd500cf8_1254.jpg",
+      "sha256": "efbb4314cbbcaceb0de3b84b82be501150c8ec87b70c0b156a37da935a883bea",
+      "git_sha": "a5a61aa3d07128f02da3f246448361ad4b80df9f",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        541
+      ],
+      "content_size": [
+        1254,
+        969
+      ],
+      "offset": [
+        0,
+        142
+      ],
+      "source_sha256": "19cdd3431394a52e18115a6bc74d6aa8b151a5d2429bcf3e654ab36ee2a3437a",
+      "matches_local_output": true
+    },
+    {
+      "key": "e2b8924be6ff13a3",
+      "repository_path": "geizhals/accelerators/20261209_231346/e2b8924be6ff13a3_1254.jpg",
+      "sha256": "392c7aa1bfab7f05ced53fb993a5b923a2f4404b29b593dc1a804a5fa8a676e0",
+      "git_sha": "77419f52dd47627344593601dd68e0def9cd6754",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        627,
+        210
+      ],
+      "content_size": [
+        1254,
+        420
+      ],
+      "offset": [
+        0,
+        417
+      ],
+      "source_sha256": "7e465cb053bcd7a761c7fb806d334dec635e08acce75396bf83e1b27ed34a13a",
+      "matches_local_output": true
+    },
+    {
+      "key": "863d6430919d52f5",
+      "repository_path": "geizhals/accelerators/20261209_231346/863d6430919d52f5_1254.jpg",
+      "sha256": "b265ffae88c591b6e9f4b12fcba14c5df442f4ffd89e5607c380f82cfdeb70ea",
+      "git_sha": "bbd5a733922ffc5892bde94e0c33b95c1735f90d",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        593,
+        266
+      ],
+      "content_size": [
+        1254,
+        563
+      ],
+      "offset": [
+        0,
+        345
+      ],
+      "source_sha256": "0ef35ecffcb605030bab56fe101e3fa8d841b08fe34e87100ace321820cf1306",
+      "matches_local_output": true
+    },
+    {
+      "key": "3cd38b516f245138",
+      "repository_path": "geizhals/accelerators/20261209_231346/3cd38b516f245138_1254.jpg",
+      "sha256": "065c4604d10346deb9d90fec02c64d02da869d8351a3bd26f258a888339bb5c3",
+      "git_sha": "c6718f68cf664729c9efbefc9b4b02469dd308cd",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        311
+      ],
+      "content_size": [
+        1254,
+        557
+      ],
+      "offset": [
+        0,
+        348
+      ],
+      "source_sha256": "837b96a1fcaa9a2c27cb17bf6f98f84d69f25f27bc0178a4ea02aa400fa6ea17",
+      "matches_local_output": true
+    },
+    {
+      "key": "63e0f5542e26ac20",
+      "repository_path": "geizhals/accelerators/20261209_231346/63e0f5542e26ac20_1254.jpg",
+      "sha256": "9af64a7fe0f141f9ab2cdcf2d32764b845d7898c27571905e000f8b25fa11820",
+      "git_sha": "890005eae702c47d8a06529845d8c35eb4aec966",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        451
+      ],
+      "content_size": [
+        1254,
+        808
+      ],
+      "offset": [
+        0,
+        223
+      ],
+      "source_sha256": "d2d785ebbc01270823df90772282cd5c4d24add29590bf5762360ec6421499d8",
+      "matches_local_output": true
+    },
+    {
+      "key": "8b2d23e8c2f94ccf",
+      "repository_path": "geizhals/accelerators/20261209_231346/8b2d23e8c2f94ccf_1254.jpg",
+      "sha256": "6ceafd320184ea98aa554632b3aeb5ff628bb0682443135bd465fad3d11f8ef8",
+      "git_sha": "7d51f7e895ce57800697c2fbda73d97d7ddea34d",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        336
+      ],
+      "content_size": [
+        1254,
+        602
+      ],
+      "offset": [
+        0,
+        326
+      ],
+      "source_sha256": "8657ed99b432846068810bb7c4b443eece1b9cb1ff525a940770f1641c297cb3",
+      "matches_local_output": true
+    },
+    {
+      "key": "9ba739c75fde325e",
+      "repository_path": "geizhals/accelerators/20261209_231346/9ba739c75fde325e_1254.jpg",
+      "sha256": "6970bd2d91d583557abf4cc35ecc7cda0ec516d91e580921994942ca33c7cbab",
+      "git_sha": "42348bd0504845d0ca61fa94eb6cb194f648593f",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        455
+      ],
+      "content_size": [
+        1254,
+        815
+      ],
+      "offset": [
+        0,
+        219
+      ],
+      "source_sha256": "6b7209ed99a711e4ae3466b235cd37dba60e4add78eddf70d4f89ec1d38bc7a1",
+      "matches_local_output": true
+    },
+    {
+      "key": "ca9bcc975df12ff2",
+      "repository_path": "geizhals/accelerators/20261209_231346/ca9bcc975df12ff2_1254.jpg",
+      "sha256": "48c3ed820369f72eef9a1d938f10fe3bb87d3f4b9a3206477addb1dcacdbda7d",
+      "git_sha": "140280776a567a12132e9b0d142575cfcef41e89",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        313
+      ],
+      "content_size": [
+        1254,
+        561
+      ],
+      "offset": [
+        0,
+        346
+      ],
+      "source_sha256": "750239fda3174567a28c624036c5318f95ba63b56d83cbf9c0186b51a06c426e",
+      "matches_local_output": true
+    },
+    {
+      "key": "72bde9181576f451",
+      "repository_path": "geizhals/accelerators/20261209_231346/72bde9181576f451_1254.jpg",
+      "sha256": "4668956aee5fc343d11349e0e12d7231abdfc38ef768e93e504396d48a360e9c",
+      "git_sha": "6a4ec445baaa9b8201701c8c417d9ba692544b79",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        380
+      ],
+      "content_size": [
+        1254,
+        681
+      ],
+      "offset": [
+        0,
+        286
+      ],
+      "source_sha256": "c17ee4455ae2ca7740332524f04d203badfe0c3730d8450b6a2a6c4ad284223d",
+      "matches_local_output": true
+    },
+    {
+      "key": "cc58e065c0588985",
+      "repository_path": "geizhals/accelerators/20261209_231346/cc58e065c0588985_1254.jpg",
+      "sha256": "e0efcf61cb74341a0e3d9a04e38fd764d60ed41fb5b48ce84458110653520bce",
+      "git_sha": "ae01885bf3c451dac35a9caf2f24c4fb76cd3bdd",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        314
+      ],
+      "content_size": [
+        1254,
+        563
+      ],
+      "offset": [
+        0,
+        345
+      ],
+      "source_sha256": "e1bfbf3404b933fb53c42c8b027b5645524882bf0ed6afae095486ce6134852b",
+      "matches_local_output": true
+    },
+    {
+      "key": "208dc745f7a1098a",
+      "repository_path": "geizhals/accelerators/20261209_231346/208dc745f7a1098a_1254.jpg",
+      "sha256": "db35603c600bad0746469bb4139db10d68d0aa91fd4d9b8fc45727def522d711",
+      "git_sha": "baea202dc3673cc7d636d661fea8cc17305ec317",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        601,
+        612
+      ],
+      "content_size": [
+        1231,
+        1254
+      ],
+      "offset": [
+        11,
+        0
+      ],
+      "source_sha256": "63a41bc744a150665e82779ba998512d3e570e3401810bdfb21f439c910d30fd",
+      "matches_local_output": true
+    },
+    {
+      "key": "dba0740132c87671",
+      "repository_path": "geizhals/accelerators/20261209_231346/dba0740132c87671_1254.jpg",
+      "sha256": "5532871fce43076805b6553a0700665bb8dbac652fb9fbf2bfcfea25389dc8b5",
+      "git_sha": "4d8b858282478f3ef421bdfd5e161f7e1157475b",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        478,
+        402
+      ],
+      "content_size": [
+        1254,
+        1055
+      ],
+      "offset": [
+        0,
+        99
+      ],
+      "source_sha256": "06e832225d2416dd71a773da747c100847529e41117d511f3a21f9c6366dd6e2",
+      "matches_local_output": true
+    },
+    {
+      "key": "6d2e24650ceabf9d",
+      "repository_path": "geizhals/accelerators/20261209_231346/6d2e24650ceabf9d_1254.jpg",
+      "sha256": "176f7ce86d4d14bcd70a81c85b9da827e849cc8988a0f3965e557c38f29e3415",
+      "git_sha": "3fe05d781470bf9185a2ee489ff508659257e0df",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        644
+      ],
+      "content_size": [
+        1254,
+        1154
+      ],
+      "offset": [
+        0,
+        50
+      ],
+      "source_sha256": "7aa9020c0747405cd572ae019dd775d7e06bfb2988c2f7b44126e3d603e22261",
+      "matches_local_output": true
+    },
+    {
+      "key": "ebfc3ccecee7313f",
+      "repository_path": "geizhals/accelerators/20261209_231346/ebfc3ccecee7313f_1254.jpg",
+      "sha256": "542af5d3be25c04478a4878fffe3a83ef1d9a8f63c65ffec5d782ea89adf00cf",
+      "git_sha": "c9e872658e9fe17b0063a221eccb841937704da7",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        578
+      ],
+      "content_size": [
+        1254,
+        1035
+      ],
+      "offset": [
+        0,
+        109
+      ],
+      "source_sha256": "740967c7a255983c71b5e0c08c56bab408dd4202195dd04a19c8559d8abc66f9",
+      "matches_local_output": true
+    },
+    {
+      "key": "4db03dfe93039471",
+      "repository_path": "geizhals/accelerators/20261209_231346/4db03dfe93039471_1254.jpg",
+      "sha256": "b47329870cbf665b12c7eef1363a810b62e05b205f0edd2100690e1f81ed721a",
+      "git_sha": "be79d184f31385a98a2d3a98d6b0581158db92ba",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        567,
+        255
+      ],
+      "content_size": [
+        1254,
+        564
+      ],
+      "offset": [
+        0,
+        345
+      ],
+      "source_sha256": "85498ddc1a80e0d748b708d8964c0e990da58f9836544b331edbfc0c10c63ba3",
+      "matches_local_output": true
+    },
+    {
+      "key": "58b88dc4d7f79038",
+      "repository_path": "geizhals/accelerators/20261209_231346/58b88dc4d7f79038_1254.jpg",
+      "sha256": "d743514f02c9c66476938ab951322ecbe6e1f86dd55d7ae1a317fdafcdb5eb11",
+      "git_sha": "cc86bc55b8a0a03fe242b7e25b5cbc15a80e2f32",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        611,
+        353
+      ],
+      "content_size": [
+        1254,
+        724
+      ],
+      "offset": [
+        0,
+        265
+      ],
+      "source_sha256": "46929bc46c01f67df01ac9db79714da4133f9c261f9caafe1e589e595752a04e",
+      "matches_local_output": true
+    },
+    {
+      "key": "1492b670c9298c16",
+      "repository_path": "geizhals/accelerators/20261209_231346/1492b670c9298c16_1254.jpg",
+      "sha256": "47a09d242632b21a5179748e86d913b976a416766bb0c69461eff1eadfe35466",
+      "git_sha": "54277af2ca3a967b5f10327a4b413072cc0c3c81",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        631,
+        438
+      ],
+      "content_size": [
+        1254,
+        870
+      ],
+      "offset": [
+        0,
+        192
+      ],
+      "source_sha256": "9f5b3508d5228bbce529e84bfb4396e7ffe4adab4e1555e7cb224c5fcafab23c",
+      "matches_local_output": true
+    },
+    {
+      "key": "a7ddb3c7cd825094",
+      "repository_path": "geizhals/accelerators/20261209_231346/a7ddb3c7cd825094_1254.jpg",
+      "sha256": "e598757b01f8aebb66b4794d82819ede5e4a70ec5430bc6b7e7cfadb96563e7a",
+      "git_sha": "7407e81d74064e1a29962ed532290357df517ad4",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        393
+      ],
+      "content_size": [
+        1254,
+        704
+      ],
+      "offset": [
+        0,
+        275
+      ],
+      "source_sha256": "86524331baf532d973ec5dae17f2ef78b4f61f88cb71694fcc5117f02dce3a50",
+      "matches_local_output": true
+    },
+    {
+      "key": "65673284849226ec",
+      "repository_path": "geizhals/accelerators/20261209_231346/65673284849226ec_1254.jpg",
+      "sha256": "f95a3065f187ce8f5855f153ff0b0528d3cf87b8401c183c3c3ce7d046cfb8fb",
+      "git_sha": "94c2396fe35d7e327228969d44240de2a956866c",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        563
+      ],
+      "content_size": [
+        1254,
+        1009
+      ],
+      "offset": [
+        0,
+        122
+      ],
+      "source_sha256": "49497c8d31b38ca7f7538901b5c8c452485e4bcbfd5eee2718638d4d998f8e7d",
+      "matches_local_output": true
+    },
+    {
+      "key": "0c2614cbe7405b45",
+      "repository_path": "geizhals/accelerators/20261209_231346/0c2614cbe7405b45_1254.jpg",
+      "sha256": "42bb1d54559c5de29c7dcab9f87aa4d2833c489d4e20931407290c74c71a98c1",
+      "git_sha": "c8e370dc4a2c2bdc791ce0aa5a92bcfa14cbb3f1",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        575,
+        509
+      ],
+      "content_size": [
+        1254,
+        1110
+      ],
+      "offset": [
+        0,
+        72
+      ],
+      "source_sha256": "a4f60d4fc91aab9a81ce25e6f3c5581b08c4422473dee6cf1e255fdf157e8f2e",
+      "matches_local_output": true
+    },
+    {
+      "key": "5724beb867bb19ca",
+      "repository_path": "geizhals/accelerators/20261209_231346/5724beb867bb19ca_1254.jpg",
+      "sha256": "e2d9b4ffd1e133ad1ecea0b3a545c91975aa847aef708e767705c225a2c7e4e5",
+      "git_sha": "7adb5426167a859ef458c3cc624289296ebf8e5c",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        700,
+        528
+      ],
+      "content_size": [
+        1254,
+        946
+      ],
+      "offset": [
+        0,
+        154
+      ],
+      "source_sha256": "1fe5144a1565cc5bad30ef497655da0b540ab68b0ed9ec1c2e22773da1dff1d4",
+      "matches_local_output": true
+    },
+    {
+      "key": "7ce956f4bd0b28ec",
+      "repository_path": "geizhals/accelerators/20261209_231346/7ce956f4bd0b28ec_1254.jpg",
+      "sha256": "37133b5b13cfb0d38e5ed27f87b5c920c3f7c27fe0dbf90d62a17b8a3b7a8ccc",
+      "git_sha": "3d7c5c4589d78c130f14d1a5c56699fced4a82be",
+      "size": [
+        1254,
+        1254
+      ],
+      "source_size": [
+        599,
+        533
+      ],
+      "content_size": [
+        1254,
+        1116
+      ],
+      "offset": [
+        0,
+        69
+      ],
+      "source_sha256": "6466fd7610d8a3ace9042ff8f506655bee459c47713026c9e37f4df82fff36c9",
+      "matches_local_output": true
+    }
+  ],
+  "size": [
+    1254,
+    1254
+  ],
+  "mode": "contain_white_no_crop",
+  "count": 124
+}
