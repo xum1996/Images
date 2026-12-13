@@ -1,0 +1,3442 @@
+{
+  "count": 143,
+  "size": [
+    1254,
+    1254
+  ],
+  "mode": "contain_white_no_crop",
+  "images": [
+    {
+      "key": "6e0c46ad4387d0b8ea78b7c7",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200l-24t-4g-e.webp",
+      "source_sha256": "d08996ef3cc28e3ced1f952bee3b3329ffd08af2022f9aa20ed5867294df89b2",
+      "sha256": "9b9438fe7fdebd6fcf07a38414d1c513cc0a70e5b9b1dc9768861e26611ddc97",
+      "git_sha": "0f2fcd52ce89811df06b0a2cdd7e9e99dfbabc14",
+      "repository_path": "router-switch/cisco/20261213_4series/6e0c46ad4387d0b8ea78b7c7_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "4f7196ee1e81908cb1f0aebb",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200-48p-e.webp",
+      "source_sha256": "e5d378c4da69147531fbdbf1a1d3fa4ab2b2ca9bacfb849b080dd27a91bc5c17",
+      "sha256": "92c8dad9aa6d4919c81088984e7d3a75901a2f665ffba6c33a5d16a9d81c698a",
+      "git_sha": "5b9049c007c36bd55b612ed316f3299623f6f47c",
+      "repository_path": "router-switch/cisco/20261213_4series/4f7196ee1e81908cb1f0aebb_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "1d5587e98e9df53325dc1c1e",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200l-24p-4g-e.webp",
+      "source_sha256": "d08996ef3cc28e3ced1f952bee3b3329ffd08af2022f9aa20ed5867294df89b2",
+      "sha256": "9b9438fe7fdebd6fcf07a38414d1c513cc0a70e5b9b1dc9768861e26611ddc97",
+      "git_sha": "0f2fcd52ce89811df06b0a2cdd7e9e99dfbabc14",
+      "repository_path": "router-switch/cisco/20261213_4series/1d5587e98e9df53325dc1c1e_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "2eebc0aa9bc8524e2daeae79",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200l-48p-4x-e.webp",
+      "source_sha256": "0ab9fea703e486d56be753a465b56a91c92c7321751b11bd990e0a18683e6a01",
+      "sha256": "42ef5d89345026d8fd384c87eaf2882d3bc447b62b18c63c7e6cea22ea1174d5",
+      "git_sha": "897a4c447fa287ce890eda2814fcf81c234912a6",
+      "repository_path": "router-switch/cisco/20261213_4series/2eebc0aa9bc8524e2daeae79_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "2d9fcefd9914bc39fb7fe0c4",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200l-48p-4g-e.webp",
+      "source_sha256": "0ab9fea703e486d56be753a465b56a91c92c7321751b11bd990e0a18683e6a01",
+      "sha256": "42ef5d89345026d8fd384c87eaf2882d3bc447b62b18c63c7e6cea22ea1174d5",
+      "git_sha": "897a4c447fa287ce890eda2814fcf81c234912a6",
+      "repository_path": "router-switch/cisco/20261213_4series/2d9fcefd9914bc39fb7fe0c4_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b33d8d170e2b8c136b575109",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200l-24t-4x-e.webp",
+      "source_sha256": "d08996ef3cc28e3ced1f952bee3b3329ffd08af2022f9aa20ed5867294df89b2",
+      "sha256": "9b9438fe7fdebd6fcf07a38414d1c513cc0a70e5b9b1dc9768861e26611ddc97",
+      "git_sha": "0f2fcd52ce89811df06b0a2cdd7e9e99dfbabc14",
+      "repository_path": "router-switch/cisco/20261213_4series/b33d8d170e2b8c136b575109_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "f8392462afad34d513eebefc",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-catalyst-9200-switches_6.webp",
+      "source_sha256": "cb70c1cfcb92f418a47134333e7a84917ddb55b3447ce9275246bd3387219a0b",
+      "sha256": "37b9288bfc3ce5a404e42f69f18db39ff18ea9d2322eb422e02c8c498957bd68",
+      "git_sha": "cdbecaa2344abb4d9eab92efc41cccbda2b5cab1",
+      "repository_path": "router-switch/cisco/20261213_4series/f8392462afad34d513eebefc_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "d902f7f503505ac6569841e7",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200l-24p-4x-e.webp",
+      "source_sha256": "d08996ef3cc28e3ced1f952bee3b3329ffd08af2022f9aa20ed5867294df89b2",
+      "sha256": "9b9438fe7fdebd6fcf07a38414d1c513cc0a70e5b9b1dc9768861e26611ddc97",
+      "git_sha": "0f2fcd52ce89811df06b0a2cdd7e9e99dfbabc14",
+      "repository_path": "router-switch/cisco/20261213_4series/d902f7f503505ac6569841e7_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "78ca1a6041405bbdd1a6fbbe",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200-24p-a-1_1.webp",
+      "source_sha256": "7b5b4b97b8b99e4474e70be270f46e350f33a269d9a8023313fad5ed2d0ea0de",
+      "sha256": "660f237e487535afd3ed7f6800e07828615476c562f5c81e9888e47b854cfb42",
+      "git_sha": "9c67c23ba13147729413c376ed630c90de2803d5",
+      "repository_path": "router-switch/cisco/20261213_4series/78ca1a6041405bbdd1a6fbbe_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "fd8f840e7cbc351d714ac93b",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200-48t-e-1_1.webp",
+      "source_sha256": "55bad0ce7d83e9867d60e75cd703deccbb02bef592de600953a6125f4c32fcee",
+      "sha256": "9df5efb99ba9c8de8ad96c6b3bcc385c6b726a71c7d199e924a7b6b0fc95b77f",
+      "git_sha": "086815ad5140ca581eb18426002d624406c9a7b5",
+      "repository_path": "router-switch/cisco/20261213_4series/fd8f840e7cbc351d714ac93b_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "22a0f8f81daaab9fff748ebe",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200l-48p-4x-a-1_1.webp",
+      "source_sha256": "0db8dc8fa48b21c99d236622dd7fa58ef5ef9c0cd76218db08e1ca8586775e14",
+      "sha256": "d47c38cee3b7dc068670012538dbdb34df5f1e5bdb67732d7f93eb04d459c413",
+      "git_sha": "d884e06539e5776f59957fa7527e71d637f4c140",
+      "repository_path": "router-switch/cisco/20261213_4series/22a0f8f81daaab9fff748ebe_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "4838cd574b4796966b4ffe8c",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-catalyst-9200-switches_30.webp",
+      "source_sha256": "d058c9a4c6006a3f56ed53e558839b939aeec8395722836cd86fd0d26c3db0be",
+      "sha256": "6fef1e5968aad380fec25152fe7f08503dcee8c6833eeedf04b98ccb72b3cf98",
+      "git_sha": "b0498d4fbb225e8bf927bee64c828c866a5acc97",
+      "repository_path": "router-switch/cisco/20261213_4series/4838cd574b4796966b4ffe8c_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "eaa908bfd8a43f412f8181ad",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-catalyst-9200-switches_28.webp",
+      "source_sha256": "d058c9a4c6006a3f56ed53e558839b939aeec8395722836cd86fd0d26c3db0be",
+      "sha256": "6fef1e5968aad380fec25152fe7f08503dcee8c6833eeedf04b98ccb72b3cf98",
+      "git_sha": "b0498d4fbb225e8bf927bee64c828c866a5acc97",
+      "repository_path": "router-switch/cisco/20261213_4series/eaa908bfd8a43f412f8181ad_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "f09aec2729811e7cfc9be798",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-catalyst-9200-switches_24.webp",
+      "source_sha256": "d058c9a4c6006a3f56ed53e558839b939aeec8395722836cd86fd0d26c3db0be",
+      "sha256": "6fef1e5968aad380fec25152fe7f08503dcee8c6833eeedf04b98ccb72b3cf98",
+      "git_sha": "b0498d4fbb225e8bf927bee64c828c866a5acc97",
+      "repository_path": "router-switch/cisco/20261213_4series/f09aec2729811e7cfc9be798_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "d0d91207aa12c3064c78d24b",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200-48t-a-1_1.webp",
+      "source_sha256": "55bad0ce7d83e9867d60e75cd703deccbb02bef592de600953a6125f4c32fcee",
+      "sha256": "9df5efb99ba9c8de8ad96c6b3bcc385c6b726a71c7d199e924a7b6b0fc95b77f",
+      "git_sha": "086815ad5140ca581eb18426002d624406c9a7b5",
+      "repository_path": "router-switch/cisco/20261213_4series/d0d91207aa12c3064c78d24b_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "5acd7ea3343b8a928a0bfad0",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200-24p-e.webp",
+      "source_sha256": "d3dd746cab1d6a781d1d871ef1dbe37c380cc36f1d0e2cc4c1a5b515c46febe6",
+      "sha256": "af3dd931ff2e2aa81491d6350f72d42e7c73dfbbc914929d9aa7271596b6ecf5",
+      "git_sha": "34f42bc849e1467f129098a2a6f1d6053599d7e3",
+      "repository_path": "router-switch/cisco/20261213_4series/5acd7ea3343b8a928a0bfad0_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "997056dbee8327e2dc1534d0",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200-24t-e-1_1.webp",
+      "source_sha256": "7b5b4b97b8b99e4474e70be270f46e350f33a269d9a8023313fad5ed2d0ea0de",
+      "sha256": "660f237e487535afd3ed7f6800e07828615476c562f5c81e9888e47b854cfb42",
+      "git_sha": "9c67c23ba13147729413c376ed630c90de2803d5",
+      "repository_path": "router-switch/cisco/20261213_4series/997056dbee8327e2dc1534d0_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "c83cf1ce1e5776b69705b313",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200l-48t-4x-e.webp",
+      "source_sha256": "d9ab29cc2d822470c7d58d6f0d3ef2936f153759006778d9d055fc64b286aa97",
+      "sha256": "bc8057913203cb47186fa998e35c516be2c145c163adec1f2626cfc9b1390ecc",
+      "git_sha": "365ce3ecb00e59fe5606a975c59df4078c5fe788",
+      "repository_path": "router-switch/cisco/20261213_4series/c83cf1ce1e5776b69705b313_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "dd3e7682fe3928172ab97588",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200l-48t-4g-e.webp",
+      "source_sha256": "0ab9fea703e486d56be753a465b56a91c92c7321751b11bd990e0a18683e6a01",
+      "sha256": "42ef5d89345026d8fd384c87eaf2882d3bc447b62b18c63c7e6cea22ea1174d5",
+      "git_sha": "897a4c447fa287ce890eda2814fcf81c234912a6",
+      "repository_path": "router-switch/cisco/20261213_4series/dd3e7682fe3928172ab97588_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b3bf07c5cd356e5b0c60e01d",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200-24t-a-1_1.webp",
+      "source_sha256": "7b5b4b97b8b99e4474e70be270f46e350f33a269d9a8023313fad5ed2d0ea0de",
+      "sha256": "660f237e487535afd3ed7f6800e07828615476c562f5c81e9888e47b854cfb42",
+      "git_sha": "9c67c23ba13147729413c376ed630c90de2803d5",
+      "repository_path": "router-switch/cisco/20261213_4series/b3bf07c5cd356e5b0c60e01d_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "6e4fc182a754de2c1306dd5d",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200l-24p-4x-a-1_1.webp",
+      "source_sha256": "0dfcc29a40fcf1ababad582d48eda684b1c994f43445fc8d2c2ba00e442532cf",
+      "sha256": "5ad6623466f1eee88ca018d02bc51676b40de25c452842306f805a520e753a97",
+      "git_sha": "9202eb16b7eba94cbc2a71cfa56f8c7b21ea5f57",
+      "repository_path": "router-switch/cisco/20261213_4series/6e4fc182a754de2c1306dd5d_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "11615f209306f403c3f22739",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200l-24p-4g-a-1_1.webp",
+      "source_sha256": "0dfcc29a40fcf1ababad582d48eda684b1c994f43445fc8d2c2ba00e442532cf",
+      "sha256": "5ad6623466f1eee88ca018d02bc51676b40de25c452842306f805a520e753a97",
+      "git_sha": "9202eb16b7eba94cbc2a71cfa56f8c7b21ea5f57",
+      "repository_path": "router-switch/cisco/20261213_4series/11615f209306f403c3f22739_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "89c62c036dfb44915525f62c",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/9/c9200l-48pl-4g-e.webp",
+      "source_sha256": "895c4106b5deaa9cb8d65be4475aef252367df896d4c2c739545497f2967b107",
+      "sha256": "f3a50bf109cc48ebc5834e7cfaf8ae5b597cb1a4c52332f6242504f4cfcaf779",
+      "git_sha": "e66761318f4ee88ee9e0edc542b697a0507627fc",
+      "repository_path": "router-switch/cisco/20261213_4series/89c62c036dfb44915525f62c_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "a4c237b21a64702a0ba1dab5",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200l-48p-4g-a-1_1.webp",
+      "source_sha256": "0db8dc8fa48b21c99d236622dd7fa58ef5ef9c0cd76218db08e1ca8586775e14",
+      "sha256": "d47c38cee3b7dc068670012538dbdb34df5f1e5bdb67732d7f93eb04d459c413",
+      "git_sha": "d884e06539e5776f59957fa7527e71d637f4c140",
+      "repository_path": "router-switch/cisco/20261213_4series/a4c237b21a64702a0ba1dab5_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "e354a7d08159dc2b07daddb3",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-catalyst-9200-switches_8.webp",
+      "source_sha256": "cb70c1cfcb92f418a47134333e7a84917ddb55b3447ce9275246bd3387219a0b",
+      "sha256": "37b9288bfc3ce5a404e42f69f18db39ff18ea9d2322eb422e02c8c498957bd68",
+      "git_sha": "cdbecaa2344abb4d9eab92efc41cccbda2b5cab1",
+      "repository_path": "router-switch/cisco/20261213_4series/e354a7d08159dc2b07daddb3_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "caec7d8113125d1ae252482a",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-catalyst-9200-switches_12.webp",
+      "source_sha256": "cb70c1cfcb92f418a47134333e7a84917ddb55b3447ce9275246bd3387219a0b",
+      "sha256": "37b9288bfc3ce5a404e42f69f18db39ff18ea9d2322eb422e02c8c498957bd68",
+      "git_sha": "cdbecaa2344abb4d9eab92efc41cccbda2b5cab1",
+      "repository_path": "router-switch/cisco/20261213_4series/caec7d8113125d1ae252482a_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "4e44504ed842af3aaa7067b0",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-catalyst-9200-switches_16.webp",
+      "source_sha256": "cb70c1cfcb92f418a47134333e7a84917ddb55b3447ce9275246bd3387219a0b",
+      "sha256": "37b9288bfc3ce5a404e42f69f18db39ff18ea9d2322eb422e02c8c498957bd68",
+      "git_sha": "cdbecaa2344abb4d9eab92efc41cccbda2b5cab1",
+      "repository_path": "router-switch/cisco/20261213_4series/4e44504ed842af3aaa7067b0_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "fd6028644c6d0342ab262ed6",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-catalyst-9200-switches_20.webp",
+      "source_sha256": "cb70c1cfcb92f418a47134333e7a84917ddb55b3447ce9275246bd3387219a0b",
+      "sha256": "37b9288bfc3ce5a404e42f69f18db39ff18ea9d2322eb422e02c8c498957bd68",
+      "git_sha": "cdbecaa2344abb4d9eab92efc41cccbda2b5cab1",
+      "repository_path": "router-switch/cisco/20261213_4series/fd6028644c6d0342ab262ed6_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "11570b30cbf7d28dc8d4147e",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200-48pb-a_1.webp",
+      "source_sha256": "5890e21b284e397a554efb9cfe7698b523f8f29e40c6b23d34cd49820797a6be",
+      "sha256": "8263f8285a371f88ce0c174da8e2e2425e250edf2577d54cb44c3603fe7dea1b",
+      "git_sha": "130f0f5aa7f45007f6afcb16bf72bcd6070fdfe3",
+      "repository_path": "router-switch/cisco/20261213_4series/11570b30cbf7d28dc8d4147e_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "d3aec8d31f9f840565467a72",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-catalyst-9200-switches_27.webp",
+      "source_sha256": "d058c9a4c6006a3f56ed53e558839b939aeec8395722836cd86fd0d26c3db0be",
+      "sha256": "6fef1e5968aad380fec25152fe7f08503dcee8c6833eeedf04b98ccb72b3cf98",
+      "git_sha": "b0498d4fbb225e8bf927bee64c828c866a5acc97",
+      "repository_path": "router-switch/cisco/20261213_4series/d3aec8d31f9f840565467a72_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "ee6b956062ffbee4a61175f4",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200-48pxg-a_1.webp",
+      "source_sha256": "5890e21b284e397a554efb9cfe7698b523f8f29e40c6b23d34cd49820797a6be",
+      "sha256": "8263f8285a371f88ce0c174da8e2e2425e250edf2577d54cb44c3603fe7dea1b",
+      "git_sha": "130f0f5aa7f45007f6afcb16bf72bcd6070fdfe3",
+      "repository_path": "router-switch/cisco/20261213_4series/ee6b956062ffbee4a61175f4_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "7726a23d9a783f4dd36a4a9d",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-catalyst-9200-switches_25.webp",
+      "source_sha256": "d058c9a4c6006a3f56ed53e558839b939aeec8395722836cd86fd0d26c3db0be",
+      "sha256": "6fef1e5968aad380fec25152fe7f08503dcee8c6833eeedf04b98ccb72b3cf98",
+      "git_sha": "b0498d4fbb225e8bf927bee64c828c866a5acc97",
+      "repository_path": "router-switch/cisco/20261213_4series/7726a23d9a783f4dd36a4a9d_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "ab2fbec8356856282bbc29d2",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9000-10-25csr-48_1.webp",
+      "source_sha256": "015752e53551c5c2c9d2f9f3af9497d351018512a6800b2bece74b6926839e9a",
+      "sha256": "38ea23ea71b9b810b6aad3d5615fde0dff07c1d76120ce6b274f39a5641ac7e6",
+      "git_sha": "cb2ca13c21f4980ff81479a6bb3c5e20424bd6c1",
+      "repository_path": "router-switch/cisco/20261213_4series/ab2fbec8356856282bbc29d2_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "94a4271bf3412bd99eb23af6",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200-24pxg-a.webp",
+      "source_sha256": "d058c9a4c6006a3f56ed53e558839b939aeec8395722836cd86fd0d26c3db0be",
+      "sha256": "6fef1e5968aad380fec25152fe7f08503dcee8c6833eeedf04b98ccb72b3cf98",
+      "git_sha": "b0498d4fbb225e8bf927bee64c828c866a5acc97",
+      "repository_path": "router-switch/cisco/20261213_4series/94a4271bf3412bd99eb23af6_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "e4bc472afaff4883519ef5c7",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-catalyst-9200-switches_31.webp",
+      "source_sha256": "d058c9a4c6006a3f56ed53e558839b939aeec8395722836cd86fd0d26c3db0be",
+      "sha256": "6fef1e5968aad380fec25152fe7f08503dcee8c6833eeedf04b98ccb72b3cf98",
+      "git_sha": "b0498d4fbb225e8bf927bee64c828c866a5acc97",
+      "repository_path": "router-switch/cisco/20261213_4series/e4bc472afaff4883519ef5c7_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "1936a02c749971e8cf9cf4a6",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/f/i/file_26.webp",
+      "source_sha256": "d8ed29cd1bb707bb727e0427dd0f53f0e57863b4e903f460946bea6fe0f0e9fc",
+      "sha256": "0c87ffc17bd8087c77f66ef3838015db71bd2d98449dc528df7fe820ab63bc6a",
+      "git_sha": "f2143bbf0e3e8d64e399256a02517804207d7a07",
+      "repository_path": "router-switch/cisco/20261213_4series/1936a02c749971e8cf9cf4a6_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "9a4a1b23374bf2ffdb3b00e3",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-catalyst-9200-switches_29.webp",
+      "source_sha256": "d058c9a4c6006a3f56ed53e558839b939aeec8395722836cd86fd0d26c3db0be",
+      "sha256": "6fef1e5968aad380fec25152fe7f08503dcee8c6833eeedf04b98ccb72b3cf98",
+      "git_sha": "b0498d4fbb225e8bf927bee64c828c866a5acc97",
+      "repository_path": "router-switch/cisco/20261213_4series/9a4a1b23374bf2ffdb3b00e3_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "ab9db79d99f1068d91e96342",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200-48pxg-e_1.webp",
+      "source_sha256": "5890e21b284e397a554efb9cfe7698b523f8f29e40c6b23d34cd49820797a6be",
+      "sha256": "8263f8285a371f88ce0c174da8e2e2425e250edf2577d54cb44c3603fe7dea1b",
+      "git_sha": "130f0f5aa7f45007f6afcb16bf72bcd6070fdfe3",
+      "repository_path": "router-switch/cisco/20261213_4series/ab9db79d99f1068d91e96342_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "a6803d6acd6acb76a631d7e1",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200cx-12t-2x2g-e.webp",
+      "source_sha256": "2f1e57a3ef5dbd1faccf4e41bbcd7f9c71504b4e05e55278fb852f5c81d4d8aa",
+      "sha256": "a24cb130050dc69e7fd8f2d8738d6379058c77559f4eb7483d9daf5617d30143",
+      "git_sha": "74c2dda234d0db3ca7e00d565b05259b5c05af9e",
+      "repository_path": "router-switch/cisco/20261213_4series/a6803d6acd6acb76a631d7e1_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "3ffa2c79b19931f1fb268141",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-catalyst-9200-switches_26.webp",
+      "source_sha256": "d058c9a4c6006a3f56ed53e558839b939aeec8395722836cd86fd0d26c3db0be",
+      "sha256": "6fef1e5968aad380fec25152fe7f08503dcee8c6833eeedf04b98ccb72b3cf98",
+      "git_sha": "b0498d4fbb225e8bf927bee64c828c866a5acc97",
+      "repository_path": "router-switch/cisco/20261213_4series/3ffa2c79b19931f1fb268141_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b41275e92426d354e5473415",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200l-48pl-4x-a_1.webp",
+      "source_sha256": "659763a88abc9675620293c53b408022003bfe29bf1578d2822c7274dd126c46",
+      "sha256": "b5ab594801792ad442c4e806cb8b6aadb29d60929f598128fe3c09d2027209d8",
+      "git_sha": "06102abd3a7980dd5286273b8a4ff3140b8979fa",
+      "repository_path": "router-switch/cisco/20261213_4series/b41275e92426d354e5473415_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "344183dbc800aa71768945d1",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200cx-12p-2x2g-e-1_1.webp",
+      "source_sha256": "709b76a11da10764659ebb76e81e52da4fb5027de3a3155ac3400a44a5e66cb1",
+      "sha256": "7c524c06ce0211ca5485223ac22cc7272ed042cc73529cbc6ee2515b73a68c7f",
+      "git_sha": "41442c8e95f58f1e3715eae9187fd809a8baf779",
+      "repository_path": "router-switch/cisco/20261213_4series/344183dbc800aa71768945d1_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "1cefd597d73360267fa5faae",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200l-48pl-4x-e_1.webp",
+      "source_sha256": "659763a88abc9675620293c53b408022003bfe29bf1578d2822c7274dd126c46",
+      "sha256": "b5ab594801792ad442c4e806cb8b6aadb29d60929f598128fe3c09d2027209d8",
+      "git_sha": "06102abd3a7980dd5286273b8a4ff3140b8979fa",
+      "repository_path": "router-switch/cisco/20261213_4series/1cefd597d73360267fa5faae_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "4865c41cf031a5c3b174c343",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200cx-12p-2x2g-a.webp",
+      "source_sha256": "2f1e57a3ef5dbd1faccf4e41bbcd7f9c71504b4e05e55278fb852f5c81d4d8aa",
+      "sha256": "a24cb130050dc69e7fd8f2d8738d6379058c77559f4eb7483d9daf5617d30143",
+      "git_sha": "74c2dda234d0db3ca7e00d565b05259b5c05af9e",
+      "repository_path": "router-switch/cisco/20261213_4series/4865c41cf031a5c3b174c343_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "2c6da613043de5c5c48604a7",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200l48pxg4xedurf_1.webp",
+      "source_sha256": "659763a88abc9675620293c53b408022003bfe29bf1578d2822c7274dd126c46",
+      "sha256": "b5ab594801792ad442c4e806cb8b6aadb29d60929f598128fe3c09d2027209d8",
+      "git_sha": "06102abd3a7980dd5286273b8a4ff3140b8979fa",
+      "repository_path": "router-switch/cisco/20261213_4series/2c6da613043de5c5c48604a7_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "6fbce47b7fcce61f3bf20d96",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9200cx-12t-2x2g-a.webp",
+      "source_sha256": "2f1e57a3ef5dbd1faccf4e41bbcd7f9c71504b4e05e55278fb852f5c81d4d8aa",
+      "sha256": "a24cb130050dc69e7fd8f2d8738d6379058c77559f4eb7483d9daf5617d30143",
+      "git_sha": "74c2dda234d0db3ca7e00d565b05259b5c05af9e",
+      "repository_path": "router-switch/cisco/20261213_4series/6fbce47b7fcce61f3bf20d96_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "12df54c631c2840b64a179c4",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/f/i/file_27.webp",
+      "source_sha256": "d8ed29cd1bb707bb727e0427dd0f53f0e57863b4e903f460946bea6fe0f0e9fc",
+      "sha256": "0c87ffc17bd8087c77f66ef3838015db71bd2d98449dc528df7fe820ab63bc6a",
+      "git_sha": "f2143bbf0e3e8d64e399256a02517804207d7a07",
+      "repository_path": "router-switch/cisco/20261213_4series/12df54c631c2840b64a179c4_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "e48445ea0ba01eb5afa0bf81",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-24p-a.webp",
+      "source_sha256": "278216646784aa36d10944263ebff46a7fe353a363c01d5a2abc38ad3e938450",
+      "sha256": "525c175cd9f92f05fc7bbc269977ebde24a72b1d9e912b4dcbd544bb4527a140",
+      "git_sha": "a391b6bfd1a4835a789fd6246a747c48e5452eb9",
+      "repository_path": "router-switch/cisco/20261213_4series/e48445ea0ba01eb5afa0bf81_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "47f8fde775de72549cfbb9bb",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-24t-e.webp",
+      "source_sha256": "3626caa7ea9a12305863a9789516f8c71758f9e463d6c522501a6e94ec94617d",
+      "sha256": "e658cacb6e0a61a4b47794ab7543040d8746a82b336f43eba554e5d7489e2ee1",
+      "git_sha": "147a599bb1f95c715f8c61c65398366939b41432",
+      "repository_path": "router-switch/cisco/20261213_4series/47f8fde775de72549cfbb9bb_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "3ee1ba5457c2cdf6a3a882cb",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48t-a.webp",
+      "source_sha256": "cb0b0486e0eaf0ee09ae5d123170572ace22d634463deaf44c5c4af149c0d4d2",
+      "sha256": "27bc204e0f71a0d1459c743db95021e0b99c5572af74f82fd607c9f439b067a2",
+      "git_sha": "8ca5d0f3c2f20e3fbf8d01a0aae41bacbcbb624c",
+      "repository_path": "router-switch/cisco/20261213_4series/3ee1ba5457c2cdf6a3a882cb_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b9584daf48b2def086711c7d",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48p-a.webp",
+      "source_sha256": "cb0b0486e0eaf0ee09ae5d123170572ace22d634463deaf44c5c4af149c0d4d2",
+      "sha256": "27bc204e0f71a0d1459c743db95021e0b99c5572af74f82fd607c9f439b067a2",
+      "git_sha": "8ca5d0f3c2f20e3fbf8d01a0aae41bacbcbb624c",
+      "repository_path": "router-switch/cisco/20261213_4series/b9584daf48b2def086711c7d_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "8f3db245f51aa1aa2ff40d09",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-24p-e.webp",
+      "source_sha256": "278216646784aa36d10944263ebff46a7fe353a363c01d5a2abc38ad3e938450",
+      "sha256": "525c175cd9f92f05fc7bbc269977ebde24a72b1d9e912b4dcbd544bb4527a140",
+      "git_sha": "a391b6bfd1a4835a789fd6246a747c48e5452eb9",
+      "repository_path": "router-switch/cisco/20261213_4series/8f3db245f51aa1aa2ff40d09_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "2854362da14f0e108feca479",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48p-e.webp",
+      "source_sha256": "cb0b0486e0eaf0ee09ae5d123170572ace22d634463deaf44c5c4af149c0d4d2",
+      "sha256": "27bc204e0f71a0d1459c743db95021e0b99c5572af74f82fd607c9f439b067a2",
+      "git_sha": "8ca5d0f3c2f20e3fbf8d01a0aae41bacbcbb624c",
+      "repository_path": "router-switch/cisco/20261213_4series/2854362da14f0e108feca479_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "0d5f9ca4eb266bce64bb5ab9",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48t-e.webp",
+      "source_sha256": "0254b74689e6fca39be0aac475f1e6a15e8ec5cc2afd3adf02d0d10412ac3ae1",
+      "sha256": "fbf773d0ad10fe0edc74f2c6b971c0596775e880164b724a437b675156b955d6",
+      "git_sha": "7de90d332c004e3bfab13d8e2a88635a1ba7c2a1",
+      "repository_path": "router-switch/cisco/20261213_4series/0d5f9ca4eb266bce64bb5ab9_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "d55f65a156d79cd089168123",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48u-a-1_2.webp",
+      "source_sha256": "bbb3a1924c777b2efa079133920cff6a2865ef3a14f5e204ea72f0bb4c8eee3e",
+      "sha256": "179e4b0a593edaea8ee4bafa655ae774d7bd7c087aa294e384621f1905baed8b",
+      "git_sha": "fc6f54dfa0db018c640b05eaacdd6204206d6436",
+      "repository_path": "router-switch/cisco/20261213_4series/d55f65a156d79cd089168123_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "e248704c26bc05d2b946065d",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48-u-e-1.webp",
+      "source_sha256": "83d5ce2d4d9b0a7c79fd70a5d30a63059afdb667af8a80c79139b6bff31c22f3",
+      "sha256": "2bd07f382c8cf5286cee7b96a2b123757fc2cffe52eda51f6e5535060bbd1e08",
+      "git_sha": "7fc53b3bf2057281a77946f306f6f78cf8697dc6",
+      "repository_path": "router-switch/cisco/20261213_4series/e248704c26bc05d2b946065d_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "aea170e8cfc949e17ac6c3ca",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-24s-a_1.webp",
+      "source_sha256": "50f30f74f59167dc4fff35d0a0adbc23275ad6aebdcaff737766c34e724b6e2e",
+      "sha256": "c1c460d48c9146c15544146dc324428b937cd78c75880f6d4c52154d67905120",
+      "git_sha": "cd4f667ed11e03fbd064459e7bd7c7f3047cd288",
+      "repository_path": "router-switch/cisco/20261213_4series/aea170e8cfc949e17ac6c3ca_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b1f65126dd81bfb50eb55310",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300l-24p-4g-a-1_1.webp",
+      "source_sha256": "1b3f1eb2ee3b3915dbefd95c9ad09cdb34d1f655badf0e5a7a01ee120a9a69f0",
+      "sha256": "5ef59b8475c7b2a6c32cf93f23050351d7cb1cae3a9a8d5933ee3bbb7b429554",
+      "git_sha": "3816920069ea9c643d64a3f91bf1bfecfc895701",
+      "repository_path": "router-switch/cisco/20261213_4series/b1f65126dd81bfb50eb55310_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "0f37d0750e01c1dda3507f1a",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-24s-e_1.webp",
+      "source_sha256": "50f30f74f59167dc4fff35d0a0adbc23275ad6aebdcaff737766c34e724b6e2e",
+      "sha256": "c1c460d48c9146c15544146dc324428b937cd78c75880f6d4c52154d67905120",
+      "git_sha": "cd4f667ed11e03fbd064459e7bd7c7f3047cd288",
+      "repository_path": "router-switch/cisco/20261213_4series/0f37d0750e01c1dda3507f1a_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "8fd35e0cd7fca747c9018b2b",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300l-24t-4x-a-1_1.webp",
+      "source_sha256": "1b3f1eb2ee3b3915dbefd95c9ad09cdb34d1f655badf0e5a7a01ee120a9a69f0",
+      "sha256": "5ef59b8475c7b2a6c32cf93f23050351d7cb1cae3a9a8d5933ee3bbb7b429554",
+      "git_sha": "3816920069ea9c643d64a3f91bf1bfecfc895701",
+      "repository_path": "router-switch/cisco/20261213_4series/8fd35e0cd7fca747c9018b2b_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "61fa2c2ee7adcb20a3b706a1",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48s-a-1_1.webp",
+      "source_sha256": "4dc4b6bf4f90a9ddd90cd7dda7875abd3aec6754b11d762ed9f91d1414f604c0",
+      "sha256": "81d4bf6d8391522d3d789cfb9a3d52b5e252a6403dd275cc5607b1401f802bec",
+      "git_sha": "c28c5633931851f65e30e170789931e582151cc1",
+      "repository_path": "router-switch/cisco/20261213_4series/61fa2c2ee7adcb20a3b706a1_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b1c1b485fbf656d5162f19b2",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300l-24p-4x-a-1_1.webp",
+      "source_sha256": "1b3f1eb2ee3b3915dbefd95c9ad09cdb34d1f655badf0e5a7a01ee120a9a69f0",
+      "sha256": "5ef59b8475c7b2a6c32cf93f23050351d7cb1cae3a9a8d5933ee3bbb7b429554",
+      "git_sha": "3816920069ea9c643d64a3f91bf1bfecfc895701",
+      "repository_path": "router-switch/cisco/20261213_4series/b1c1b485fbf656d5162f19b2_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "5c2fea4069b9609bb9a403c8",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300l-24t-4g-e.webp",
+      "source_sha256": "278216646784aa36d10944263ebff46a7fe353a363c01d5a2abc38ad3e938450",
+      "sha256": "525c175cd9f92f05fc7bbc269977ebde24a72b1d9e912b4dcbd544bb4527a140",
+      "git_sha": "a391b6bfd1a4835a789fd6246a747c48e5452eb9",
+      "repository_path": "router-switch/cisco/20261213_4series/5c2fea4069b9609bb9a403c8_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "dd924cf444874a3087489f0a",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300l-48p-4x-e.webp",
+      "source_sha256": "0254b74689e6fca39be0aac475f1e6a15e8ec5cc2afd3adf02d0d10412ac3ae1",
+      "sha256": "fbf773d0ad10fe0edc74f2c6b971c0596775e880164b724a437b675156b955d6",
+      "git_sha": "7de90d332c004e3bfab13d8e2a88635a1ba7c2a1",
+      "repository_path": "router-switch/cisco/20261213_4series/dd924cf444874a3087489f0a_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "7fa6938b6fab69cd65a6aed4",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300l-24p-4g-e.webp",
+      "source_sha256": "278216646784aa36d10944263ebff46a7fe353a363c01d5a2abc38ad3e938450",
+      "sha256": "525c175cd9f92f05fc7bbc269977ebde24a72b1d9e912b4dcbd544bb4527a140",
+      "git_sha": "a391b6bfd1a4835a789fd6246a747c48e5452eb9",
+      "repository_path": "router-switch/cisco/20261213_4series/7fa6938b6fab69cd65a6aed4_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "8491f1f0db21efe49b32dfc6",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300l-24p-4x-e.webp",
+      "source_sha256": "278216646784aa36d10944263ebff46a7fe353a363c01d5a2abc38ad3e938450",
+      "sha256": "525c175cd9f92f05fc7bbc269977ebde24a72b1d9e912b4dcbd544bb4527a140",
+      "git_sha": "a391b6bfd1a4835a789fd6246a747c48e5452eb9",
+      "repository_path": "router-switch/cisco/20261213_4series/8491f1f0db21efe49b32dfc6_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "8880064fd60cccf7f8567f8e",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-catalyst-9300l-switches_15.webp",
+      "source_sha256": "050b400e4af93e7adc35b79a9d2fc712eb5e9e6c731bdb1fefb78f852781dd9c",
+      "sha256": "1fc436cc94da1b6298a6f4eab49af7ea764b7b01a084114ba7ef6b47268123e2",
+      "git_sha": "db3c88aaf61dad819ef55868f12438685ecf7003",
+      "repository_path": "router-switch/cisco/20261213_4series/8880064fd60cccf7f8567f8e_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b655eefbe85dfa046d187650",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300l-24t-4x-e.webp",
+      "source_sha256": "278216646784aa36d10944263ebff46a7fe353a363c01d5a2abc38ad3e938450",
+      "sha256": "525c175cd9f92f05fc7bbc269977ebde24a72b1d9e912b4dcbd544bb4527a140",
+      "git_sha": "a391b6bfd1a4835a789fd6246a747c48e5452eb9",
+      "repository_path": "router-switch/cisco/20261213_4series/b655eefbe85dfa046d187650_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "a0c233d2994bf23539852ffd",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300l-48t-4g-a-1_1.webp",
+      "source_sha256": "c0bc01ae2a7c1eb2d8d9efcec5c5d0dca8c7e0d390bb6a7950d22a981b7d5c08",
+      "sha256": "fa41b57a24f535f8c1f358c9ea5bd278995ba56128504de3190e891b14f87f3e",
+      "git_sha": "e09201a739a10aeae7a7f03040b84899d17b83c8",
+      "repository_path": "router-switch/cisco/20261213_4series/a0c233d2994bf23539852ffd_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "fba8d5a363001175a754cfde",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300l-48p-4g-e.webp",
+      "source_sha256": "0254b74689e6fca39be0aac475f1e6a15e8ec5cc2afd3adf02d0d10412ac3ae1",
+      "sha256": "fbf773d0ad10fe0edc74f2c6b971c0596775e880164b724a437b675156b955d6",
+      "git_sha": "7de90d332c004e3bfab13d8e2a88635a1ba7c2a1",
+      "repository_path": "router-switch/cisco/20261213_4series/fba8d5a363001175a754cfde_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "069e7244f568ae9864d9cc9a",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48h-a.webp",
+      "source_sha256": "b22875540e37dee88477a6cad0c836cef5f2e28d24772b8eeb419add12da961a",
+      "sha256": "b070bd82d17ba2c46dbb0648e50778ee0a7ab2c2de87ba7af42f0b5f2670b31c",
+      "git_sha": "7a7c2d982b9416b3559287d481fa535f1cb6e6a3",
+      "repository_path": "router-switch/cisco/20261213_4series/069e7244f568ae9864d9cc9a_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "2331c8fef5ece50c48217a06",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48ub-a_1.webp",
+      "source_sha256": "9f0b81448d1a6393a26fcc2e9bc31ed2b7b38b70cd93e2e2921a708c969c92a0",
+      "sha256": "3abae46623bd4e0816488b5e2d5f429a71be3ebf94b6d48d8ceb99590bb073c1",
+      "git_sha": "9cb801ddd58bda359fe01fe77584c26b2916676d",
+      "repository_path": "router-switch/cisco/20261213_4series/2331c8fef5ece50c48217a06_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "0876a75fffe33691ca2ea0d4",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-24t-a.webp",
+      "source_sha256": "3626caa7ea9a12305863a9789516f8c71758f9e463d6c522501a6e94ec94617d",
+      "sha256": "e658cacb6e0a61a4b47794ab7543040d8746a82b336f43eba554e5d7489e2ee1",
+      "git_sha": "147a599bb1f95c715f8c61c65398366939b41432",
+      "repository_path": "router-switch/cisco/20261213_4series/0876a75fffe33691ca2ea0d4_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "377b600cfe96dfa5c27ac9a4",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-24ux-e-1_3.webp",
+      "source_sha256": "faa5092fcca0a8cfc4659f96130f0df56d74b8c39875be99152d01fb15a59d4a",
+      "sha256": "2dd023085c4b50e44b65b58ec840b395fd0e2027f56400df3620ccd06fe0820f",
+      "git_sha": "bec32f9c56cc094177bc2437e2441b731ea14b75",
+      "repository_path": "router-switch/cisco/20261213_4series/377b600cfe96dfa5c27ac9a4_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "7589e0ec96f555ed6c030e85",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-24ux-a-1_3.webp",
+      "source_sha256": "faa5092fcca0a8cfc4659f96130f0df56d74b8c39875be99152d01fb15a59d4a",
+      "sha256": "2dd023085c4b50e44b65b58ec840b395fd0e2027f56400df3620ccd06fe0820f",
+      "git_sha": "bec32f9c56cc094177bc2437e2441b731ea14b75",
+      "repository_path": "router-switch/cisco/20261213_4series/7589e0ec96f555ed6c030e85_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "9d59217b97fdc07a6bf8f25d",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-24-u-a-1.webp",
+      "source_sha256": "22affd950fb472d2951903086cd98d1011d3d3663d308a2b7eece238d1121593",
+      "sha256": "d951372ecf7315913b42b1b967082af1f01d6ff81602f2474d34efb126a6678b",
+      "git_sha": "9df235fca98a2ef855fec15c0d025c05283baa4d",
+      "repository_path": "router-switch/cisco/20261213_4series/9d59217b97fdc07a6bf8f25d_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "2d11e2cff53282a7de0d600c",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-24-u-e-1.webp",
+      "source_sha256": "22affd950fb472d2951903086cd98d1011d3d3663d308a2b7eece238d1121593",
+      "sha256": "d951372ecf7315913b42b1b967082af1f01d6ff81602f2474d34efb126a6678b",
+      "git_sha": "9df235fca98a2ef855fec15c0d025c05283baa4d",
+      "repository_path": "router-switch/cisco/20261213_4series/2d11e2cff53282a7de0d600c_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "735b09ac6a5bfed579eaeb21",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48uxm-a-1_2.webp",
+      "source_sha256": "bbb3a1924c777b2efa079133920cff6a2865ef3a14f5e204ea72f0bb4c8eee3e",
+      "sha256": "179e4b0a593edaea8ee4bafa655ae774d7bd7c087aa294e384621f1905baed8b",
+      "git_sha": "fc6f54dfa0db018c640b05eaacdd6204206d6436",
+      "repository_path": "router-switch/cisco/20261213_4series/735b09ac6a5bfed579eaeb21_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "8a7a5558699272410f4828c4",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48uxm-e-1.webp",
+      "source_sha256": "07f9fb07e0d8447431fb4d0f1f5e59a142a2809da6c4273acadb8c6905d4d289",
+      "sha256": "4cb709f9d694bab501eb184132d7112b238af843640ba47c15d22f3f83dfce71",
+      "git_sha": "e89e2065e004496c93e5d221cf9f88d83f192396",
+      "repository_path": "router-switch/cisco/20261213_4series/8a7a5558699272410f4828c4_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "2750cb39d294e8acf7d4ae99",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-catalyst-9300l-switches_1.webp",
+      "source_sha256": "050b400e4af93e7adc35b79a9d2fc712eb5e9e6c731bdb1fefb78f852781dd9c",
+      "sha256": "1fc436cc94da1b6298a6f4eab49af7ea764b7b01a084114ba7ef6b47268123e2",
+      "git_sha": "db3c88aaf61dad819ef55868f12438685ecf7003",
+      "repository_path": "router-switch/cisco/20261213_4series/2750cb39d294e8acf7d4ae99_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b6c28953c9691b41e633889b",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300l-48p-4x-a-1_1.webp",
+      "source_sha256": "c0bc01ae2a7c1eb2d8d9efcec5c5d0dca8c7e0d390bb6a7950d22a981b7d5c08",
+      "sha256": "fa41b57a24f535f8c1f358c9ea5bd278995ba56128504de3190e891b14f87f3e",
+      "git_sha": "e09201a739a10aeae7a7f03040b84899d17b83c8",
+      "repository_path": "router-switch/cisco/20261213_4series/b6c28953c9691b41e633889b_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "1f84055d8154388498905b0c",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300l-48t-4g-e.webp",
+      "source_sha256": "0254b74689e6fca39be0aac475f1e6a15e8ec5cc2afd3adf02d0d10412ac3ae1",
+      "sha256": "fbf773d0ad10fe0edc74f2c6b971c0596775e880164b724a437b675156b955d6",
+      "git_sha": "7de90d332c004e3bfab13d8e2a88635a1ba7c2a1",
+      "repository_path": "router-switch/cisco/20261213_4series/1f84055d8154388498905b0c_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "c063ae875ef649a39078c161",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-catalyst-9300l-switches_19.webp",
+      "source_sha256": "050b400e4af93e7adc35b79a9d2fc712eb5e9e6c731bdb1fefb78f852781dd9c",
+      "sha256": "1fc436cc94da1b6298a6f4eab49af7ea764b7b01a084114ba7ef6b47268123e2",
+      "git_sha": "db3c88aaf61dad819ef55868f12438685ecf7003",
+      "repository_path": "router-switch/cisco/20261213_4series/c063ae875ef649a39078c161_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "9097fb1a55bbdb612cf01f32",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48un-a.webp",
+      "source_sha256": "26822a3653db2783aaf14e1ee9bb69b434a50288ee16b4073f824f3a0d197526",
+      "sha256": "66f65072d08f61b201694563bd187286bb853d202a55f8cdb54c76db030d649c",
+      "git_sha": "c9ef0793b02e2feb28a21f0f8564c59498ef3e07",
+      "repository_path": "router-switch/cisco/20261213_4series/9097fb1a55bbdb612cf01f32_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "bd38e2d855c6ae26fbb08dc8",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300l-48t-4x-10e_1.webp",
+      "source_sha256": "2b7752e6f0f35a01a6f9a49ea911940403bf23a4ca2b5f1acb53353f588871d1",
+      "sha256": "ca8ebc4c942e9b25119b1ff17309fea5352370ae3db52033318539a983023462",
+      "git_sha": "3e0cbd1b04c947d3026137647b50aa9f21bb8429",
+      "repository_path": "router-switch/cisco/20261213_4series/bd38e2d855c6ae26fbb08dc8_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "bc5f021b89421d3754b16e95",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48u-1a_1.webp",
+      "source_sha256": "56cec9dd7c89b7bddac348ecbc1c271f77563beb5bc14a6fdfe22d9ffd76623c",
+      "sha256": "4f06bd5c168bd8379e96bd7b49b945aaec147e054dcb35c77460af65b90fad20",
+      "git_sha": "2f7f76117fa0b5be60328d8da802376270cb733e",
+      "repository_path": "router-switch/cisco/20261213_4series/bc5f021b89421d3754b16e95_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "ab83574acbba230149e76942",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48t-1a_1.webp",
+      "source_sha256": "56cec9dd7c89b7bddac348ecbc1c271f77563beb5bc14a6fdfe22d9ffd76623c",
+      "sha256": "4f06bd5c168bd8379e96bd7b49b945aaec147e054dcb35c77460af65b90fad20",
+      "git_sha": "2f7f76117fa0b5be60328d8da802376270cb733e",
+      "repository_path": "router-switch/cisco/20261213_4series/ab83574acbba230149e76942_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "e54646344ccd6d52733338ed",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-24uxb-e-1_1.webp",
+      "source_sha256": "faa5092fcca0a8cfc4659f96130f0df56d74b8c39875be99152d01fb15a59d4a",
+      "sha256": "2dd023085c4b50e44b65b58ec840b395fd0e2027f56400df3620ccd06fe0820f",
+      "git_sha": "bec32f9c56cc094177bc2437e2441b731ea14b75",
+      "repository_path": "router-switch/cisco/20261213_4series/e54646344ccd6d52733338ed_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "02e8f04a74eed7037125e848",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48p-1a_1.webp",
+      "source_sha256": "56cec9dd7c89b7bddac348ecbc1c271f77563beb5bc14a6fdfe22d9ffd76623c",
+      "sha256": "4f06bd5c168bd8379e96bd7b49b945aaec147e054dcb35c77460af65b90fad20",
+      "git_sha": "2f7f76117fa0b5be60328d8da802376270cb733e",
+      "repository_path": "router-switch/cisco/20261213_4series/02e8f04a74eed7037125e848_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "d371229719dc9d98ac1bf4a5",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-24uxb-a_1.webp",
+      "source_sha256": "7d5b31d49928e0ed74106228dcd7384c3772c083e19ee33c54f4a8cfe15ca863",
+      "sha256": "0c26fb340016cfd429b42f5f2b8d45269910782fcc01a66cb1c1dda5bbaeeb02",
+      "git_sha": "ce1287334ed341606bb6be020457c8ddb330abf1",
+      "repository_path": "router-switch/cisco/20261213_4series/d371229719dc9d98ac1bf4a5_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "45be9d351a5ee01f3766b93c",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-24ub-e_1.webp",
+      "source_sha256": "7d5b31d49928e0ed74106228dcd7384c3772c083e19ee33c54f4a8cfe15ca863",
+      "sha256": "0c26fb340016cfd429b42f5f2b8d45269910782fcc01a66cb1c1dda5bbaeeb02",
+      "git_sha": "ce1287334ed341606bb6be020457c8ddb330abf1",
+      "repository_path": "router-switch/cisco/20261213_4series/45be9d351a5ee01f3766b93c_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "a1e300a011e7d49cf178df8c",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48h-1a_1.webp",
+      "source_sha256": "56cec9dd7c89b7bddac348ecbc1c271f77563beb5bc14a6fdfe22d9ffd76623c",
+      "sha256": "4f06bd5c168bd8379e96bd7b49b945aaec147e054dcb35c77460af65b90fad20",
+      "git_sha": "2f7f76117fa0b5be60328d8da802376270cb733e",
+      "repository_path": "router-switch/cisco/20261213_4series/a1e300a011e7d49cf178df8c_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "ecd420d38feea9b37209b48a",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-24ub-a_1.webp",
+      "source_sha256": "7d5b31d49928e0ed74106228dcd7384c3772c083e19ee33c54f4a8cfe15ca863",
+      "sha256": "0c26fb340016cfd429b42f5f2b8d45269910782fcc01a66cb1c1dda5bbaeeb02",
+      "git_sha": "ce1287334ed341606bb6be020457c8ddb330abf1",
+      "repository_path": "router-switch/cisco/20261213_4series/ecd420d38feea9b37209b48a_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "ee250ff5d9d85ee3e066ad14",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-1gsx-96_1.webp",
+      "source_sha256": "56cec9dd7c89b7bddac348ecbc1c271f77563beb5bc14a6fdfe22d9ffd76623c",
+      "sha256": "4f06bd5c168bd8379e96bd7b49b945aaec147e054dcb35c77460af65b90fad20",
+      "git_sha": "2f7f76117fa0b5be60328d8da802376270cb733e",
+      "repository_path": "router-switch/cisco/20261213_4series/ee250ff5d9d85ee3e066ad14_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "a77b7bb606660fbc3f18855d",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48-e-a-7_1.webp",
+      "source_sha256": "56cec9dd7c89b7bddac348ecbc1c271f77563beb5bc14a6fdfe22d9ffd76623c",
+      "sha256": "4f06bd5c168bd8379e96bd7b49b945aaec147e054dcb35c77460af65b90fad20",
+      "git_sha": "2f7f76117fa0b5be60328d8da802376270cb733e",
+      "repository_path": "router-switch/cisco/20261213_4series/a77b7bb606660fbc3f18855d_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b57bcb28b18cf632aac776f9",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48u-a-ul_1.webp",
+      "source_sha256": "56cec9dd7c89b7bddac348ecbc1c271f77563beb5bc14a6fdfe22d9ffd76623c",
+      "sha256": "4f06bd5c168bd8379e96bd7b49b945aaec147e054dcb35c77460af65b90fad20",
+      "git_sha": "2f7f76117fa0b5be60328d8da802376270cb733e",
+      "repository_path": "router-switch/cisco/20261213_4series/b57bcb28b18cf632aac776f9_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "9feb1c0cfbf2a022aa31eedc",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48ub-e_1.webp",
+      "source_sha256": "9f0b81448d1a6393a26fcc2e9bc31ed2b7b38b70cd93e2e2921a708c969c92a0",
+      "sha256": "3abae46623bd4e0816488b5e2d5f429a71be3ebf94b6d48d8ceb99590bb073c1",
+      "git_sha": "9cb801ddd58bda359fe01fe77584c26b2916676d",
+      "repository_path": "router-switch/cisco/20261213_4series/9feb1c0cfbf2a022aa31eedc_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "d4b6d923c322f0d1f498aad5",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300l-48p-4g-a-1_1.webp",
+      "source_sha256": "c0bc01ae2a7c1eb2d8d9efcec5c5d0dca8c7e0d390bb6a7950d22a981b7d5c08",
+      "sha256": "fa41b57a24f535f8c1f358c9ea5bd278995ba56128504de3190e891b14f87f3e",
+      "git_sha": "e09201a739a10aeae7a7f03040b84899d17b83c8",
+      "repository_path": "router-switch/cisco/20261213_4series/d4b6d923c322f0d1f498aad5_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "ea62af3e270188fda3c01f2b",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300l-24t-4x-m_1.webp",
+      "source_sha256": "2b7752e6f0f35a01a6f9a49ea911940403bf23a4ca2b5f1acb53353f588871d1",
+      "sha256": "ca8ebc4c942e9b25119b1ff17309fea5352370ae3db52033318539a983023462",
+      "git_sha": "3e0cbd1b04c947d3026137647b50aa9f21bb8429",
+      "repository_path": "router-switch/cisco/20261213_4series/ea62af3e270188fda3c01f2b_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "4a8dea9e82bdc22446847c76",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-catalyst-9300l-switches_8.webp",
+      "source_sha256": "050b400e4af93e7adc35b79a9d2fc712eb5e9e6c731bdb1fefb78f852781dd9c",
+      "sha256": "1fc436cc94da1b6298a6f4eab49af7ea764b7b01a084114ba7ef6b47268123e2",
+      "git_sha": "db3c88aaf61dad819ef55868f12438685ecf7003",
+      "repository_path": "router-switch/cisco/20261213_4series/4a8dea9e82bdc22446847c76_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b7552fa860bcb44d7112286f",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-catalyst-9300l-switches_9.webp",
+      "source_sha256": "050b400e4af93e7adc35b79a9d2fc712eb5e9e6c731bdb1fefb78f852781dd9c",
+      "sha256": "1fc436cc94da1b6298a6f4eab49af7ea764b7b01a084114ba7ef6b47268123e2",
+      "git_sha": "db3c88aaf61dad819ef55868f12438685ecf7003",
+      "repository_path": "router-switch/cisco/20261213_4series/b7552fa860bcb44d7112286f_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "03b63da0dd9705a52b0248ca",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300l-48t-4x-e.webp",
+      "source_sha256": "0254b74689e6fca39be0aac475f1e6a15e8ec5cc2afd3adf02d0d10412ac3ae1",
+      "sha256": "fbf773d0ad10fe0edc74f2c6b971c0596775e880164b724a437b675156b955d6",
+      "git_sha": "7de90d332c004e3bfab13d8e2a88635a1ba7c2a1",
+      "repository_path": "router-switch/cisco/20261213_4series/03b63da0dd9705a52b0248ca_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "e857ef4fe5f517b60e0c93a4",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-catalyst-9300l-switches_18.webp",
+      "source_sha256": "050b400e4af93e7adc35b79a9d2fc712eb5e9e6c731bdb1fefb78f852781dd9c",
+      "sha256": "1fc436cc94da1b6298a6f4eab49af7ea764b7b01a084114ba7ef6b47268123e2",
+      "git_sha": "db3c88aaf61dad819ef55868f12438685ecf7003",
+      "repository_path": "router-switch/cisco/20261213_4series/e857ef4fe5f517b60e0c93a4_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "fb537044dd80b9d016c8d77e",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/9/c9300x-48tx-e.webp",
+      "source_sha256": "e06bf50ec32e77c94abfe6c0fbd86d544c9f2d48048f5df3df5698c4ca9ce611",
+      "sha256": "fbd6e22e079482fdd353b887242513ec635b2038663c97658b9ba1b1b016e819",
+      "git_sha": "67f89db0a0dbe6f0f4d073d8fcf4ff450b96bf84",
+      "repository_path": "router-switch/cisco/20261213_4series/fb537044dd80b9d016c8d77e_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "f90936b227be3084fd3198fc",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48un-e.webp",
+      "source_sha256": "26822a3653db2783aaf14e1ee9bb69b434a50288ee16b4073f824f3a0d197526",
+      "sha256": "66f65072d08f61b201694563bd187286bb853d202a55f8cdb54c76db030d649c",
+      "git_sha": "c9ef0793b02e2feb28a21f0f8564c59498ef3e07",
+      "repository_path": "router-switch/cisco/20261213_4series/f90936b227be3084fd3198fc_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "a9b075aec4514b20356eedac",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/9/c9300x-48hx-a.webp",
+      "source_sha256": "7b336c6ca358c2cc677f4a0221f5be34b08a1551acb66474f4c4bdec87a43311",
+      "sha256": "2a5d30da3201b855b812f9fe891ef13b1982cc949721d37cd6742f86e3efaa9b",
+      "git_sha": "c5347c16bc2e4f2aed89a89a0f66abcda83581c6",
+      "repository_path": "router-switch/cisco/20261213_4series/a9b075aec4514b20356eedac_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "4b898be0c846dec8b8be71f0",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48s-e-1_1.webp",
+      "source_sha256": "bbb3a1924c777b2efa079133920cff6a2865ef3a14f5e204ea72f0bb4c8eee3e",
+      "sha256": "179e4b0a593edaea8ee4bafa655ae774d7bd7c087aa294e384621f1905baed8b",
+      "git_sha": "fc6f54dfa0db018c640b05eaacdd6204206d6436",
+      "repository_path": "router-switch/cisco/20261213_4series/4b898be0c846dec8b8be71f0_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "1686753fbb6aae43d5145cd5",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/9/c9300x-48hx-e.webp",
+      "source_sha256": "53efc9559c589921ede06e428a0e1739b74f14784d110349aad5521ae876ca09",
+      "sha256": "1f49e7672b3d1edfe9b5b42784fa62e2aa527f0741d21be5c7bdccc0f922471d",
+      "git_sha": "ccdee04dc0c8504475335757ab0930b8c81ae8f5",
+      "repository_path": "router-switch/cisco/20261213_4series/1686753fbb6aae43d5145cd5_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "bd8e21eeb982bc7ffbe421dd",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300x-12y-e-1_1.webp",
+      "source_sha256": "32476c4d03f4098ffc69a9c7da80519f0868ce2cb1c7485997e51413f8763173",
+      "sha256": "a241eb6230f1a5073357ba3143787024bd16bee2f72fbbe8a48aca213165b58d",
+      "git_sha": "59abdb80d60dcab38234e5a53ef05c845096603d",
+      "repository_path": "router-switch/cisco/20261213_4series/bd8e21eeb982bc7ffbe421dd_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "532eb924d481928520604748",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300x-48tx-a-1_1.webp",
+      "source_sha256": "41a989f739084d2875989018b1a2ef8142d7173f4186a2d353dbdef196dacb64",
+      "sha256": "27a2bcf7d916b9a53b79cdd52a998b14a8bc1a8988c842612f278f79632143ee",
+      "git_sha": "8b1e23f9a075bc6245dccb1c55449dcea87e8be8",
+      "repository_path": "router-switch/cisco/20261213_4series/532eb924d481928520604748_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "f771bd95478da8f796904711",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300x-12y-a.webp",
+      "source_sha256": "cecaefcdf7238bef063cb18fbeebc761aa8b134d4c9e547f6a0eb0dc502dd509",
+      "sha256": "ac113071b6a32d2dd007d6e4ffbe0017db30a375e60fe630b02eed08e2d185a8",
+      "git_sha": "be87ed73e06d596d60c38cb9a072a1b866e2ce13",
+      "repository_path": "router-switch/cisco/20261213_4series/f771bd95478da8f796904711_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "21fa7c1a5cc377220c826b90",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300x-24y-e-1_1.webp",
+      "source_sha256": "23dda090f45d1b41b0636c76e2955166fe4d5a641a886e62cd5c199128fc0c04",
+      "sha256": "73281663547dac209f0041cd1cfda704b007701e80bc2d3c6ce648f26fb6672a",
+      "git_sha": "616c8f2bde5d2dcdd323c0336297a65e3d583371",
+      "repository_path": "router-switch/cisco/20261213_4series/21fa7c1a5cc377220c826b90_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "a0bd5c48d1a8dcbc78e58e78",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300x-24y-a_1.webp",
+      "source_sha256": "1f33874e18ebc963fabc69ba482875e3185bad9d8170b80d77a12071460ff068",
+      "sha256": "213a427038d6f693b0cc29c534e8ad447cfe512f66c45ecd6529ecda157bbfce",
+      "git_sha": "65c0ff0a7f07fbf0aaf3da13de96f4003acd3596",
+      "repository_path": "router-switch/cisco/20261213_4series/a0bd5c48d1a8dcbc78e58e78_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "0d415d549cd7cef117819eb4",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-switch_21.webp",
+      "source_sha256": "20ad267a0a10b6662e52462e64df365711a3621ecdc64a45ea7cf2fe590d73d9",
+      "sha256": "2b85c0961883b3b9d156e9d9b482a9a2acda51bf53c7e38685065f76436455ef",
+      "git_sha": "b7df6c0db0b9e61ce07e517619f9be0b23d7a7f2",
+      "repository_path": "router-switch/cisco/20261213_4series/0d415d549cd7cef117819eb4_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "ba2d07a3ef975e4f8f7ece5e",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/9/c9300-24h-a.webp",
+      "source_sha256": "9c5b698829e7b82922517c7a8bd0472c611158226fc8af11395319f51c1db666",
+      "sha256": "986c6217a4e6ba3d1ccbe60375d008f147c182c8f9f6bbc57f3e70e60761cf7e",
+      "git_sha": "a6e74c210938165d3e9885ea02f9be00cbdc07f5",
+      "repository_path": "router-switch/cisco/20261213_4series/ba2d07a3ef975e4f8f7ece5e_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "556f927ab8bf0ead68b31f07",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/9/c9300-24h-e.webp",
+      "source_sha256": "112bc61ad249370c80689b8861de14198ba1b705df265553b3991ba71db6153d",
+      "sha256": "194ea1e68bf6197d36f417a0fd2e0359145abd5ce2955e8c2179378c56848960",
+      "git_sha": "d35b2f0fd76393b1b12994c8eb016b2246cc4836",
+      "repository_path": "router-switch/cisco/20261213_4series/556f927ab8bf0ead68b31f07_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "91c47397fe955e454a87ebfb",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/9/c9300x-24hx-a.webp",
+      "source_sha256": "f472233e9d12e51c1fb58598764c7a97c7c37e8a370856fb0efb68fd8e7814c0",
+      "sha256": "53d92dedb6ac86a831f78909d5416c96243e5c984c77cc59e5206750cc8e4c5d",
+      "git_sha": "c8e793441d4cddd6bf29d961c6baa135a724e17b",
+      "repository_path": "router-switch/cisco/20261213_4series/91c47397fe955e454a87ebfb_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "92ec35df2ea163a570cd918e",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/9/c9300x-48hxn-e.webp",
+      "source_sha256": "9e48211ce8586bc7012c0f623fa8c054e8178fd569c9cff56c03c5dab96e7186",
+      "sha256": "ae59f19a31f60ebcfe8f32c8b91473e79a5179664ea2b4c78b621d215a6c828a",
+      "git_sha": "1412257c2545b0b7763c4fdfc298957c684213ce",
+      "repository_path": "router-switch/cisco/20261213_4series/92ec35df2ea163a570cd918e_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "dc5c12cb4e6e92be56476dbf",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/9/c9300x-48hxn-a.webp",
+      "source_sha256": "79e5868cd0289538f1e825431f674b6f7c6c29bc45aea2ec9429030289c776a9",
+      "sha256": "716c3e52ccd93a5c9cec51729eb7dbd6107210f877bb28cf84599a63b3b6c6f9",
+      "git_sha": "7cbe41e2f55f4451f1f7ca54fa80f25926fb14f8",
+      "repository_path": "router-switch/cisco/20261213_4series/dc5c12cb4e6e92be56476dbf_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "c87d062ac888b96f1f0bc266",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/9/c9300x-24hx-e.webp",
+      "source_sha256": "f472233e9d12e51c1fb58598764c7a97c7c37e8a370856fb0efb68fd8e7814c0",
+      "sha256": "53d92dedb6ac86a831f78909d5416c96243e5c984c77cc59e5206750cc8e4c5d",
+      "git_sha": "c8e793441d4cddd6bf29d961c6baa135a724e17b",
+      "repository_path": "router-switch/cisco/20261213_4series/c87d062ac888b96f1f0bc266_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b212bdee31a43ca6d10b976d",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-24ub-e.webp",
+      "source_sha256": "9752103ef67d8440451c7cd03257533d69c8830cd6f308048ea0cb77146a6de0",
+      "sha256": "6ee22b9ac369500cfb35da4471e0910efa01da060044c540076b862abfdad6ac",
+      "git_sha": "0facd060477195819cc3fd95fcf3d9904042ee83",
+      "repository_path": "router-switch/cisco/20261213_4series/b212bdee31a43ca6d10b976d_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "c0b5828695f2c26bebd1b0af",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48ub-e.webp",
+      "source_sha256": "2ca6a211ffa8e6832c024fae91c9229f660b75b8f4ec19caf84b08c89d9c974b",
+      "sha256": "0610725cce9951ded608a2b12408de830613bc4f8c69ba82f29281b4b6c81da1",
+      "git_sha": "0e2569d3f4ab8e657a25b35a18fa4363437408a6",
+      "repository_path": "router-switch/cisco/20261213_4series/c0b5828695f2c26bebd1b0af_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "41e8d69fd23d22a8a73eeadc",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-24uxb-a.webp",
+      "source_sha256": "9752103ef67d8440451c7cd03257533d69c8830cd6f308048ea0cb77146a6de0",
+      "sha256": "6ee22b9ac369500cfb35da4471e0910efa01da060044c540076b862abfdad6ac",
+      "git_sha": "0facd060477195819cc3fd95fcf3d9904042ee83",
+      "repository_path": "router-switch/cisco/20261213_4series/41e8d69fd23d22a8a73eeadc_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "6e9849b3fb5ad93bc253e546",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-48ub-a.webp",
+      "source_sha256": "2ca6a211ffa8e6832c024fae91c9229f660b75b8f4ec19caf84b08c89d9c974b",
+      "sha256": "0610725cce9951ded608a2b12408de830613bc4f8c69ba82f29281b4b6c81da1",
+      "git_sha": "0e2569d3f4ab8e657a25b35a18fa4363437408a6",
+      "repository_path": "router-switch/cisco/20261213_4series/6e9849b3fb5ad93bc253e546_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "090fd9bf945d722c5e99e28f",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-24ub-a.webp",
+      "source_sha256": "9752103ef67d8440451c7cd03257533d69c8830cd6f308048ea0cb77146a6de0",
+      "sha256": "6ee22b9ac369500cfb35da4471e0910efa01da060044c540076b862abfdad6ac",
+      "git_sha": "0facd060477195819cc3fd95fcf3d9904042ee83",
+      "repository_path": "router-switch/cisco/20261213_4series/090fd9bf945d722c5e99e28f_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "03f3b69716bc3c1924273216",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c9300-24uxb-e.webp",
+      "source_sha256": "9752103ef67d8440451c7cd03257533d69c8830cd6f308048ea0cb77146a6de0",
+      "sha256": "6ee22b9ac369500cfb35da4471e0910efa01da060044c540076b862abfdad6ac",
+      "git_sha": "0facd060477195819cc3fd95fcf3d9904042ee83",
+      "repository_path": "router-switch/cisco/20261213_4series/03f3b69716bc3c1924273216_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "16d00dd90c70605de88c07db",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-catalyst-1000-48-ports-switch_4.webp",
+      "source_sha256": "3521ff9ca60e2820615bcab5ce2dede07ec2bebe074559cd134f7587e58e9e1b",
+      "sha256": "f1816f4a8ae7f785e40ce275f06cbb44053188f75b21f58afac3919ef768d36e",
+      "git_sha": "7312830b1380a30408cf56458ad4254717b1f731",
+      "repository_path": "router-switch/cisco/20261213_4series/16d00dd90c70605de88c07db_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "7383f368ca0fd0e2616f406d",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c1200-24p-4g_1.webp",
+      "source_sha256": "0caacd39d5a3018097efe1f417ad92259563d7b83aab8c5d205389103726474d",
+      "sha256": "1134ec95d47629f00b3ce62cf44912023ce39ddd44aff6ef8b4a7668fda24c8e",
+      "git_sha": "07b6172179816fba10d7e1bd64f765bde1d9b615",
+      "repository_path": "router-switch/cisco/20261213_4series/7383f368ca0fd0e2616f406d_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "55a3936eaa475c5f3e5c71ad",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c1200-24fp-4g_1.webp",
+      "source_sha256": "0caacd39d5a3018097efe1f417ad92259563d7b83aab8c5d205389103726474d",
+      "sha256": "1134ec95d47629f00b3ce62cf44912023ce39ddd44aff6ef8b4a7668fda24c8e",
+      "git_sha": "07b6172179816fba10d7e1bd64f765bde1d9b615",
+      "repository_path": "router-switch/cisco/20261213_4series/55a3936eaa475c5f3e5c71ad_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "eca3b0bebe2c15f0f940e346",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c1200-48t-4x_1.webp",
+      "source_sha256": "0665310fd17b9ebe66b26758118f9f6bbdf0b1c88c81597d67214714c549be92",
+      "sha256": "4c4dc7c5ae260d6e26b8951162c8e95ddabe46b35017992af5942e22edbcb126",
+      "git_sha": "b57aa77fbbc8be89007443514e514d8d0711aba4",
+      "repository_path": "router-switch/cisco/20261213_4series/eca3b0bebe2c15f0f940e346_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "dac3d3994f1cbe8335446879",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c1200-48t-4g_1.webp",
+      "source_sha256": "0665310fd17b9ebe66b26758118f9f6bbdf0b1c88c81597d67214714c549be92",
+      "sha256": "4c4dc7c5ae260d6e26b8951162c8e95ddabe46b35017992af5942e22edbcb126",
+      "git_sha": "b57aa77fbbc8be89007443514e514d8d0711aba4",
+      "repository_path": "router-switch/cisco/20261213_4series/dac3d3994f1cbe8335446879_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "d1bfa63a6d16cbb0d24068d4",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c1200-24t-4x_1.webp",
+      "source_sha256": "0caacd39d5a3018097efe1f417ad92259563d7b83aab8c5d205389103726474d",
+      "sha256": "1134ec95d47629f00b3ce62cf44912023ce39ddd44aff6ef8b4a7668fda24c8e",
+      "git_sha": "07b6172179816fba10d7e1bd64f765bde1d9b615",
+      "repository_path": "router-switch/cisco/20261213_4series/d1bfa63a6d16cbb0d24068d4_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b0ceeab054069b310295c716",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c1200-24t-4g_1.webp",
+      "source_sha256": "0caacd39d5a3018097efe1f417ad92259563d7b83aab8c5d205389103726474d",
+      "sha256": "1134ec95d47629f00b3ce62cf44912023ce39ddd44aff6ef8b4a7668fda24c8e",
+      "git_sha": "07b6172179816fba10d7e1bd64f765bde1d9b615",
+      "repository_path": "router-switch/cisco/20261213_4series/b0ceeab054069b310295c716_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "4090ccfc263a2174941268fc",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c1200-24fp-4x_1.webp",
+      "source_sha256": "0caacd39d5a3018097efe1f417ad92259563d7b83aab8c5d205389103726474d",
+      "sha256": "1134ec95d47629f00b3ce62cf44912023ce39ddd44aff6ef8b4a7668fda24c8e",
+      "git_sha": "07b6172179816fba10d7e1bd64f765bde1d9b615",
+      "repository_path": "router-switch/cisco/20261213_4series/4090ccfc263a2174941268fc_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "d0048aa3026693f92c209cec",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c1200-8t-e-2g_1.webp",
+      "source_sha256": "0648694c47d9623da8f1f2cfa6199ff285ad4571dd8047766a433d12459e5158",
+      "sha256": "0aa56ac21942f4659d962644fafaf25c1d122283609bd30fb49d820815544275",
+      "git_sha": "bae0d55303d01bd78111df3c10f87f156d72558f",
+      "repository_path": "router-switch/cisco/20261213_4series/d0048aa3026693f92c209cec_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "7746f4953574b24321084d55",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c1200-8t-d_1.webp",
+      "source_sha256": "0648694c47d9623da8f1f2cfa6199ff285ad4571dd8047766a433d12459e5158",
+      "sha256": "0aa56ac21942f4659d962644fafaf25c1d122283609bd30fb49d820815544275",
+      "git_sha": "bae0d55303d01bd78111df3c10f87f156d72558f",
+      "repository_path": "router-switch/cisco/20261213_4series/7746f4953574b24321084d55_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "629b09d775e91cdfa0f71638",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c1200-8p-e-2g_1.webp",
+      "source_sha256": "0648694c47d9623da8f1f2cfa6199ff285ad4571dd8047766a433d12459e5158",
+      "sha256": "0aa56ac21942f4659d962644fafaf25c1d122283609bd30fb49d820815544275",
+      "git_sha": "bae0d55303d01bd78111df3c10f87f156d72558f",
+      "repository_path": "router-switch/cisco/20261213_4series/629b09d775e91cdfa0f71638_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "7bf2c5a916ef52703a4c1496",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c1200-8fp-2g_1.webp",
+      "source_sha256": "0648694c47d9623da8f1f2cfa6199ff285ad4571dd8047766a433d12459e5158",
+      "sha256": "0aa56ac21942f4659d962644fafaf25c1d122283609bd30fb49d820815544275",
+      "git_sha": "bae0d55303d01bd78111df3c10f87f156d72558f",
+      "repository_path": "router-switch/cisco/20261213_4series/7bf2c5a916ef52703a4c1496_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "f8519328dceee17a99118ca4",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c1200-16p-2g_1.webp",
+      "source_sha256": "dac4d06875255c3d6434d76c9e348991a94c550b499512e103dd93e1aabf12ee",
+      "sha256": "8bb79048bf1302a738510a0aa4a47acef6a8085d11908c2ad21c751aaa7cc0de",
+      "git_sha": "7d960e1888159efb9c332047fd7f024d5efbe56d",
+      "repository_path": "router-switch/cisco/20261213_4series/f8519328dceee17a99118ca4_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "0be2944fe31dd98913898141",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c1200-48p-4x_1.webp",
+      "source_sha256": "0665310fd17b9ebe66b26758118f9f6bbdf0b1c88c81597d67214714c549be92",
+      "sha256": "4c4dc7c5ae260d6e26b8951162c8e95ddabe46b35017992af5942e22edbcb126",
+      "git_sha": "b57aa77fbbc8be89007443514e514d8d0711aba4",
+      "repository_path": "router-switch/cisco/20261213_4series/0be2944fe31dd98913898141_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "f447a7f3b1b05aa2e87ecc37",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c1200-24p-4x_1.webp",
+      "source_sha256": "0caacd39d5a3018097efe1f417ad92259563d7b83aab8c5d205389103726474d",
+      "sha256": "1134ec95d47629f00b3ce62cf44912023ce39ddd44aff6ef8b4a7668fda24c8e",
+      "git_sha": "07b6172179816fba10d7e1bd64f765bde1d9b615",
+      "repository_path": "router-switch/cisco/20261213_4series/f447a7f3b1b05aa2e87ecc37_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "8523e367665c85175dfa2a83",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c1200-48p-4g_1.webp",
+      "source_sha256": "0665310fd17b9ebe66b26758118f9f6bbdf0b1c88c81597d67214714c549be92",
+      "sha256": "4c4dc7c5ae260d6e26b8951162c8e95ddabe46b35017992af5942e22edbcb126",
+      "git_sha": "b57aa77fbbc8be89007443514e514d8d0711aba4",
+      "repository_path": "router-switch/cisco/20261213_4series/8523e367665c85175dfa2a83_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "394b49f2eeb451a7efae4c3b",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/c/i/cisco-c1200-16t-2g_1.webp",
+      "source_sha256": "dac4d06875255c3d6434d76c9e348991a94c550b499512e103dd93e1aabf12ee",
+      "sha256": "8bb79048bf1302a738510a0aa4a47acef6a8085d11908c2ad21c751aaa7cc0de",
+      "git_sha": "7d960e1888159efb9c332047fd7f024d5efbe56d",
+      "repository_path": "router-switch/cisco/20261213_4series/394b49f2eeb451a7efae4c3b_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  ]
+}
