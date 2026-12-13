@@ -1,0 +1,2161 @@
+{
+  "collection": "Mellanox public catalogue main images",
+  "date": "2026-12-13",
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "fit": "contain_white_no_crop",
+  "images": [
+    {
+      "key": "0c4f0134fea097e25ad81874",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-q3400-infiniband-switch.webp",
+      "source_sha256": "4e82253e34cf93bacc803de8552c85977bf86505346d1e68d9444a241d0e63a4",
+      "sha256": "6b51591dc4431306e5d7640ebfd05d25642809367884a6a00e662f58671c2631",
+      "git_sha": "3cb72a4d3e12a6ac2b9f31cca15c912f4bdb2bd4",
+      "bytes": 142568,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/0c4f0134fea097e25ad81874_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "8d2637750eeb0c039c415f64",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-mcs8500.webp",
+      "source_sha256": "c86fe46fc43515aa1f4e199d9b2974ed18e1f03ae50a587b718225c5d7bc4a73",
+      "sha256": "90edd5dc560dee23756ab15965128a335b7893fc64fcc33421f2ba7b1c31404b",
+      "git_sha": "fb99190c45921ad49d66764652ed9b772a4472df",
+      "bytes": 145518,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/8d2637750eeb0c039c415f64_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "f58b1cbb4a46358a75c7c425",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-920-9n42f-00ri-7c0.webp",
+      "source_sha256": "76ff5bce047b1251332543d7d02c96bbcf151bc5a7042634c65f78a61681bfa3",
+      "sha256": "656056a02c9f9a797e525b074444ca6571eac0b1e38a3eee87713e117c417edc",
+      "git_sha": "40edfe0517b30a126f310b43019ea593b2ebe748",
+      "bytes": 126697,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/f58b1cbb4a46358a75c7c425_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "3e0aad020461e3dd70515a54",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-920-9n42f-00ri-7n0.webp",
+      "source_sha256": "76ff5bce047b1251332543d7d02c96bbcf151bc5a7042634c65f78a61681bfa3",
+      "sha256": "656056a02c9f9a797e525b074444ca6571eac0b1e38a3eee87713e117c417edc",
+      "git_sha": "40edfe0517b30a126f310b43019ea593b2ebe748",
+      "bytes": 126697,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/3e0aad020461e3dd70515a54_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "6d2f15399ca85d71f0d56b55",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-920-9n42f-00ri-5n0.webp",
+      "source_sha256": "76ff5bce047b1251332543d7d02c96bbcf151bc5a7042634c65f78a61681bfa3",
+      "sha256": "656056a02c9f9a797e525b074444ca6571eac0b1e38a3eee87713e117c417edc",
+      "git_sha": "40edfe0517b30a126f310b43019ea593b2ebe748",
+      "bytes": 126697,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/6d2f15399ca85d71f0d56b55_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "83d66d929f8620b168f551d0",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-920-9n42c-00rb-7c0.webp",
+      "source_sha256": "d6cdd0d070ad6efa3b97c2ee86dd35aacdba2cfbf48fa32eb92c1371c59fa6cd",
+      "sha256": "296f4c086edea6a1d37b38bdf83a7f627d36b30feb3e9a7bc4c2122c875f2c7b",
+      "git_sha": "48098f7ba2079fefc03779cf265d23d515f5eec5",
+      "bytes": 127434,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/83d66d929f8620b168f551d0_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b9fe1e35c4f4bfa84220bc18",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-sn5610-switch.webp",
+      "source_sha256": "6516c299a7fff6a0175a3c5e4e45593613516a7063cb203b457bcf9993fff20e",
+      "sha256": "1cefc400643213d67d273a71c832c985ef9100f7398f75807550f17f6f1f7fc6",
+      "git_sha": "c049a5368263f768628b98ec8f45788583156f83",
+      "bytes": 144497,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/b9fe1e35c4f4bfa84220bc18_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "de87106ab2142f1d940ed6d3",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-q3200-ra.webp",
+      "source_sha256": "98a7f52cb8892bcd4035cd4cf93b342462376a144ffba160730ff21277354d38",
+      "sha256": "b1a296274bb88c0c62f585c22a27c3f76f66fffb558f48c8c2245c3a7b1ed4a1",
+      "git_sha": "963079e6267a7da846ada8e1a4759760fbfeb54d",
+      "bytes": 144477,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/de87106ab2142f1d940ed6d3_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "f36ea911c9e0266ec0abe291",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-920-9n42c-00rb-7n0.webp",
+      "source_sha256": "d6cdd0d070ad6efa3b97c2ee86dd35aacdba2cfbf48fa32eb92c1371c59fa6cd",
+      "sha256": "296f4c086edea6a1d37b38bdf83a7f627d36b30feb3e9a7bc4c2122c875f2c7b",
+      "git_sha": "48098f7ba2079fefc03779cf265d23d515f5eec5",
+      "bytes": 127434,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/f36ea911c9e0266ec0abe291_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "35de7399759b0fbdfeea80fd",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn4700-ws2ro.webp",
+      "source_sha256": "14a68e3a0d6e6d72daf3b9faad384081fc5725887d8b34dd89a020f89be86f5f",
+      "sha256": "6f57b22856e2282085f51b17317a01f022c7ca1181e295c4be2bc29606947a85",
+      "git_sha": "a8c746e040cbe07c588b0de351ab2f5bffee65b6",
+      "bytes": 78784,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/35de7399759b0fbdfeea80fd_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "cb0c6192d8a3bb96331b159b",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-920-9n42c-00rb-5n0.webp",
+      "source_sha256": "d6cdd0d070ad6efa3b97c2ee86dd35aacdba2cfbf48fa32eb92c1371c59fa6cd",
+      "sha256": "296f4c086edea6a1d37b38bdf83a7f627d36b30feb3e9a7bc4c2122c875f2c7b",
+      "git_sha": "48098f7ba2079fefc03779cf265d23d515f5eec5",
+      "bytes": 127434,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/cb0c6192d8a3bb96331b159b_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "0a8364a1af079b08f663b22d",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn4700-ws2f.webp",
+      "source_sha256": "fed7785d84477762b345c395b1747cebe7da6d573ac2abfd5a495bbd295475f5",
+      "sha256": "f2a0faf70781f6068db3c2a09d13a117945b4d3cf30284afd87786e19d430c8d",
+      "git_sha": "2338b982e7ea00ab7388b5c985176414285cda43",
+      "bytes": 54968,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/0a8364a1af079b08f663b22d_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b0bec55ee4221b8ca30efec4",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn4700-ws2r.webp",
+      "source_sha256": "079786a591a723ef2b2dd5a2ce9584576d86413529cf0ff25660565e5b0421fd",
+      "sha256": "8e3a0aa5fb4c33f227c319002cf676c0dabc924dbbcc75e20ea6d5bd3fff290b",
+      "git_sha": "b5e15b0889fc4e54cacd2fdea851d7c9d065425a",
+      "bytes": 33486,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/b0bec55ee4221b8ca30efec4_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "146dc0a536074d0975b1a3b6",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn4600-vs2fc.webp",
+      "source_sha256": "1d5fc9cbe72c371ff395fc42462b51a32ec0be4c79a4a9f910da4c48f73cabf1",
+      "sha256": "a7c9aa1dd4ac57639e8d51ff5e6e72336225e0f214269b605b7742de5505b361",
+      "git_sha": "738f3b9b8be8f185dad601c10a630fa36234633c",
+      "bytes": 96048,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/146dc0a536074d0975b1a3b6_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "2081fd427b6e050e65be1a8d",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn4600-vs2rc.webp",
+      "source_sha256": "b523f41e426f5d7e1b83c57f458fe3be9289feba7c7fa705250a12ca960670dc",
+      "sha256": "8c069b9bece1e6eba6f470d85139b8b7e2b76da06c73e16e9de4e88497857850",
+      "git_sha": "4c3420e29838a3ff33f557343cff2512fce97522",
+      "bytes": 38859,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/2081fd427b6e050e65be1a8d_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "d0ad8a2a84620997c388073c",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn4700-ws2fo.webp",
+      "source_sha256": "14a68e3a0d6e6d72daf3b9faad384081fc5725887d8b34dd89a020f89be86f5f",
+      "sha256": "6f57b22856e2282085f51b17317a01f022c7ca1181e295c4be2bc29606947a85",
+      "git_sha": "a8c746e040cbe07c588b0de351ab2f5bffee65b6",
+      "bytes": 78784,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/d0ad8a2a84620997c388073c_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "645092f99553e85e42220c65",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn4410-ws2fc.webp",
+      "source_sha256": "04eb0a94f58a83e6aa99dbe3a78c4670c5f823fa0e54e6cb2f5f84478f216b5e",
+      "sha256": "e5e0420eac6a4d5da5483b3181b6802e2b1ec0284b71455fb49cfd645fa4faaf",
+      "git_sha": "b37c803a49baf31c12fb7856e98b1a0fc018626f",
+      "bytes": 37789,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/645092f99553e85e42220c65_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "671b636776f95e71c66075fd",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn4410-ws2rc.webp",
+      "source_sha256": "04eb0a94f58a83e6aa99dbe3a78c4670c5f823fa0e54e6cb2f5f84478f216b5e",
+      "sha256": "e5e0420eac6a4d5da5483b3181b6802e2b1ec0284b71455fb49cfd645fa4faaf",
+      "git_sha": "b37c803a49baf31c12fb7856e98b1a0fc018626f",
+      "bytes": 37789,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/671b636776f95e71c66075fd_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "577875d6f1b4469b28ba95cc",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn4700-ws2rc.webp",
+      "source_sha256": "0b2bb53e4830bd6aef8d6e496fbe9af400ddffb15fe74bb6f7f6fac32047602f",
+      "sha256": "c1e0ca6610f74dfc9a06de0415553ddc2bb7311e9596b4a4b99baa589f11bfdc",
+      "git_sha": "6dfefba837233436a32e540afd5a7dded887607d",
+      "bytes": 46584,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/577875d6f1b4469b28ba95cc_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "6c891b40f3a7827289bb3edd",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn4700-ws2fc.webp",
+      "source_sha256": "0b2bb53e4830bd6aef8d6e496fbe9af400ddffb15fe74bb6f7f6fac32047602f",
+      "sha256": "c1e0ca6610f74dfc9a06de0415553ddc2bb7311e9596b4a4b99baa589f11bfdc",
+      "git_sha": "6dfefba837233436a32e540afd5a7dded887607d",
+      "bytes": 46584,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/6c891b40f3a7827289bb3edd_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "3b1863f067825efb632772fd",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn4600-vs2fo.webp",
+      "source_sha256": "b523f41e426f5d7e1b83c57f458fe3be9289feba7c7fa705250a12ca960670dc",
+      "sha256": "8c069b9bece1e6eba6f470d85139b8b7e2b76da06c73e16e9de4e88497857850",
+      "git_sha": "4c3420e29838a3ff33f557343cff2512fce97522",
+      "bytes": 38859,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/3b1863f067825efb632772fd_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "8be4cd0b90ab4055b0556493",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-mqm9700-ns2f-1.webp",
+      "source_sha256": "dfa399f2dae46e35b5d85ec21dc689eabc6d47cebd68148fd1b41ce805a55ef6",
+      "sha256": "7875288ec4088f838617f7f2e978f4295da8c69858bfcb039e734de74d7ac93a",
+      "git_sha": "33035b77dddb4c2f85aaedecaaaf8d419993e64b",
+      "bytes": 129047,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/8be4cd0b90ab4055b0556493_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "f7f80d0939a5924c1673ba9c",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn4600-vs2ro.webp",
+      "source_sha256": "b523f41e426f5d7e1b83c57f458fe3be9289feba7c7fa705250a12ca960670dc",
+      "sha256": "8c069b9bece1e6eba6f470d85139b8b7e2b76da06c73e16e9de4e88497857850",
+      "git_sha": "4c3420e29838a3ff33f557343cff2512fce97522",
+      "bytes": 38859,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/f7f80d0939a5924c1673ba9c_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "ca61c9d27e18cbd2fc9bc6ef",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn4600-cs2r.webp",
+      "source_sha256": "4f747b5be8f39f56b76d3b0f5c4ce1f48c9ef79d8c52951a2cba78c7d2ae0bff",
+      "sha256": "fee48ed9e7cbd4005bc071b1fc000c441565518b6317f7a173352a0c45da3c26",
+      "git_sha": "f8c083efceae2118c29f9baa5845884626a8cada",
+      "bytes": 51802,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/ca61c9d27e18cbd2fc9bc6ef_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "63a05d68ed040ab16ea48c3b",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-mqm9700-ns2r.webp",
+      "source_sha256": "2632c0cf248a98bad1bde71c12da0d6bd523739f2533415f26f33a291c0fc37e",
+      "sha256": "21aba3b95c2aa0a947f3971fc5da5e32c446a0a2324dd1a2c20495ad78a82dea",
+      "git_sha": "d9d6cafaed70cdeac5055dd96455f95b62cb07e7",
+      "bytes": 87379,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/63a05d68ed040ab16ea48c3b_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "f5ae4c889531535123eea90c",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn4600-cs2ro.webp",
+      "source_sha256": "4f747b5be8f39f56b76d3b0f5c4ce1f48c9ef79d8c52951a2cba78c7d2ae0bff",
+      "sha256": "fee48ed9e7cbd4005bc071b1fc000c441565518b6317f7a173352a0c45da3c26",
+      "git_sha": "f8c083efceae2118c29f9baa5845884626a8cada",
+      "bytes": 51802,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/f5ae4c889531535123eea90c_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "43539afc5e551728402003fd",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn4410-ws2ro.webp",
+      "source_sha256": "9bc8d5f588957d0cbc08e88d2fc6666ffee4d8c79f3e79518c2c0120e0cdb121",
+      "sha256": "a1d0a10d350184924fed06d408d704b578c4a973f4d3e7b03a8dbd3159161ef0",
+      "git_sha": "12b1d50f24bcd27d6d42cc770e8d051ca77e4964",
+      "bytes": 32946,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/43539afc5e551728402003fd_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "dbe5b8195a9cdf613fbe18c0",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-mqm9790-ns2r.webp",
+      "source_sha256": "2632c0cf248a98bad1bde71c12da0d6bd523739f2533415f26f33a291c0fc37e",
+      "sha256": "21aba3b95c2aa0a947f3971fc5da5e32c446a0a2324dd1a2c20495ad78a82dea",
+      "git_sha": "d9d6cafaed70cdeac5055dd96455f95b62cb07e7",
+      "bytes": 87379,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/dbe5b8195a9cdf613fbe18c0_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "10647935cd039b081b3d8fb9",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn3700-vs2rc.webp",
+      "source_sha256": "c7b391da9d462b7b4b4ceee5b4d089d757c47c5209fdd434f355055d65db6613",
+      "sha256": "8df4734f13c5faa315e2b83aec97f49afd91f618db5c393dfd4bb2d0742bf5df",
+      "git_sha": "62972f8119772e8ef8076df17450954d1080a947",
+      "bytes": 80112,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/10647935cd039b081b3d8fb9_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "98d41b42385687f6e8d7d3dc",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox_mqm9790-ns2f-1.webp",
+      "source_sha256": "b05bda14a5db14f00b761a061dcc10c8b67cc93dd3a7f94938216a5af09a47d5",
+      "sha256": "12974e32a6f8cea611b9975b61657ff626cedd8644c4ee4cd7a60c88ba2f9e3f",
+      "git_sha": "09ce430f4265d640429ca2e59e11bf8b075a3ae2",
+      "bytes": 128151,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/98d41b42385687f6e8d7d3dc_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "6897a2cefd12b7929851abfa",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn3700-vs2ro.webp",
+      "source_sha256": "c7b391da9d462b7b4b4ceee5b4d089d757c47c5209fdd434f355055d65db6613",
+      "sha256": "8df4734f13c5faa315e2b83aec97f49afd91f618db5c393dfd4bb2d0742bf5df",
+      "git_sha": "62972f8119772e8ef8076df17450954d1080a947",
+      "bytes": 80112,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/6897a2cefd12b7929851abfa_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "a51fdf7c961ad6b3ba668b13",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn2700-csbfc.webp",
+      "source_sha256": "8bda63377d88307735d2e7658b8222dffdcaab825d737399dabf5fe276ba398c",
+      "sha256": "3aa44657f1f8c1b75f9fb63cb36f499df6390e4999234e9b34f7a26b30fc5697",
+      "git_sha": "39b8fe196a58206637cf4c5e775c773d36eb1af2",
+      "bytes": 100331,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/a51fdf7c961ad6b3ba668b13_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "ce33d3dc9a2bb0ce41ec77f2",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn3700-cs2ro.webp",
+      "source_sha256": "88a5f54cbeda17582c851eef89ec68d07067a440b96a940ef8e43410fa74634d",
+      "sha256": "cf14e3a2bff4e1f6343a20f0d23b424a34d2a4d9738b2cdba280434121030cc5",
+      "git_sha": "2855068713d2651b1e6f7ef5bc24ac8a24233783",
+      "bytes": 93604,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/ce33d3dc9a2bb0ce41ec77f2_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "667aff0f16e3e4f8ecba4771",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-mqm8700-hs2r.webp",
+      "source_sha256": "ad3d24592ce8f16b5836485170debf405e7ea70c8a25c9f3d7487222405d76c2",
+      "sha256": "98885af735441929c58ad550ef822f8cc9f39bc637f12da565d8c8f5fbd44993",
+      "git_sha": "1f3b3526d9d97a274e1f761a861a69a1ec1c9577",
+      "bytes": 79298,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/667aff0f16e3e4f8ecba4771_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "2c3d13d3a45fb8f3da22f7da",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-mqm8790-hs2f.webp",
+      "source_sha256": "db65df0bd4150fbfd3bd2ac90405b5472b9653054079fc63d77449ebf51f3194",
+      "sha256": "4787a3ccaf1ea336758b824475852ef08cc4f7c922293aa5b01918e948367c07",
+      "git_sha": "559ac49db9cb0c933ee91cc06e5e996db59db9ce",
+      "bytes": 77714,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/2c3d13d3a45fb8f3da22f7da_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "163b2afc852b3cfb3f55b618",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/q/mqm8700-hs2f.webp",
+      "source_sha256": "0ce4827de6aba7550890d66cfc43f74f397ad6169f2f4882be63607e21cc1a10",
+      "sha256": "fff743b044876635f38ff958b7b3adcfe8d71b5764afdc86d7be57ce241dcc9d",
+      "git_sha": "455cba060ebc193c1d3bcd0171c62892edc881c9",
+      "bytes": 61066,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/163b2afc852b3cfb3f55b618_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "06369e2bb56cfeac9c1e85f5",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn4600-cs2fo.webp",
+      "source_sha256": "31873033e1b625d924e05ae5b48a33a418dbcdc043945a4b8cf11959a4dd9532",
+      "sha256": "a5aa084118fcea83a927e880fc90aa84eae120d2d991f51728b2145b53d0ddca",
+      "git_sha": "5352993b0c724ab27cf0646e0d363b12d0639165",
+      "bytes": 56743,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/06369e2bb56cfeac9c1e85f5_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "674358462ca253b388da3beb",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn3420-cb2fc.webp",
+      "source_sha256": "642bf1d18e50c50645ca8f696d82ada586111ab977675cb62e35ab27973fabc4",
+      "sha256": "39d2a28776ed9831e8c4ed50c3fff8b277afe2e6ae06d63484942547e700eaab",
+      "git_sha": "48d0962e5e9fcd6edba64c333ea30d768d6c02dc",
+      "bytes": 76441,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/674358462ca253b388da3beb_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "21ade8c085c8485e64cf47f8",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn2410-cbbrc.webp",
+      "source_sha256": "252f726aae2dbb689294ff80ad03d2f60542b89a2c24180d92f0029f04fa0750",
+      "sha256": "a012041414482b4a4fad3bf68dd66e7ffe514c627dbf52bb2c8a3956db92874b",
+      "git_sha": "d0926245bf7b2e02b7c0104a7fdfb43f761a9cad",
+      "bytes": 67812,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/21ade8c085c8485e64cf47f8_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "2209fbe4dfc57d97d8e0206e",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn3420-cb2rc.webp",
+      "source_sha256": "642bf1d18e50c50645ca8f696d82ada586111ab977675cb62e35ab27973fabc4",
+      "sha256": "39d2a28776ed9831e8c4ed50c3fff8b277afe2e6ae06d63484942547e700eaab",
+      "git_sha": "48d0962e5e9fcd6edba64c333ea30d768d6c02dc",
+      "bytes": 76441,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/2209fbe4dfc57d97d8e0206e_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "180ecffc231b4687e6336691",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn3700-vs2f.webp",
+      "source_sha256": "66e9b8d8751402085128fa90e777de637983540c7e41c708671249cc12850647",
+      "sha256": "e56f10a16127d27d6a13cfdbc8cb96f6d8d5a91175728bfab478b8c54d9c8dcb",
+      "git_sha": "2894534a8a24c78020fb68b2cdd050277663e212",
+      "bytes": 93675,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/180ecffc231b4687e6336691_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "6ec8744b1a0bfaa9030744af",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn3700-vs2fc.webp",
+      "source_sha256": "c7b391da9d462b7b4b4ceee5b4d089d757c47c5209fdd434f355055d65db6613",
+      "sha256": "8df4734f13c5faa315e2b83aec97f49afd91f618db5c393dfd4bb2d0742bf5df",
+      "git_sha": "62972f8119772e8ef8076df17450954d1080a947",
+      "bytes": 80112,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/6ec8744b1a0bfaa9030744af_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "1ef66d577c1dd72b26532796",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn4600-cs2f.webp",
+      "source_sha256": "b523f41e426f5d7e1b83c57f458fe3be9289feba7c7fa705250a12ca960670dc",
+      "sha256": "8c069b9bece1e6eba6f470d85139b8b7e2b76da06c73e16e9de4e88497857850",
+      "git_sha": "4c3420e29838a3ff33f557343cff2512fce97522",
+      "bytes": 38859,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/1ef66d577c1dd72b26532796_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "3976a0b678082163fe61501c",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn4600-cs2fc.webp",
+      "source_sha256": "a5482871779b77beaeb8d9387dedfca1a9e03fd04ae492400303ba3caef17129",
+      "sha256": "523a4e1f7fc967df47390fd2c62e4a54f2f5eab06ab2b7c3d10985ad623d915e",
+      "git_sha": "79c0d32dfcb8c1566ae35fd4ec5885df030b1bec",
+      "bytes": 114303,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/3976a0b678082163fe61501c_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "1e3cfa424a38793f68d49a59",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn4600-cs2rc.webp",
+      "source_sha256": "31873033e1b625d924e05ae5b48a33a418dbcdc043945a4b8cf11959a4dd9532",
+      "sha256": "a5aa084118fcea83a927e880fc90aa84eae120d2d991f51728b2145b53d0ddca",
+      "git_sha": "5352993b0c724ab27cf0646e0d363b12d0639165",
+      "bytes": 56743,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/1e3cfa424a38793f68d49a59_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "c2a3904118a94f8b030a8c96",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/q/mqm8790-hs2r.webp",
+      "source_sha256": "516bfda7dc210edac7b07f8489d4baa183b68c79ae5c91b278f1e7a3c6776dba",
+      "sha256": "1e5515dc648c547dbbd419b8477eb9eea4743f9dc1f57a465011a8ef4e98c0ac",
+      "git_sha": "50c566595a81d80557b079448fcbaa74c201c944",
+      "bytes": 77621,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/c2a3904118a94f8b030a8c96_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "8c36bf53079f0856bcf14153",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn3420-cb2r.webp",
+      "source_sha256": "642bf1d18e50c50645ca8f696d82ada586111ab977675cb62e35ab27973fabc4",
+      "sha256": "39d2a28776ed9831e8c4ed50c3fff8b277afe2e6ae06d63484942547e700eaab",
+      "git_sha": "48d0962e5e9fcd6edba64c333ea30d768d6c02dc",
+      "bytes": 76441,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/8c36bf53079f0856bcf14153_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "5dddb05650821b617811889f",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn3420-cb2f.webp",
+      "source_sha256": "642bf1d18e50c50645ca8f696d82ada586111ab977675cb62e35ab27973fabc4",
+      "sha256": "39d2a28776ed9831e8c4ed50c3fff8b277afe2e6ae06d63484942547e700eaab",
+      "git_sha": "48d0962e5e9fcd6edba64c333ea30d768d6c02dc",
+      "bytes": 76441,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/5dddb05650821b617811889f_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "5f6d5213a100e5391006d9bf",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msb7800-es2r.webp",
+      "source_sha256": "41a8936b6d6cdec70aff57c58c72d8162049115d712d3992977b648876994b4b",
+      "sha256": "22097f81a40b38f06191458243b98c92bd77082ffe9dc99c224c0616d147f7c2",
+      "git_sha": "39e35f95277cf16fa4c6dd64ae6cfccaa38b4cea",
+      "bytes": 88792,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/5f6d5213a100e5391006d9bf_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "a02e9fd01566a0758c1f060b",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn3700-vs2fo.webp",
+      "source_sha256": "c7b391da9d462b7b4b4ceee5b4d089d757c47c5209fdd434f355055d65db6613",
+      "sha256": "8df4734f13c5faa315e2b83aec97f49afd91f618db5c393dfd4bb2d0742bf5df",
+      "git_sha": "62972f8119772e8ef8076df17450954d1080a947",
+      "bytes": 80112,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/a02e9fd01566a0758c1f060b_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "97e9a6e32121e07948eca311",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn2700-cs2ro.webp",
+      "source_sha256": "8bda63377d88307735d2e7658b8222dffdcaab825d737399dabf5fe276ba398c",
+      "sha256": "3aa44657f1f8c1b75f9fb63cb36f499df6390e4999234e9b34f7a26b30fc5697",
+      "git_sha": "39b8fe196a58206637cf4c5e775c773d36eb1af2",
+      "bytes": 100331,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/97e9a6e32121e07948eca311_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "68934ad42a74643ffa7995c9",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn3420-cb2ro.webp",
+      "source_sha256": "642bf1d18e50c50645ca8f696d82ada586111ab977675cb62e35ab27973fabc4",
+      "sha256": "39d2a28776ed9831e8c4ed50c3fff8b277afe2e6ae06d63484942547e700eaab",
+      "git_sha": "48d0962e5e9fcd6edba64c333ea30d768d6c02dc",
+      "bytes": 76441,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/68934ad42a74643ffa7995c9_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "8b31224eb412049560ea32e6",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn3420-cb2fo.webp",
+      "source_sha256": "642bf1d18e50c50645ca8f696d82ada586111ab977675cb62e35ab27973fabc4",
+      "sha256": "39d2a28776ed9831e8c4ed50c3fff8b277afe2e6ae06d63484942547e700eaab",
+      "git_sha": "48d0962e5e9fcd6edba64c333ea30d768d6c02dc",
+      "bytes": 76441,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/8b31224eb412049560ea32e6_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "3232b78376036e21e66a0afa",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn3700-cs2fc.webp",
+      "source_sha256": "8bda63377d88307735d2e7658b8222dffdcaab825d737399dabf5fe276ba398c",
+      "sha256": "3aa44657f1f8c1b75f9fb63cb36f499df6390e4999234e9b34f7a26b30fc5697",
+      "git_sha": "39b8fe196a58206637cf4c5e775c773d36eb1af2",
+      "bytes": 100331,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/3232b78376036e21e66a0afa_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "8446979d89f5bd406741e8b3",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn3700-cs2fo.webp",
+      "source_sha256": "52ba02251b9c4b65c9dfcc3b980a91821fe9954883d867b96c50715d82db519e",
+      "sha256": "fc8ade7ba14532dfcfaeca43606ed5da8f415598e85ecd1046e0d5d5795e0db6",
+      "git_sha": "af7c0427cd36373ad1dcd3c9e6fb51cd781cf8fa",
+      "bytes": 80282,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/8446979d89f5bd406741e8b3_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b26d58eb5af05a07924365e0",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn3700-cs2f.webp",
+      "source_sha256": "52ba02251b9c4b65c9dfcc3b980a91821fe9954883d867b96c50715d82db519e",
+      "sha256": "fc8ade7ba14532dfcfaeca43606ed5da8f415598e85ecd1046e0d5d5795e0db6",
+      "git_sha": "af7c0427cd36373ad1dcd3c9e6fb51cd781cf8fa",
+      "bytes": 80282,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/b26d58eb5af05a07924365e0_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "190bbdcb9bda6382a3c02101",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn3700-cs2rc.webp",
+      "source_sha256": "88a5f54cbeda17582c851eef89ec68d07067a440b96a940ef8e43410fa74634d",
+      "sha256": "cf14e3a2bff4e1f6343a20f0d23b424a34d2a4d9738b2cdba280434121030cc5",
+      "git_sha": "2855068713d2651b1e6f7ef5bc24ac8a24233783",
+      "bytes": 93604,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/190bbdcb9bda6382a3c02101_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "971977886755cb97727c6d0f",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn3700-cs2r.webp",
+      "source_sha256": "52ba02251b9c4b65c9dfcc3b980a91821fe9954883d867b96c50715d82db519e",
+      "sha256": "fc8ade7ba14532dfcfaeca43606ed5da8f415598e85ecd1046e0d5d5795e0db6",
+      "git_sha": "af7c0427cd36373ad1dcd3c9e6fb51cd781cf8fa",
+      "bytes": 80282,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/971977886755cb97727c6d0f_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "8583de73909a4b90b1916dbd",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-sn5600-front.webp",
+      "source_sha256": "aafdbb62c1d5396e170c7ab4fd2746f870de64db63c3051a58c5b22da6f70957",
+      "sha256": "c4d7dc13fbd5ed3143f4ef0e74dbcc85772b885f1c8ba1bbb40b7eed9312ceaa",
+      "git_sha": "577a49c649887462bbc86c2f91d88279f1dc1d2f",
+      "bytes": 100949,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/8583de73909a4b90b1916dbd_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "bf52eb8cc2c32f0c1f088daa",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-sn5400-front.webp",
+      "source_sha256": "dec9669a9f63f3a07f49607ba0235b7b161708fbb509ce9367a8c105d2826df6",
+      "sha256": "8af384b265e2813c77ddfcbdc6665f0ade0d17c6d314b474a783ca2443486fd9",
+      "git_sha": "3ae781b5040b768182276c8d1924ccac0da673d3",
+      "bytes": 146202,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/bf52eb8cc2c32f0c1f088daa_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b144f3f73f6810558d95895c",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-sn5600d-front.webp",
+      "source_sha256": "a7ecf130f8602aeadb6044845d432bcffe8b75749c78c37db34a794d973cf9f0",
+      "sha256": "81a422a7003a3f8f0c24c86182019abd4dc703e404cd9f03e5aa657015726cea",
+      "git_sha": "e5ddbac1453c7ac4ff970905b576b5e70d91817f",
+      "bytes": 99055,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/b144f3f73f6810558d95895c_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b0588546a114050bdca9c1c8",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn2100-cb2rc.webp",
+      "source_sha256": "0a9e194cd092a69d7c4b17e13dafe4c4dc40d7018266afb00b92d31629126462",
+      "sha256": "0741483dbb44756486146797e9d967490c9639ce23f5925090d9b3ecca70da21",
+      "git_sha": "4b0847ee22df7824ec47a96d39f9f05af66102a2",
+      "bytes": 115758,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/b0588546a114050bdca9c1c8_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "01b55888866a7516cb4f5e98",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn2100-cb2fc.webp",
+      "source_sha256": "0a9e194cd092a69d7c4b17e13dafe4c4dc40d7018266afb00b92d31629126462",
+      "sha256": "0741483dbb44756486146797e9d967490c9639ce23f5925090d9b3ecca70da21",
+      "git_sha": "4b0847ee22df7824ec47a96d39f9f05af66102a2",
+      "bytes": 115758,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/01b55888866a7516cb4f5e98_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "e3cd48e661bd065a0020b63c",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn2010-cb2f.webp",
+      "source_sha256": "37cd067c9d512c7e39e5842b621ce0abf868b1f8a2751ba086d0c1567f331cf4",
+      "sha256": "a1de16b465cd0d54cb39a3473765cf8c8a8c0bca67e56cf287e16a07c5d19b78",
+      "git_sha": "7c5e44646ad5817dfcd848f8f416f26ca2e760ff",
+      "bytes": 87176,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/e3cd48e661bd065a0020b63c_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "e7c2f4c89e6eca030cd9f550",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msb7800-es2f.webp",
+      "source_sha256": "c96acc0d61f53fef1a90830c67a1a448e7ade38de8479e9d4b013d25747e98c0",
+      "sha256": "d135de5f7eb85be1763fff11715010436c0cb090894f5dbf4765fc4af9747c51",
+      "git_sha": "22cb4c77ccd58ea695e8d905f4935526fa882c89",
+      "bytes": 82333,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/e7c2f4c89e6eca030cd9f550_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "560c20136a876f61cc5c22c9",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn3420-cs2fc.webp",
+      "source_sha256": "5ae7d3d6c30be167e593aa8bcf9569f01cefcff863d30cd21b853b8ec12ad2ed",
+      "sha256": "82d2f04ce414ff2c23d962453849df8160c064ef0f9ef5f513466e99ad7d6966",
+      "git_sha": "5a74d3f2954fea6873efeb7e5fb82dabc08e190a",
+      "bytes": 63416,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/560c20136a876f61cc5c22c9_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "bdbe5b3523a2dfca6f753fe3",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn2100-cb2f.webp",
+      "source_sha256": "4e73437e894ee239130d2c0dbd96655792cee7fa208b4c9e16d510515f1b2c5b",
+      "sha256": "fbb7d7befc98968c752391f28187bcf58a317087f81c66f3eac959bb782ef7d9",
+      "git_sha": "d74c5787af722b67def67bf0f0f8c239645f9d12",
+      "bytes": 167213,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/bdbe5b3523a2dfca6f753fe3_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "30aeeb22d5d2a1fb75ba6592",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msb7890-es2f.webp",
+      "source_sha256": "c96acc0d61f53fef1a90830c67a1a448e7ade38de8479e9d4b013d25747e98c0",
+      "sha256": "d135de5f7eb85be1763fff11715010436c0cb090894f5dbf4765fc4af9747c51",
+      "git_sha": "22cb4c77ccd58ea695e8d905f4935526fa882c89",
+      "bytes": 82333,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/30aeeb22d5d2a1fb75ba6592_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "fdf5d75d1f97550c372bcd9d",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn2010-cb2fc.webp",
+      "source_sha256": "759bcaa81790a0a211e4e6b5bffb6d77605a443e5de36aff07f1e3dca134cb18",
+      "sha256": "98d449bf2dbf00fb1f40970bdc64fc97b231f0163472f40353406a9c20ffa086",
+      "git_sha": "a11be3ef6864628ed42b152c351a6a5139d57069",
+      "bytes": 87108,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/fdf5d75d1f97550c372bcd9d_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "3b58c919b3830743a56c368c",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn2100-cb2ro.webp",
+      "source_sha256": "0a9e194cd092a69d7c4b17e13dafe4c4dc40d7018266afb00b92d31629126462",
+      "sha256": "0741483dbb44756486146797e9d967490c9639ce23f5925090d9b3ecca70da21",
+      "git_sha": "4b0847ee22df7824ec47a96d39f9f05af66102a2",
+      "bytes": 115758,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/3b58c919b3830743a56c368c_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "dfe7fc004b50e15c592f8d9c",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn2100-cb2fo.webp",
+      "source_sha256": "0a9e194cd092a69d7c4b17e13dafe4c4dc40d7018266afb00b92d31629126462",
+      "sha256": "0741483dbb44756486146797e9d967490c9639ce23f5925090d9b3ecca70da21",
+      "git_sha": "4b0847ee22df7824ec47a96d39f9f05af66102a2",
+      "bytes": 115758,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/dfe7fc004b50e15c592f8d9c_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "7a2d79913888361c194633e9",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn2700-cs2r.webp",
+      "source_sha256": "15d8028a99cf1c242b434bed8798fb3b76302f0ef32f99a5cff3779c2657a843",
+      "sha256": "72d478c98c7dc17d50300209acb8fef52091bc589e00caefa228fe9dac3a2c81",
+      "git_sha": "a042819cf728dcb8cb5f603839d0d0c32850af10",
+      "bytes": 91772,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/7a2d79913888361c194633e9_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "e0f8143ec6ea9a1a7a860b8b",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn2010-cb2r.webp",
+      "source_sha256": "759bcaa81790a0a211e4e6b5bffb6d77605a443e5de36aff07f1e3dca134cb18",
+      "sha256": "98d449bf2dbf00fb1f40970bdc64fc97b231f0163472f40353406a9c20ffa086",
+      "git_sha": "a11be3ef6864628ed42b152c351a6a5139d57069",
+      "bytes": 87108,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/e0f8143ec6ea9a1a7a860b8b_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "9b624398a7dd026ab17345ae",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn2100-cb2r.webp",
+      "source_sha256": "bf2d7fa76a9e33ede2814184e92646602560552442be71fb097f36b5dfcc4361",
+      "sha256": "ebfe62f9366c05eadae16b6d96c140c7f0896f99f2b734c56c20752712b82556",
+      "git_sha": "400e1ad204b3acebef1cf03c458e7cdc65bffa1c",
+      "bytes": 133500,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/9b624398a7dd026ab17345ae_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b182312e5611cfdd7644d846",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn2410-cb2f.webp",
+      "source_sha256": "99bc5adeec02c201057398c63e0e6e360daff2d792a3bce7378a173a04cf80d6",
+      "sha256": "461455650315c119dcb9f560f87524f153e543a7c9cb56a5c0122c14a77c0a05",
+      "git_sha": "f2943de2fb312cd53487a971acd80265428aae16",
+      "bytes": 166742,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/b182312e5611cfdd7644d846_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "ec493692a8cad5ac86fdc3cb",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn2410-cb2rc.webp",
+      "source_sha256": "252f726aae2dbb689294ff80ad03d2f60542b89a2c24180d92f0029f04fa0750",
+      "sha256": "a012041414482b4a4fad3bf68dd66e7ffe514c627dbf52bb2c8a3956db92874b",
+      "git_sha": "d0926245bf7b2e02b7c0104a7fdfb43f761a9cad",
+      "bytes": 67812,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/ec493692a8cad5ac86fdc3cb_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "9f5597768362d6c2727569c7",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn2410-cb2fo.webp",
+      "source_sha256": "252f726aae2dbb689294ff80ad03d2f60542b89a2c24180d92f0029f04fa0750",
+      "sha256": "a012041414482b4a4fad3bf68dd66e7ffe514c627dbf52bb2c8a3956db92874b",
+      "git_sha": "d0926245bf7b2e02b7c0104a7fdfb43f761a9cad",
+      "bytes": 67812,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/9f5597768362d6c2727569c7_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "2fa51ab0901ecc8e2d06e067",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn2700-cb2f.webp",
+      "source_sha256": "8bda63377d88307735d2e7658b8222dffdcaab825d737399dabf5fe276ba398c",
+      "sha256": "3aa44657f1f8c1b75f9fb63cb36f499df6390e4999234e9b34f7a26b30fc5697",
+      "git_sha": "39b8fe196a58206637cf4c5e775c773d36eb1af2",
+      "bytes": 100331,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/2fa51ab0901ecc8e2d06e067_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "1c8cffdbfd33d824cd35f1e9",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn2700-cs2fo.webp",
+      "source_sha256": "15d8028a99cf1c242b434bed8798fb3b76302f0ef32f99a5cff3779c2657a843",
+      "sha256": "72d478c98c7dc17d50300209acb8fef52091bc589e00caefa228fe9dac3a2c81",
+      "git_sha": "a042819cf728dcb8cb5f603839d0d0c32850af10",
+      "bytes": 91772,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/1c8cffdbfd33d824cd35f1e9_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "930a64e07ab105144152e4ad",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn2010-cb2rc.webp",
+      "source_sha256": "759bcaa81790a0a211e4e6b5bffb6d77605a443e5de36aff07f1e3dca134cb18",
+      "sha256": "98d449bf2dbf00fb1f40970bdc64fc97b231f0163472f40353406a9c20ffa086",
+      "git_sha": "a11be3ef6864628ed42b152c351a6a5139d57069",
+      "bytes": 87108,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/930a64e07ab105144152e4ad_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "8f616c89dbf6332207852d28",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn2700-cs2rc.webp",
+      "source_sha256": "ed7a8a983597b33daa45d399e04762dba1103bd2e028095e6b339cdc757036dc",
+      "sha256": "e56a655c2f735985965e4c98e7b7883fd55ea5975957fdad93e8fd6385023c86",
+      "git_sha": "3913403c3be5ff1c3e63cae29c7e2f82339055f8",
+      "bytes": 97202,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/8f616c89dbf6332207852d28_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "04896d69ca73146cc9778ae1",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn2201-cb2rc.webp",
+      "source_sha256": "4e3adede36596c76d952a892fdfd1cb0b9a1026791f984a64161e0afe4df5afc",
+      "sha256": "3cfd2bde51ec8b53a7cece1af0acfa47a927f942313ceab90e915eb6e73c7dfb",
+      "git_sha": "d5d20315c09e4509a04c537fb813f93ae218c1a1",
+      "bytes": 50213,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/04896d69ca73146cc9778ae1_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "da015a2525598e2572edfe5a",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/m/e/mellanox-msn2700-cs2f.webp",
+      "source_sha256": "ef9f2e383e52f80698e74e9bc5a1100de6e9b1766ac934955dbdebf5f3d907ff",
+      "sha256": "3a10ea70ff7e0c72a6f850891e68fae6d3013f31c3dae43a7a384f089e217cce",
+      "git_sha": "0f352f463d8620bac8865595e488893d53c3232f",
+      "bytes": 106064,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/da015a2525598e2572edfe5a_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "477b77c637418e8e0169cd6d",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn2700-cs2fc.webp",
+      "source_sha256": "ed7a8a983597b33daa45d399e04762dba1103bd2e028095e6b339cdc757036dc",
+      "sha256": "e56a655c2f735985965e4c98e7b7883fd55ea5975957fdad93e8fd6385023c86",
+      "git_sha": "3913403c3be5ff1c3e63cae29c7e2f82339055f8",
+      "bytes": 97202,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/477b77c637418e8e0169cd6d_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "1f0f76cdbb062ea557c589e2",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/n/v/nvidia-mellanox-msn2201-cb2ro.webp",
+      "source_sha256": "4e3adede36596c76d952a892fdfd1cb0b9a1026791f984a64161e0afe4df5afc",
+      "sha256": "3cfd2bde51ec8b53a7cece1af0acfa47a927f942313ceab90e915eb6e73c7dfb",
+      "git_sha": "d5d20315c09e4509a04c537fb813f93ae218c1a1",
+      "bytes": 50213,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/1f0f76cdbb062ea557c589e2_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "239f21ef3905f954dee8dc17",
+      "source_url": "https://www.pny.com/en-eu/File%20Library/Professional/DATASHEET/MELLANOX/sn3000-series-datasheet-pny-webonly.pdf#page=2&embedded-image=SN3750-SX",
+      "source_sha256": "97e6f9375e8f82ab4e6332990d7b7a1bb3c06678fc764446623fc321b2fa8c0f",
+      "sha256": "35b41be573192b13ade652427417039f82c8fb376b0029e01d5628424953b03e",
+      "git_sha": "e711a81c45ed30774071d86ffa07faa3f0b40665",
+      "bytes": 98543,
+      "repository_path": "router-switch/mellanox/20261213_mellanox/239f21ef3905f954dee8dc17_1254.jpg",
+      "source_size": [
+        625,
+        203
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        407
+      ],
+      "offset": [
+        0,
+        423
+      ]
+    }
+  ]
+}
