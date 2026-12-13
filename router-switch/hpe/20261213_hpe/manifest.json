@@ -1,0 +1,3910 @@
+{
+  "category": "HPE switches, chassis and power supplies",
+  "processed_size": [
+    1254,
+    1254
+  ],
+  "method": "contain, centered, white padding, no crop",
+  "images": [
+    {
+      "key": "e47c645d9f2280618ba1308b",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/j/l/jl376a.webp",
+      "source_sha256": "fdee28ef5ccc8c45a5b6dc87c98720a8d504e414f9c7efd6c5c5dc8ea54e7490",
+      "sha256": "4434fff985332a95b6decb5c6a438fcf9cd516adcd7aa843470bdfb2deb80ae4",
+      "git_sha": "e72188f476c598f943b9c206afab5e556845b1cb",
+      "bytes": 375672,
+      "repository_path": "router-switch/hpe/20261213_hpe/e47c645d9f2280618ba1308b_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "04074a3bd916a824f40d2213",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl626a.webp",
+      "source_sha256": "32fdbde28386e7fd168a07209851f04ddce48592fc07e840f0a80b6ca2a4f196",
+      "sha256": "b6c14f746b525df93d0d06cf408dfa30b4301488cb2dda6f243544a55fe92776",
+      "git_sha": "849daa5b35331383aa8823519d5720b3930f1c14",
+      "bytes": 95395,
+      "repository_path": "router-switch/hpe/20261213_hpe/04074a3bd916a824f40d2213_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "e34a16832d7050c4764394aa",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl627a.webp",
+      "source_sha256": "32fdbde28386e7fd168a07209851f04ddce48592fc07e840f0a80b6ca2a4f196",
+      "sha256": "b6c14f746b525df93d0d06cf408dfa30b4301488cb2dda6f243544a55fe92776",
+      "git_sha": "849daa5b35331383aa8823519d5720b3930f1c14",
+      "bytes": 95395,
+      "repository_path": "router-switch/hpe/20261213_hpe/e34a16832d7050c4764394aa_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "9f5acb1def70ec9744896924",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl625a.webp",
+      "source_sha256": "43de17c5f45803001c6885263d128352e68c668f7fffe129c6618f5a2217d951",
+      "sha256": "fd526211388df1b82392d38c2b3020c7559046f7664de35c5db7b1948f1cb55a",
+      "git_sha": "36fa2f8b6521d1b0fc84cc4d8c5327a7de31e2a8",
+      "bytes": 134295,
+      "repository_path": "router-switch/hpe/20261213_hpe/9f5acb1def70ec9744896924_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "f840aee1bafd98cd302f2013",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl375a.webp",
+      "source_sha256": "4f319e51cbd826bd9c0a78256dea255471ebcf54802ff3c4410af4283158e684",
+      "sha256": "53684388f86d82a670d9de683283c54e68ad74ba9e63231add5ab3b5cbe4a38d",
+      "git_sha": "fa35b899bb36c345c8ab164f70e5565a0e4c5ee0",
+      "bytes": 183781,
+      "repository_path": "router-switch/hpe/20261213_hpe/f840aee1bafd98cd302f2013_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "129469e5073ebf575dd64ec6",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/j/l/jl741a.webp",
+      "source_sha256": "b211a7db47a1a76ffd1e02fa538682f546750c9cc9de7af0e9fbd063649c19e9",
+      "sha256": "ffe623185bc4df12bacc24c87021dfe5911eec3956d7e2fde7f25c452afc4e7f",
+      "git_sha": "57d0a8400315db4a281ce7defc3e255634a463bf",
+      "bytes": 186558,
+      "repository_path": "router-switch/hpe/20261213_hpe/129469e5073ebf575dd64ec6_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "eea9bc4422c28415f7306837",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl700a.webp",
+      "source_sha256": "0abf56b1ce3f83966613311844827f6f6d3af18d550c90886a6c86be545ae53e",
+      "sha256": "eb445e9de3d4930341a47d6a8465f0e1064e4621bf4c4a7d64da84bababda19a",
+      "git_sha": "b52c7f2f97f1bb52bd22d8a3b1c466aa323ebeae",
+      "bytes": 186813,
+      "repository_path": "router-switch/hpe/20261213_hpe/eea9bc4422c28415f7306837_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "85e6dc8b7d3caed2da7d73fa",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl579a.webp",
+      "source_sha256": "c608d43531b44682a525260cf61f21f9935b2f03c3951385b524b34ca525db76",
+      "sha256": "86da4650e3aa9b67aaaf7116661f01c34f4a72e3665bfacf7ab85994738445e2",
+      "git_sha": "35c7e49cc176bd2318bb135b42969cb317bdd3f5",
+      "bytes": 98710,
+      "repository_path": "router-switch/hpe/20261213_hpe/85e6dc8b7d3caed2da7d73fa_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "9823085d16a36910d223a0e9",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/r/0/r0x29a.webp",
+      "source_sha256": "0ddddaf6f796b6ad88fa5f15bd4b2e8f8f7863aefec14d2de36ff63a66728d80",
+      "sha256": "1bc6727ac4ab53d6feaa0d5fb3bf770e14731d9a7c30818188f79d857f5e407b",
+      "git_sha": "6aa951a002b7050fc0ea67c00e219ad232de6455",
+      "bytes": 238855,
+      "repository_path": "router-switch/hpe/20261213_hpe/9823085d16a36910d223a0e9_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "911cb1e11c917119123ed1eb",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl701a.webp",
+      "source_sha256": "0abf56b1ce3f83966613311844827f6f6d3af18d550c90886a6c86be545ae53e",
+      "sha256": "eb445e9de3d4930341a47d6a8465f0e1064e4621bf4c4a7d64da84bababda19a",
+      "git_sha": "b52c7f2f97f1bb52bd22d8a3b1c466aa323ebeae",
+      "bytes": 186813,
+      "repository_path": "router-switch/hpe/20261213_hpe/911cb1e11c917119123ed1eb_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "f1b3d21b844bf29c56d62596",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-r8s92a.webp",
+      "source_sha256": "e72c292d95ef91490ee5c6d56984efaa0049e71efa16d5b33b1a5d86d9c7136a",
+      "sha256": "c691845b8704294834db90351404b85ac37f715d11b092dbe5ba78c8e6c7c50e",
+      "git_sha": "045e63528d0a33de5a3364a66a23541a6a96d854",
+      "bytes": 105687,
+      "repository_path": "router-switch/hpe/20261213_hpe/f1b3d21b844bf29c56d62596_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "14484001ed948abab6551491",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jq026a.webp",
+      "source_sha256": "2a3b4a6b7cccf451b4fab71efbeede743d56c51b5acc7a2722260e195d41ab66",
+      "sha256": "52d311de61a9e43ef42eb53f34f2a2351d93f0c0cf441622500b269834cfd1c5",
+      "git_sha": "6fcae12d008bfa9ebba4faad4c197e782c465d12",
+      "bytes": 88202,
+      "repository_path": "router-switch/hpe/20261213_hpe/14484001ed948abab6551491_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "13c32002a87e265c1808af3e",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl001a.webp",
+      "source_sha256": "8c3677c8efc1f76ef091e627c507f651697826b4f5162ae36a38179772173ecc",
+      "sha256": "1718e0f174e681809f14c81f2f083906f8c9fdcbde0963a12bb3a003e92b5722",
+      "git_sha": "972a2adb676a1eaf8da78d1e50dad99ef3bb91b6",
+      "bytes": 105832,
+      "repository_path": "router-switch/hpe/20261213_hpe/13c32002a87e265c1808af3e_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "74423979885984f9842a53b9",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl586a.webp",
+      "source_sha256": "de6224c30fc1e5bdfda57609dc87b8cc9b21b765c236176e6c5f94d5465a68bc",
+      "sha256": "43628b46db7a097897e972d72c2794eb454a0a86da34be45913f1452c9a02ef1",
+      "git_sha": "7ba1c43ecb76886ca9aab4440304659318774408",
+      "bytes": 85664,
+      "repository_path": "router-switch/hpe/20261213_hpe/74423979885984f9842a53b9_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "e900c0f1f5160b7326c1275f",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jq074a.webp",
+      "source_sha256": "9c399496bc206eff3b3671feef6732dfc6efee6faaf9d0b57cb140c79d548f05",
+      "sha256": "5757d3c901b40e3851193ca55ffe24d22851d8868dded621df6f4df6639fab42",
+      "git_sha": "4b48ca736d7f0c927f3d800d0582c88f8b830521",
+      "bytes": 89444,
+      "repository_path": "router-switch/hpe/20261213_hpe/e900c0f1f5160b7326c1275f_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "c0c605d757a573a6d3922e93",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl585a.webp",
+      "source_sha256": "cb2232c6dacf7d13ba4d424e670931452c81e348770d16267dd6f79aa11c5389",
+      "sha256": "ec08c312cfaae069a78be8c57380bbf732512496abb6c62ab4c08cc35f3882d8",
+      "git_sha": "6c0bb0c5d0fbb41b5cdb24b3289552fd71346046",
+      "bytes": 94050,
+      "repository_path": "router-switch/hpe/20261213_hpe/c0c605d757a573a6d3922e93_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "1454b15456a64876367c48ff",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-r8s91a.webp",
+      "source_sha256": "122366be8ee2fbde8c065bbc867d3ebff38e0eb5e63b0dad8360c6303b325fae",
+      "sha256": "e7ca53a4102f85e0008e6b8e4bceb6880754baf5604f717f0bfc321daa262137",
+      "git_sha": "6adfdca9e4a88b04f8fe3be755f6a84def482ac6",
+      "bytes": 100522,
+      "repository_path": "router-switch/hpe/20261213_hpe/1454b15456a64876367c48ff_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "c088856b3127a751b15d22e8",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl702a.webp",
+      "source_sha256": "0abf56b1ce3f83966613311844827f6f6d3af18d550c90886a6c86be545ae53e",
+      "sha256": "eb445e9de3d4930341a47d6a8465f0e1064e4621bf4c4a7d64da84bababda19a",
+      "git_sha": "b52c7f2f97f1bb52bd22d8a3b1c466aa323ebeae",
+      "bytes": 186813,
+      "repository_path": "router-switch/hpe/20261213_hpe/c088856b3127a751b15d22e8_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "52a9842932442a4a7e108a44",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jq076a.webp",
+      "source_sha256": "d15088226f1564865d7f03942c8820f568ea7c035b346bab750910eea7b9adb4",
+      "sha256": "ca14c5e45055a7ff7f535a4ac954690ef04fd438033c898fa80063ae99d53015",
+      "git_sha": "d489025c3c518b92a21a3a6d4bf831aa627370b4",
+      "bytes": 142768,
+      "repository_path": "router-switch/hpe/20261213_hpe/52a9842932442a4a7e108a44_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "653c195476d68f179100e6a2",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl624a.webp",
+      "source_sha256": "43de17c5f45803001c6885263d128352e68c668f7fffe129c6618f5a2217d951",
+      "sha256": "fd526211388df1b82392d38c2b3020c7559046f7664de35c5db7b1948f1cb55a",
+      "git_sha": "36fa2f8b6521d1b0fc84cc4d8c5327a7de31e2a8",
+      "bytes": 134295,
+      "repository_path": "router-switch/hpe/20261213_hpe/653c195476d68f179100e6a2_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "d746159452063cc1dd8d7d97",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/6/4/6410.webp",
+      "source_sha256": "42a4c96be0b7647e436d52132432edd14ac7b7b154f81cff2c91b0bb0d8fcc3f",
+      "sha256": "52f984ba2cf218273a04f7f5e69cb8f08a45f7a193341a5785bcc5c1bbbb6cc3",
+      "git_sha": "b47e8e2f42fbf9568bd0daa30a51a476b086217b",
+      "bytes": 241730,
+      "repository_path": "router-switch/hpe/20261213_hpe/d746159452063cc1dd8d7d97_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "9e57450e5f7354e9355f03ed",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-r8q71a.webp",
+      "source_sha256": "159519463f51bd7545c27baeae7fcbb6f9f1cb01d6329c09d4bdeff783eb3647",
+      "sha256": "123959f184499f51228fc6b921aa137d783758b87403e451f81264ba7ed985ef",
+      "git_sha": "3eb974962f9476a3c58dd51c63b60838b20e3a40",
+      "bytes": 105610,
+      "repository_path": "router-switch/hpe/20261213_hpe/9e57450e5f7354e9355f03ed_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "4614c7eb58206565eebbf7c1",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl002a.webp",
+      "source_sha256": "762855b1bf01d038c9575716e5cc05deb7b54a96b3b628aae428bfc4d807a4ba",
+      "sha256": "7f63c4952cfc6a508715f41db12f6c322b95e7fe5d272573e96d00e4aab4b4c5",
+      "git_sha": "49f1011907b59b8cfa159e0f0f70566b8d2ff074",
+      "bytes": 73356,
+      "repository_path": "router-switch/hpe/20261213_hpe/4614c7eb58206565eebbf7c1_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "e9b9de50b9bf1d7b058e8a6b",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl095a.webp",
+      "source_sha256": "80f750180404ee21a78e57d68bc274af7feb5a1d97d7644e468fcedb07c775b5",
+      "sha256": "f0b1bb3a097ed9091e06a8fcca968c5355d3e586ecb9776b3b2a92ab71a293dd",
+      "git_sha": "0e60b4f02a84e3e1eb112ec2254aae431558a0c4",
+      "bytes": 84383,
+      "repository_path": "router-switch/hpe/20261213_hpe/e9b9de50b9bf1d7b058e8a6b_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "5b1c1383bc568b6025cbd96c",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jh395a.webp",
+      "source_sha256": "d08cda8831b7a791f624bf5c73c7b3fd4a9f0d9c9529447dd6328c87c224bec7",
+      "sha256": "bedb4d4805b5036629c7cbf239cd958ca96180f7b233031c467e12caa822a10e",
+      "git_sha": "627aca1f36396a4cf4a2259411807f1170874f26",
+      "bytes": 99320,
+      "repository_path": "router-switch/hpe/20261213_hpe/5b1c1383bc568b6025cbd96c_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "7bae3e3b17ef8e235b65c753",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl587a.webp",
+      "source_sha256": "4f2bbd0eb6979763c56e73200f85d864bc22564038c0d9f1ce237cfb81ff69f5",
+      "sha256": "c4eadaf3e4a8a45cdc93280f58c601d7006877b11b3564f2ac948cacd319070c",
+      "git_sha": "c231b9ffb62aba8d1231cf2efbebb373b48a43b9",
+      "bytes": 79049,
+      "repository_path": "router-switch/hpe/20261213_hpe/7bae3e3b17ef8e235b65c753_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "eb1674c0e5a45256decd6164",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-r8q69a.webp",
+      "source_sha256": "159519463f51bd7545c27baeae7fcbb6f9f1cb01d6329c09d4bdeff783eb3647",
+      "sha256": "123959f184499f51228fc6b921aa137d783758b87403e451f81264ba7ed985ef",
+      "git_sha": "3eb974962f9476a3c58dd51c63b60838b20e3a40",
+      "bytes": 105610,
+      "repository_path": "router-switch/hpe/20261213_hpe/eb1674c0e5a45256decd6164_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "953db81def0ca7f1b40d5121",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jg219b.webp",
+      "source_sha256": "10a81f6ab4353cb2cf4bebb5414d4bc2bf4734690bf52ecfc3f1ee1717ad72cc",
+      "sha256": "edb87b68f982b4e5509d922d938d2e79279c858af853c6c8ec5ad94a2457feeb",
+      "git_sha": "a92f0c8e8dece64c6e699a3b1247233b20a8cf30",
+      "bytes": 80542,
+      "repository_path": "router-switch/hpe/20261213_hpe/953db81def0ca7f1b40d5121_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "e30f1babb337cd7ba163d82b",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-j9822a-with-modules.webp",
+      "source_sha256": "31338c3a9efe387badb4ee028a75e74531363e3aba65fbae5aa9ddcfc54b2065",
+      "sha256": "54c8e7495dd55c09a27f22e869fdbfe14f915d44d903761df296e121aeade9db",
+      "git_sha": "8b0b62a58153f7be7243c1a897880f2bfe29ac1b",
+      "bytes": 251523,
+      "repository_path": "router-switch/hpe/20261213_hpe/e30f1babb337cd7ba163d82b_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "bc23dbe7e0952a567f2409a0",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-r0x26a.webp",
+      "source_sha256": "7e45cc5d054a31a1a6fc1fa5a39317280e3a0359a3f6ad79a8274d3a99eabe46",
+      "sha256": "4717459c1814bc48fdd729d716b825fdaf063a8b30df49d0c11061b7d4552d88",
+      "git_sha": "ebc1eab8ab1892b44ecd2acb3f15af7f62b35415",
+      "bytes": 224163,
+      "repository_path": "router-switch/hpe/20261213_hpe/bc23dbe7e0952a567f2409a0_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "495f4635b19470c8c7b433a5",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jh326a-45-degree.webp",
+      "source_sha256": "dc23dd2eaf0a2aa355b3246c7db6fd3e5a460d72c7c20c498173df734418a91f",
+      "sha256": "4465a8431176aa73047c240adf917260c43340434a6ff700103f6ed1868f6435",
+      "git_sha": "38eccf6d14a63713dc664eec803c7f012bf78cdb",
+      "bytes": 97627,
+      "repository_path": "router-switch/hpe/20261213_hpe/495f4635b19470c8c7b433a5_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "eb404264257dd71a12c54fce",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl658a.webp",
+      "source_sha256": "e43d4a009efe3397baf5113b8d134d1bf25e5784061e83ebbf495f07012131b0",
+      "sha256": "3397131b7ff5452eb51317b743e91fa6e56bda484a1e73ba3361e7dab1290e72",
+      "git_sha": "49d0a5455a441a950aeb869aedd8e5a943a9eb80",
+      "bytes": 94586,
+      "repository_path": "router-switch/hpe/20261213_hpe/eb404264257dd71a12c54fce_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b6f4675a4ae091a6ce1e0f5c",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jh149a-45-degree.webp",
+      "source_sha256": "75e569aa545ace67c8e251127cea77ee37ee189b446f2378c608512ba86ec915",
+      "sha256": "e68cfe98c6785995e38dfeee47ae3351871b991a2cc94074e2bdfc97b1845a6d",
+      "git_sha": "073df152f335d3b372fbe6df7bcc16ff27f63e95",
+      "bytes": 86394,
+      "repository_path": "router-switch/hpe/20261213_hpe/b6f4675a4ae091a6ce1e0f5c_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "171a7093cccd4b402183ca98",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-r8s89a.webp",
+      "source_sha256": "5631455d3168ce2d78d184fc586976a415e488dbd60d3ff8cb2b80a448e36d7e",
+      "sha256": "dff0d9881ed56a9c33f74578bebd8059ad2d257705b72ce1843a91861ffa04f1",
+      "git_sha": "ded8ae7f26003ad3b7ca4925f20943ac02e1b080",
+      "bytes": 87416,
+      "repository_path": "router-switch/hpe/20261213_hpe/171a7093cccd4b402183ca98_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "7718367d266235cdf796aaad",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl659a.webp",
+      "source_sha256": "16ebbdb0d0c3c90cbfecd8fb46373b038eea5ea78105fa464e72aa7fca03e35a",
+      "sha256": "4d1cc28110f72183789aad9548b81e8de008c17dbc5245159e5ff9d6d56f3d37",
+      "git_sha": "9b449d0dd3a94be2ea90773e46324a7f21e08d4c",
+      "bytes": 117430,
+      "repository_path": "router-switch/hpe/20261213_hpe/7718367d266235cdf796aaad_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "0457730bbb857bfaf8126ef2",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl324a.webp",
+      "source_sha256": "8515775ba0e9b380d63b712efd0c8456bd5e666cbae1650f0f7e79b74b38efe4",
+      "sha256": "78c6d8be1289a409306216b776d64e8223ca43ac03f8d7c55c9a93082610543b",
+      "git_sha": "1db35707b33d4b2af2166564faefe733b655fc9d",
+      "bytes": 79350,
+      "repository_path": "router-switch/hpe/20261213_hpe/0457730bbb857bfaf8126ef2_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "3a773afbef74865987ec87b3",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl428a.webp",
+      "source_sha256": "3dfc9c7d6837c8391ab89016768c0b741ea5ced3324f498f46e6d5acaaa95151",
+      "sha256": "a982ef2fce4c4a9351e5164e66c32c0f34c6c6bafb0cd43177b3aa71bc302cbb",
+      "git_sha": "0a14553a44be7a7dde58d49e4beb4250c61e90a3",
+      "bytes": 106774,
+      "repository_path": "router-switch/hpe/20261213_hpe/3a773afbef74865987ec87b3_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "e0491a6b848935cbf5aaad95",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl003a.webp",
+      "source_sha256": "1b443a37748ecedd84e09d3997452b57807a2ba0b6e706025ee56c687c7278d2",
+      "sha256": "221405b21324563b60c9cd9482993c499a68f7636ba1ec93f4761ce1debd83db",
+      "git_sha": "5080fc736beb5ebd8d816dff44a1ee4189562195",
+      "bytes": 102268,
+      "repository_path": "router-switch/hpe/20261213_hpe/e0491a6b848935cbf5aaad95_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "da894b8f5fdc3b2efa1d513b",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl661a.webp",
+      "source_sha256": "ddf2ea8bdec3788d4a6c9d17cb9dc1b80c54142876ae0231647e3dd9b6cb441f",
+      "sha256": "6333210c174d6a59dbc5b80b82f9a0a1da7295cfe534bbd073ac88a12e2b7d0a",
+      "git_sha": "a9e1001a619e067e74a2cbf50d9bf4a778aae4d6",
+      "bytes": 104388,
+      "repository_path": "router-switch/hpe/20261213_hpe/da894b8f5fdc3b2efa1d513b_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "3ff5870d698fbcf2ce516f4d",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-aruba-jl429a.webp",
+      "source_sha256": "6158ed0afda5a93baf3026415665e57b93ca2da38e10ba6e6f8ba41a85ac9886",
+      "sha256": "a0e70c9239692cd20326bb2470cea2f1dd85621f1597833c8de7971e8bc6aa79",
+      "git_sha": "090b7e5d9ad8139b506c672601ce45e81a07a185",
+      "bytes": 86345,
+      "repository_path": "router-switch/hpe/20261213_hpe/3ff5870d698fbcf2ce516f4d_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "03afb4e906ecc447938fda05",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-r0m68a_1.webp",
+      "source_sha256": "491498e659e79047261633eadfd12b33a2290f8e554324b57fadf1f9b0e08207",
+      "sha256": "6be3a88600148723018b1edf98ec79d9bfdf52cfaf28b49d04dbf14a43928caa",
+      "git_sha": "bf20f63f68c4068ce1a0bf72f4c5bd947db68e61",
+      "bytes": 93582,
+      "repository_path": "router-switch/hpe/20261213_hpe/03afb4e906ecc447938fda05_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "c0968c717399b08b3dabc9e7",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl660a.webp",
+      "source_sha256": "2366d12ef9e9fc9467ef2e2ad4f2085c00cb86294c3526557a56119b02a92ec7",
+      "sha256": "783f054175487e266e67aac1f9d676117f40a81afdd49ab22eba330ac190181e",
+      "git_sha": "0319aa82bb6f6ef61d7cff686c795401332ee0cf",
+      "bytes": 85959,
+      "repository_path": "router-switch/hpe/20261213_hpe/c0968c717399b08b3dabc9e7_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "3fd1c24044918959178505b1",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-aruba-jl075a-front.webp",
+      "source_sha256": "7d9eaf8f30823b73a5f247877e08965f384f0f09a0163797d62123d3846004c5",
+      "sha256": "bd1167e27a278c26889ef5cbe7d82dbf6eee855c13870504ab27223a276b7c80",
+      "git_sha": "8999e5ef4918d59265e0b2308a9b9c4caba6ea4d",
+      "bytes": 97369,
+      "repository_path": "router-switch/hpe/20261213_hpe/3fd1c24044918959178505b1_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "2ee8faf34ed09d67e0c1dfd0",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jg937a-45-degree.webp",
+      "source_sha256": "fc2d912c54e233bc4342b16288c2032d30e7a3b2c00cc126044ac0e6fce3a998",
+      "sha256": "43ab2e1a7f894841b17d13143254b70afb3ae1e7662bcb41723e4c705d481270",
+      "git_sha": "a24e8f68981a12a6c7d87bc0d5cce388a09fd330",
+      "bytes": 100107,
+      "repository_path": "router-switch/hpe/20261213_hpe/2ee8faf34ed09d67e0c1dfd0_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "d5111884b9cac885d63819dc",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl709a.webp",
+      "source_sha256": "0abf56b1ce3f83966613311844827f6f6d3af18d550c90886a6c86be545ae53e",
+      "sha256": "eb445e9de3d4930341a47d6a8465f0e1064e4621bf4c4a7d64da84bababda19a",
+      "git_sha": "b52c7f2f97f1bb52bd22d8a3b1c466aa323ebeae",
+      "bytes": 186813,
+      "repository_path": "router-switch/hpe/20261213_hpe/d5111884b9cac885d63819dc_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "fc361d524a5f30ef5f3c5576",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jh145a-45-degree-1.webp",
+      "source_sha256": "960d7a23ac6d6b885affcf5f0bb87b23fc249ea8d8205df00c2578936f2e5c9d",
+      "sha256": "c0f7c072440de4daf2a3c2934c07708f3fb5dac6b47cf6c49773f9fade8bffe5",
+      "git_sha": "2644e13f8b3e5a038bc85f5929cb15f4f1b3268f",
+      "bytes": 80268,
+      "repository_path": "router-switch/hpe/20261213_hpe/fc361d524a5f30ef5f3c5576_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "87ff126a01daa9007ac0d2b8",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jh148a-45-degree.webp",
+      "source_sha256": "9d54d267a62b0a8fe52577fc708961e6078e4379bf81a6dee8adae47407be1ff",
+      "sha256": "b5f753f631e1147806150416c412441d90bbb09f56e68d9bc92543e9573c969e",
+      "git_sha": "18a33acf4bbc536e108ee46069e1889091fd99a7",
+      "bytes": 98409,
+      "repository_path": "router-switch/hpe/20261213_hpe/87ff126a01daa9007ac0d2b8_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "f8a6b65fe9a3e7d64c51bd5c",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-r8s90a.webp",
+      "source_sha256": "e72c292d95ef91490ee5c6d56984efaa0049e71efa16d5b33b1a5d86d9c7136a",
+      "sha256": "c691845b8704294834db90351404b85ac37f715d11b092dbe5ba78c8e6c7c50e",
+      "git_sha": "045e63528d0a33de5a3364a66a23541a6a96d854",
+      "bytes": 105687,
+      "repository_path": "router-switch/hpe/20261213_hpe/f8a6b65fe9a3e7d64c51bd5c_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "8c99bc21d8fb06bd8dc3500f",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-aruba-jl076a-front.webp",
+      "source_sha256": "3c990e9c91a1e6a8dced25602ed4a2c5ec6b93dd8ee60ac96934f979ca08871c",
+      "sha256": "d289a7f5e8aea545b8cd3119e55d83e1f9f5f0318136ffe280dca5543ed6983b",
+      "git_sha": "f621d0c28f816b3065c9fbe484d8cecb6e6a5878",
+      "bytes": 115333,
+      "repository_path": "router-switch/hpe/20261213_hpe/8c99bc21d8fb06bd8dc3500f_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "c40e67972906aeea44d2d2f3",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl322a.webp",
+      "source_sha256": "326fd8d21dcc7e85d93f557ceb37c46d099f97bd9ae0e011507bf7205d7b3b19",
+      "sha256": "265a62654dcb78255d3cc751478007116a93bca533041eed4189b49a11e553df",
+      "git_sha": "1b212de8c740312ab8b4fff029dbc87b52c431f4",
+      "bytes": 88508,
+      "repository_path": "router-switch/hpe/20261213_hpe/c40e67972906aeea44d2d2f3_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "83d602a027a2a96185f23804",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jg936a-45-degree.webp",
+      "source_sha256": "ca083b77d37a93cd9b1aee172a5cfa293e68935a45428103c4ae6c964d492061",
+      "sha256": "20049c4b0c6f3f86e62a87436ecf7c106c580c0fd9857fed643edc889b931cc2",
+      "git_sha": "aa1a7a11fb6a1ad67c154164832e96f6f5bff507",
+      "bytes": 88281,
+      "repository_path": "router-switch/hpe/20261213_hpe/83d602a027a2a96185f23804_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "3e23393c54147bbc34af7c64",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-aruba-jl430a.webp",
+      "source_sha256": "bb6e8ade1bf69d227608d2947c2544f354dc5a9650210e6f47f802a4083686f2",
+      "sha256": "17bb878a4ca1a13a6e7f8733b22102fa6bd409cdf01236fd686ada0cce57e1c2",
+      "git_sha": "ba4301226f919b2289c7e08bb7698a0613eb84d4",
+      "bytes": 77166,
+      "repository_path": "router-switch/hpe/20261213_hpe/3e23393c54147bbc34af7c64_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "0031a1461071e1f18109d76b",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl663a.webp",
+      "source_sha256": "c07e289910cf650c263154f66eace68861dfb1a3a9d2cb40303f5323202c0e74",
+      "sha256": "110ec2d15da01ecfe56ef447ee3dd55e294a76d0e06176063709212b524e0190",
+      "git_sha": "3cbad36c044bbd6d6d49ebd7b27efd7ab6bb5e3b",
+      "bytes": 116908,
+      "repository_path": "router-switch/hpe/20261213_hpe/0031a1461071e1f18109d76b_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "739ca056a83360b4b8c9313a",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jg940a-45-degree.webp",
+      "source_sha256": "898f5507a0b7a1ffd40d95a9ccbb904b71dd1dcad5e84286f4c878bd70271f26",
+      "sha256": "846c26f0a76f871b6047ddb64778c87ed2443495ff2586c48c4892949f95108b",
+      "git_sha": "6c22b51ed80cd095df66bc0991cc779f70b016cf",
+      "bytes": 86531,
+      "repository_path": "router-switch/hpe/20261213_hpe/739ca056a83360b4b8c9313a_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "e700cdc3a22e1c3af2fbd4ed",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-aruba-jl074a-front.webp",
+      "source_sha256": "67561307951b2bd0d7b15e51254216093554d1597341fef1c453ec432795e6e6",
+      "sha256": "e4bc811659f68a56809228c2650e7a963bcee1763d7cd1645bd85d9072ebe849",
+      "git_sha": "7f0a2d2da5ec499effdab22783b211fd0d657e8e",
+      "bytes": 109877,
+      "repository_path": "router-switch/hpe/20261213_hpe/e700cdc3a22e1c3af2fbd4ed_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "5d0217f73de2ddec8013c800",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl664a.webp",
+      "source_sha256": "3ec6f9036030b4a82c0d29bb313a6e28b4e3aecd4be781c8dceb92ac1ac5eb1f",
+      "sha256": "6239dfbe26022f4e45aaa865124064faddceeeb8366a1dc473977ad45ab95fa9",
+      "git_sha": "f27dc44aa577c1d36761be89e11ecddcd086befc",
+      "bytes": 97421,
+      "repository_path": "router-switch/hpe/20261213_hpe/5d0217f73de2ddec8013c800_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "a5a929237bb41dbdacfe5f27",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl558a_1.webp",
+      "source_sha256": "17aee105e28ae73c49fdc9eef35d2604e6b6a6d39f4ca1a7362affb8e1c0365d",
+      "sha256": "cf3a603d7654108afe69b662376b172f7b54a42847cf37b75dcfdb769389e142",
+      "git_sha": "499ae2d73363e6159e7edc03b38cf30bf58a5a7a",
+      "bytes": 87496,
+      "repository_path": "router-switch/hpe/20261213_hpe/a5a929237bb41dbdacfe5f27_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "70e9f1d6f04fc675de6a535d",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jg941a-45-degree.webp",
+      "source_sha256": "99118cb663e44785928ea531ecc8b383934339af2c872df236a3635efbee801a",
+      "sha256": "7bb17b489abd86637e8d48c9669e018ecb1e395e26734234ac0a78c7c09b7a6a",
+      "git_sha": "879f9117dd994d499e73ffb38c7df73c638422bd",
+      "bytes": 89090,
+      "repository_path": "router-switch/hpe/20261213_hpe/70e9f1d6f04fc675de6a535d_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "f726dab1c225f97efd67d85b",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl323a.webp",
+      "source_sha256": "326fd8d21dcc7e85d93f557ceb37c46d099f97bd9ae0e011507bf7205d7b3b19",
+      "sha256": "265a62654dcb78255d3cc751478007116a93bca533041eed4189b49a11e553df",
+      "git_sha": "1b212de8c740312ab8b4fff029dbc87b52c431f4",
+      "bytes": 88508,
+      "repository_path": "router-switch/hpe/20261213_hpe/f726dab1c225f97efd67d85b_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "27f674c6d42199396108b621",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jg934a-45-degree.webp",
+      "source_sha256": "de53979c782bf20e54f7e573bfd8699fabb6abe5b7c247d341c03b92a5afb8c2",
+      "sha256": "4692f1f546b3702d6b1834b09dc196efb439c0cacb694f87bf9fd10f93799190",
+      "git_sha": "37fd362ff94362f66bb4269b9303ed9c1a0321b1",
+      "bytes": 92332,
+      "repository_path": "router-switch/hpe/20261213_hpe/27f674c6d42199396108b621_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "bd04102446a55fc05e1f0dfc",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-r8q70a.webp",
+      "source_sha256": "159519463f51bd7545c27baeae7fcbb6f9f1cb01d6329c09d4bdeff783eb3647",
+      "sha256": "123959f184499f51228fc6b921aa137d783758b87403e451f81264ba7ed985ef",
+      "git_sha": "3eb974962f9476a3c58dd51c63b60838b20e3a40",
+      "bytes": 105610,
+      "repository_path": "router-switch/hpe/20261213_hpe/bd04102446a55fc05e1f0dfc_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "0fa06c7e81234f6e23d9ed74",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jh146a-45-degree.webp",
+      "source_sha256": "9d54d267a62b0a8fe52577fc708961e6078e4379bf81a6dee8adae47407be1ff",
+      "sha256": "b5f753f631e1147806150416c412441d90bbb09f56e68d9bc92543e9573c969e",
+      "git_sha": "18a33acf4bbc536e108ee46069e1889091fd99a7",
+      "bytes": 98409,
+      "repository_path": "router-switch/hpe/20261213_hpe/0fa06c7e81234f6e23d9ed74_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b8b31770d878e7473710e1fa",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jh324a-45-degree.webp",
+      "source_sha256": "dc23dd2eaf0a2aa355b3246c7db6fd3e5a460d72c7c20c498173df734418a91f",
+      "sha256": "4465a8431176aa73047c240adf917260c43340434a6ff700103f6ed1868f6435",
+      "git_sha": "38eccf6d14a63713dc664eec803c7f012bf78cdb",
+      "bytes": 97627,
+      "repository_path": "router-switch/hpe/20261213_hpe/b8b31770d878e7473710e1fa_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "6e537725da77d5c1ae61938f",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl173a.webp",
+      "source_sha256": "9f03b6e18b06dfe16db7799bc8bfe3af3ae9ec7a4db3cc9673e51223863a2aca",
+      "sha256": "9886fc1d71fa1f29370d102f41d3eb4acc8e6938b9f1dd7109b7f8aaae05d82e",
+      "git_sha": "8907982c6d4a2be4edc117cc5943b6a413baf0de",
+      "bytes": 93717,
+      "repository_path": "router-switch/hpe/20261213_hpe/6e537725da77d5c1ae61938f_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "95596a8a8e16024cfa80504d",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-j9778a-45-degree.webp",
+      "source_sha256": "59a61b557a726fdac1696f79ab7a07e11da8c3f536358193834bbcdd59890ff5",
+      "sha256": "66563b75dd4f792621ef9a455b4d488d9b2546f26317401e74ea0f8919d8c324",
+      "git_sha": "aefabda15baaca1e8af57d891765fb0688390a7e",
+      "bytes": 117563,
+      "repository_path": "router-switch/hpe/20261213_hpe/95596a8a8e16024cfa80504d_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "7ae7b9c761a82a3db7e61000",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-aruba-jl072a-front.webp",
+      "source_sha256": "c9a1cf79bc10b053216bf1514a37b0c5ecff6d3dc36aefdec008d587c1dfcc1d",
+      "sha256": "62b3aed5454d19e1e237566ea591c7cda61fcec4e5261547819cdb759448526d",
+      "git_sha": "121e0e278c6283146e18775a5b2fdb13d12f8bf1",
+      "bytes": 101203,
+      "repository_path": "router-switch/hpe/20261213_hpe/7ae7b9c761a82a3db7e61000_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "ddc1932a27eb30a2940a14dc",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-r0m67a_1.webp",
+      "source_sha256": "32a916d8f984588b41ccd86a3de84fbc7083fa3455db3aa925052f1c0135b6a7",
+      "sha256": "25d899f8371818800cfa44fb592925073c8023bfb3235bd91db0cb8f60c49633",
+      "git_sha": "bbdf37dc665b4adc1ec5f9898e40ccf62d2af234",
+      "bytes": 114744,
+      "repository_path": "router-switch/hpe/20261213_hpe/ddc1932a27eb30a2940a14dc_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "2c63027a4431cfbffbc93165",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jg933a-45-degree.webp",
+      "source_sha256": "9e00ae0adf6058a28f18a8a8e6544f6aad029164848d4256da6b89b48414473e",
+      "sha256": "4322f19178d0dfd47417ef06943e4ed788d59a76c6fcc02b8fae8749ca498290",
+      "git_sha": "8b5074f6ecbdbd4dba92ddb324702e8ce42bb9d1",
+      "bytes": 75256,
+      "repository_path": "router-switch/hpe/20261213_hpe/2c63027a4431cfbffbc93165_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b366cb32cffcf84090eeafd9",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jh323a-45-degree.webp",
+      "source_sha256": "644d41f73e9110bf5179721670a2971f5739dec49f274f6377193b142d46b7ee",
+      "sha256": "f4f55aa3b193069a5547c6ff2d1bb88511a4919c025b2a7a716f0f77b0fb222d",
+      "git_sha": "c01cb7fb517d3bb03b238a35ead572d742324558",
+      "bytes": 91502,
+      "repository_path": "router-switch/hpe/20261213_hpe/b366cb32cffcf84090eeafd9_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "fccd8b0ed525869bf8ea7613",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-r8q68a.webp",
+      "source_sha256": "159519463f51bd7545c27baeae7fcbb6f9f1cb01d6329c09d4bdeff783eb3647",
+      "sha256": "123959f184499f51228fc6b921aa137d783758b87403e451f81264ba7ed985ef",
+      "git_sha": "3eb974962f9476a3c58dd51c63b60838b20e3a40",
+      "bytes": 105610,
+      "repository_path": "router-switch/hpe/20261213_hpe/fccd8b0ed525869bf8ea7613_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "3a9d9d03362e731b8861e94d",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-j9821a-with-modules.webp",
+      "source_sha256": "999b2eb46e468966dcef91ae0b6b2518290a7696843e7f695f63fa103ab35ec0",
+      "sha256": "3cdd422a1741f79c744897013d8fc6493142e31a73cdf3d54a798eb91ec26739",
+      "git_sha": "445c97eacff50edc9c84c48669e9ecff03e032cc",
+      "bytes": 154099,
+      "repository_path": "router-switch/hpe/20261213_hpe/3a9d9d03362e731b8861e94d_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "1314afe20f5806b11a422fb3",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jh147a-45-degree-1.webp",
+      "source_sha256": "960d7a23ac6d6b885affcf5f0bb87b23fc249ea8d8205df00c2578936f2e5c9d",
+      "sha256": "c0f7c072440de4daf2a3c2934c07708f3fb5dac6b47cf6c49773f9fade8bffe5",
+      "git_sha": "2644e13f8b3e5a038bc85f5929cb15f4f1b3268f",
+      "bytes": 80268,
+      "repository_path": "router-switch/hpe/20261213_hpe/1314afe20f5806b11a422fb3_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "9b1469a47f6f2ad16b329cde",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl662a.webp",
+      "source_sha256": "2e0816fd08663dabdcaf266541d5910b828b670e099b3b6e4e56ec9d42a575b5",
+      "sha256": "8a23b7408aff6de8b7ff8aa99d17781f3169b26a965e1dfe9771ae0801e60141",
+      "git_sha": "f0e117026c5854359273ce66279274b91ac5f7c7",
+      "bytes": 99572,
+      "repository_path": "router-switch/hpe/20261213_hpe/9b1469a47f6f2ad16b329cde_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "1ba29601f42a82bb2143219e",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl668a.webp",
+      "source_sha256": "01b93d153549dd28b18c3f18b30e223afb2ab068d49a823be055e99505c67086",
+      "sha256": "ef67abaf28d6c1b27f83e4d3572b03c7b9aa9c0c770de31af90d766a279b0698",
+      "git_sha": "6bda49a88f6875ee5a4a0c3b40a4b330726ba567",
+      "bytes": 122417,
+      "repository_path": "router-switch/hpe/20261213_hpe/1ba29601f42a82bb2143219e_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "9937d8847d161f122d175651",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl667a.webp",
+      "source_sha256": "01b93d153549dd28b18c3f18b30e223afb2ab068d49a823be055e99505c67086",
+      "sha256": "ef67abaf28d6c1b27f83e4d3572b03c7b9aa9c0c770de31af90d766a279b0698",
+      "git_sha": "6bda49a88f6875ee5a4a0c3b40a4b330726ba567",
+      "bytes": 122417,
+      "repository_path": "router-switch/hpe/20261213_hpe/9937d8847d161f122d175651_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "83ba94fdfe2cde3bcd2546eb",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl703a.webp",
+      "source_sha256": "0abf56b1ce3f83966613311844827f6f6d3af18d550c90886a6c86be545ae53e",
+      "sha256": "eb445e9de3d4930341a47d6a8465f0e1064e4621bf4c4a7d64da84bababda19a",
+      "git_sha": "b52c7f2f97f1bb52bd22d8a3b1c466aa323ebeae",
+      "bytes": 186813,
+      "repository_path": "router-switch/hpe/20261213_hpe/83ba94fdfe2cde3bcd2546eb_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "a2e0a8182fea2dca74d22aba",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl728b.webp",
+      "source_sha256": "b8741f349c2bd127c2f00c0742d0358e29f627a3847e52944afff6957bd99d6c",
+      "sha256": "60ff1a4c7426e6604a3da2519e00fa69ee2a8c16a8a9fd1eb1af8cbf58b328e9",
+      "git_sha": "2c95a23bb185a6bdecc41f7374373fd59dc06665",
+      "bytes": 64518,
+      "repository_path": "router-switch/hpe/20261213_hpe/a2e0a8182fea2dca74d22aba_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "d3210411ea945fbe8725861f",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-aruba-jl073a-front.webp",
+      "source_sha256": "7040ec187b940d60df021f3c0a40c3a0e17ea8b9030de4216012086ae80f1bf6",
+      "sha256": "a2f1c16abfa8c590ddcbe67f7d78e295671bbead5de2dcc92e7892e937b912d7",
+      "git_sha": "04395531954cadb814fffd6d6f8aec7c9b16daa1",
+      "bytes": 95650,
+      "repository_path": "router-switch/hpe/20261213_hpe/d3210411ea945fbe8725861f_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "6590e3e8acf21e2e11c9b81f",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jg963a-45-degree.webp",
+      "source_sha256": "963fc5bef08ff0cb955a90b1befbd749616410931bc3dcf541ac26deda80dc53",
+      "sha256": "bc31abc8ba56d2355919ffd6ba8363e846296ec840e16155b55af1868ca41196",
+      "git_sha": "bc3882b3718afd788d037920e390d6576d1b44f1",
+      "bytes": 87258,
+      "repository_path": "router-switch/hpe/20261213_hpe/6590e3e8acf21e2e11c9b81f_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "c2cc0f8c68e1fb9d6d85cd68",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl357a.webp",
+      "source_sha256": "71d4cd4e9b900547c279a0585b3adde295e0bb1c5e6587b1d139de67b7bf45d3",
+      "sha256": "6a798c04df6348bd88f52d539cc2b0c424233d9d3fd1bd3699453ecf7d1b91a8",
+      "git_sha": "edd72e7d965a15a6ac4533890c7d580f9ebc9b3e",
+      "bytes": 98223,
+      "repository_path": "router-switch/hpe/20261213_hpe/c2cc0f8c68e1fb9d6d85cd68_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "cd1b20501bd1e4e2a459850d",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-aruba-jl071a-front.webp",
+      "source_sha256": "c0813eefdac7919e816bbdbc0ef792c443c97393efc7e51d6e9aa47776138cae",
+      "sha256": "59af6059d6512e19fa8f77907e8363690ef3bb1432e99d3abfecb60b8f176d6d",
+      "git_sha": "250e55b4810595e1178a7f5d83a5124be72c011e",
+      "bytes": 84159,
+      "repository_path": "router-switch/hpe/20261213_hpe/cd1b20501bd1e4e2a459850d_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "6f09adac15e86b75a914e2e8",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl727b.webp",
+      "source_sha256": "b8741f349c2bd127c2f00c0742d0358e29f627a3847e52944afff6957bd99d6c",
+      "sha256": "60ff1a4c7426e6604a3da2519e00fa69ee2a8c16a8a9fd1eb1af8cbf58b328e9",
+      "git_sha": "2c95a23bb185a6bdecc41f7374373fd59dc06665",
+      "bytes": 64518,
+      "repository_path": "router-switch/hpe/20261213_hpe/6f09adac15e86b75a914e2e8_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "22fe1e305c4fbef9de69b49c",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-arb-jl726b.webp",
+      "source_sha256": "610239b05771207a0efc65abf47bbdf2bae2714b7476db9c4a077f03eb237e2b",
+      "sha256": "10f8ecb1969697179e98058841c2684fecd6ec0f19a90ed462bb92e031ce51e0",
+      "git_sha": "58d1b4b2de0381cc431849419287efc4a0fd6516",
+      "bytes": 68264,
+      "repository_path": "router-switch/hpe/20261213_hpe/22fe1e305c4fbef9de69b49c_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "f1e3066d8b890781ef039d76",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-j9772a-45-degree.webp",
+      "source_sha256": "b4aae5b27638cbdea5774a42154c357661968e3a5ba3341d5f6e6feb26e98e9c",
+      "sha256": "8af17824f49c3171c521a147bb3f4b26da2af85962a325f25f95171ee159162c",
+      "git_sha": "8fd1790c3127a4f3ca8beddccdeac6960468d63c",
+      "bytes": 81846,
+      "repository_path": "router-switch/hpe/20261213_hpe/f1e3066d8b890781ef039d76_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "f1c37bac9503740f584cc474",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-r8q67a.webp",
+      "source_sha256": "159519463f51bd7545c27baeae7fcbb6f9f1cb01d6329c09d4bdeff783eb3647",
+      "sha256": "123959f184499f51228fc6b921aa137d783758b87403e451f81264ba7ed985ef",
+      "git_sha": "3eb974962f9476a3c58dd51c63b60838b20e3a40",
+      "bytes": 105610,
+      "repository_path": "router-switch/hpe/20261213_hpe/f1c37bac9503740f584cc474_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "5edaaa420f71d3b27e774720",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl256a-45-degree.webp",
+      "source_sha256": "e5341fe2901aac30f039d0ee0856ee9df66b94c83ff9f452d9609ed7f36d8079",
+      "sha256": "508d66e68875857a38fb06053adb71215815c64a1c0c68bb2b891df571c9712b",
+      "git_sha": "62747a35f3ff7c60476536c39369a2433119be9a",
+      "bytes": 86096,
+      "repository_path": "router-switch/hpe/20261213_hpe/5edaaa420f71d3b27e774720_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "54b366564ebb3b0d642b3907",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl321a.webp",
+      "source_sha256": "326fd8d21dcc7e85d93f557ceb37c46d099f97bd9ae0e011507bf7205d7b3b19",
+      "sha256": "265a62654dcb78255d3cc751478007116a93bca533041eed4189b49a11e553df",
+      "git_sha": "1b212de8c740312ab8b4fff029dbc87b52c431f4",
+      "bytes": 88508,
+      "repository_path": "router-switch/hpe/20261213_hpe/54b366564ebb3b0d642b3907_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "a8e44706ff30f87d544615a0",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl727a.webp",
+      "source_sha256": "0aef936f4cb7a05382b3b8b9a145ebae46fbe99f6c10bbca1bd613bdb7e74f2d",
+      "sha256": "64f75c46a414e19abed9afd1a44b22ee264967e6aa8ce9fccc0e8a8c5b50ed52",
+      "git_sha": "16b6c68859627c6ecaccbcbcea31ae114db81fa4",
+      "bytes": 94688,
+      "repository_path": "router-switch/hpe/20261213_hpe/a8e44706ff30f87d544615a0_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "74041cfde457a95ac0a2ff67",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl665a.webp",
+      "source_sha256": "01b93d153549dd28b18c3f18b30e223afb2ab068d49a823be055e99505c67086",
+      "sha256": "ef67abaf28d6c1b27f83e4d3572b03c7b9aa9c0c770de31af90d766a279b0698",
+      "git_sha": "6bda49a88f6875ee5a4a0c3b40a4b330726ba567",
+      "bytes": 122417,
+      "repository_path": "router-switch/hpe/20261213_hpe/74041cfde457a95ac0a2ff67_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "e065737f87fcf6a9ac505283",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl706a.webp",
+      "source_sha256": "0abf56b1ce3f83966613311844827f6f6d3af18d550c90886a6c86be545ae53e",
+      "sha256": "eb445e9de3d4930341a47d6a8465f0e1064e4621bf4c4a7d64da84bababda19a",
+      "git_sha": "b52c7f2f97f1bb52bd22d8a3b1c466aa323ebeae",
+      "bytes": 186813,
+      "repository_path": "router-switch/hpe/20261213_hpe/e065737f87fcf6a9ac505283_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "212b9a4cb082acc528213809",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl707a.webp",
+      "source_sha256": "0abf56b1ce3f83966613311844827f6f6d3af18d550c90886a6c86be545ae53e",
+      "sha256": "eb445e9de3d4930341a47d6a8465f0e1064e4621bf4c4a7d64da84bababda19a",
+      "git_sha": "b52c7f2f97f1bb52bd22d8a3b1c466aa323ebeae",
+      "bytes": 186813,
+      "repository_path": "router-switch/hpe/20261213_hpe/212b9a4cb082acc528213809_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "4733004d9027046757f9c55d",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-j9728a-45-degree.webp",
+      "source_sha256": "71f9050a21a601b488ee3b9d3492aeaff6a68cb517a12ea4bc8d3632c072864d",
+      "sha256": "f7f16d63459de195869a806fff5a8e089595db56efebd5538af52e63a803587a",
+      "git_sha": "d5a809f5ac8d6675981a4262b4369bb50d88d92a",
+      "bytes": 116148,
+      "repository_path": "router-switch/hpe/20261213_hpe/4733004d9027046757f9c55d_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "11fd33f3b1b62f22ccf326b6",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl675a.webp",
+      "source_sha256": "f1986ad89ea9104cb813d96cf40f767aa550e2c1712773197d3caefab5a2a0d5",
+      "sha256": "e417a987d1c7116fe2570ac8bcc4214a7054497d1fbf89dfaf6566800540747a",
+      "git_sha": "ae55d44fa20fd4b35c00381106c4f1012d2de5f7",
+      "bytes": 87514,
+      "repository_path": "router-switch/hpe/20261213_hpe/11fd33f3b1b62f22ccf326b6_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "e3919af34c5025c41dfc0981",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jg932a-front.webp",
+      "source_sha256": "aff5fb8f0c1b01e39ccdf444bc4b55e716f2a1dc372dccf53c5175cec7e77be2",
+      "sha256": "8dd15ffe67a14008f0ff92a6ed925e809e1b0520c08b7a53857234df2f3dd553",
+      "git_sha": "9a5e0f0358d04495fcdc9ec3fe776766b3561be6",
+      "bytes": 83499,
+      "repository_path": "router-switch/hpe/20261213_hpe/e3919af34c5025c41dfc0981_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "3ed9fe0e6502bda865ef3eb8",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl254a-45-degree.webp",
+      "source_sha256": "858288bcedfad63d5149d9369311c47a0975b8cfd5e75c2f0681849bc78fbc8e",
+      "sha256": "2c197caae9938421a0865b6048936e25840f3bacb3136f3f5d733a89182cc396",
+      "git_sha": "df6b06051815086a13d1832053b8deb9e1664613",
+      "bytes": 84057,
+      "repository_path": "router-switch/hpe/20261213_hpe/3ed9fe0e6502bda865ef3eb8_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "ccbb2856a6eccc87bf5acd3b",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-arb-jl725b.webp",
+      "source_sha256": "24ca501c409ec52ec2017c40a4f91c9b8ffc23df742bef836975d2cfb406559f",
+      "sha256": "5c2fde58ba09861e1fe43280812aa08a786d8c07f4642b5cf271a9897e4e452c",
+      "git_sha": "1c30ec342e02b693d2c2880172d1e1c5384bb072",
+      "bytes": 56698,
+      "repository_path": "router-switch/hpe/20261213_hpe/ccbb2856a6eccc87bf5acd3b_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "88cb8a3a7b25e6a4ab25e83a",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jg961a-45-degree.webp",
+      "source_sha256": "2d875c3d3dea1cb61a5cc643a940e4d05660f3f6e5cb9012a2b8b21f32443340",
+      "sha256": "de558c69fcc19d1a3954d266e4088266e39174ffb974b07d25321d3f5c1627c9",
+      "git_sha": "02b265a474a8c7268e5aadb333029647597b1b83",
+      "bytes": 85382,
+      "repository_path": "router-switch/hpe/20261213_hpe/88cb8a3a7b25e6a4ab25e83a_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "7f1e02cac9c731d178c537b7",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl355a.webp",
+      "source_sha256": "7c5c1416f75cbfbf895f82ee896870d349e112a3227bc9802d8d86873ebe923d",
+      "sha256": "b5c9082066d080fef14473a0b474dc2a76140699aa736d49a928c46d4235234a",
+      "git_sha": "36221cd2e02183f0c174bfda9f360125f3966bb8",
+      "bytes": 98522,
+      "repository_path": "router-switch/hpe/20261213_hpe/7f1e02cac9c731d178c537b7_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "584eb3731bfaae2119ad4578",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl728a.webp",
+      "source_sha256": "07491b631cf7e6197a12539a4750452b493eb8acc9a33ddba5334910c255e3f9",
+      "sha256": "a2c6e1868dae029fe6cfc25541c790db85e987b8ee07e54a88275b09ee864226",
+      "git_sha": "24aa3fb1568f7c54e22e9af217ee9b9ce1963c02",
+      "bytes": 92661,
+      "repository_path": "router-switch/hpe/20261213_hpe/584eb3731bfaae2119ad4578_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b4cc582ca53ad5eb2c2cf2cd",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jh295a.webp",
+      "source_sha256": "3b2a31e175a06a8c163b8a0495cdbad84ca96cbfc2cc7ca388005b0f921428f7",
+      "sha256": "ee19734615ecb743688d0382d391590c28ca0b1ffa2c92c79ed95c55e3ffb533",
+      "git_sha": "83d98e2a1ecc83e10f0acc29d2b552706c11e8b4",
+      "bytes": 58057,
+      "repository_path": "router-switch/hpe/20261213_hpe/b4cc582ca53ad5eb2c2cf2cd_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "03229995526f168114592fd4",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-aruba-jl693a-front.webp",
+      "source_sha256": "96e365b32684c3d0ac833bfd7e7f410c49c02eb171689f56d775e865d07aa0a0",
+      "sha256": "f381416c65e4eb05014daa6b69851a515939f6244d6ae318f9f7b6db25e6712c",
+      "git_sha": "e6cf469ae0e684da34eecdc441e1d36a6c915fc6",
+      "bytes": 116468,
+      "repository_path": "router-switch/hpe/20261213_hpe/03229995526f168114592fd4_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "f24bd0f1726dd21712d55f2b",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl666a.webp",
+      "source_sha256": "01b93d153549dd28b18c3f18b30e223afb2ab068d49a823be055e99505c67086",
+      "sha256": "ef67abaf28d6c1b27f83e4d3572b03c7b9aa9c0c770de31af90d766a279b0698",
+      "git_sha": "6bda49a88f6875ee5a4a0c3b40a4b330726ba567",
+      "bytes": 122417,
+      "repository_path": "router-switch/hpe/20261213_hpe/f24bd0f1726dd21712d55f2b_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "c8f50c0c1b41489c94d5f415",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl262a-front.webp",
+      "source_sha256": "d22e44bb4daa6ca608140e67206aa93db6a5a15d49a6a147cb43339dfc114ade",
+      "sha256": "786070f02fe81da8442d08002108940174bcd181bc1698b9a50ad21945612039",
+      "git_sha": "543c7b23e1a4d1838622990688eff4c608b84aeb",
+      "bytes": 86825,
+      "repository_path": "router-switch/hpe/20261213_hpe/c8f50c0c1b41489c94d5f415_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "965e63b48cde217646223516",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl172a.webp",
+      "source_sha256": "b5441f227082d10d393b89196827f4ca3425803ecc133f16111c2c46793795ea",
+      "sha256": "c919e9855bcc68fd34425d9ff4a40b5f63a7639ffb73ece21d3dfb9958b91d3e",
+      "git_sha": "885b50501acaa23639f0d795c77c73dc1402e754",
+      "bytes": 63427,
+      "repository_path": "router-switch/hpe/20261213_hpe/965e63b48cde217646223516_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "e0fcb17821bc07500b39f184",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-j9775a-45-degree.webp",
+      "source_sha256": "0ed32930a3389d03a81e3a65972605f3c5b82af0e5932a43e1b590d0eb45b4ea",
+      "sha256": "2de5b908b2d402059eda83d649badab4b9e7370db1e48d9d97f6abed055cf7bb",
+      "git_sha": "f0a44d1167c7fdd11a7aa6154a5518c2440e067b",
+      "bytes": 110909,
+      "repository_path": "router-switch/hpe/20261213_hpe/e0fcb17821bc07500b39f184_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "971e499aec67be58d06a3446",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl726a.webp",
+      "source_sha256": "cadae77ea083b0305c2189cb79e6bcff195b976f9fa8d15274ce71f96b44d411",
+      "sha256": "00c538865f4c4ff47f2602869ac9e001900352ccc1927e838c79f94a430fabc3",
+      "git_sha": "cdc8c4b7c01d7f6a825235e2e0b258543aa2ca82",
+      "bytes": 90235,
+      "repository_path": "router-switch/hpe/20261213_hpe/971e499aec67be58d06a3446_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "ef60854e6596edd36608a209",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl676a.webp",
+      "source_sha256": "d844ac3d3ef59d9af8da13892162c3fc637507b1849d139d1a4dbd27b9873285",
+      "sha256": "c3992fc2ace2e298cb4ed93e8bd819face4c07360ed9fae4ef4e9d26a28d0757",
+      "git_sha": "77a105e667312ee0bd9999c25be75bc4fbdfeaca",
+      "bytes": 86858,
+      "repository_path": "router-switch/hpe/20261213_hpe/ef60854e6596edd36608a209_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "6649dd881d55566a209ed972",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl255a-front.webp",
+      "source_sha256": "c0842a4666bd7dce0a904b8ba25322faf522b64a46076178a430ff98c82cc1c6",
+      "sha256": "63275f9d709e8ad98cb1d30ff83b356a58a20357177a9132178b17a334cffdf3",
+      "git_sha": "bf3aa72d6fd18e583b66c9bfcc8e9ed6bff3bbe2",
+      "bytes": 65019,
+      "repository_path": "router-switch/hpe/20261213_hpe/6649dd881d55566a209ed972_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "b4f9f2195e5c24d8e167b912",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jg962a-45-degree.webp",
+      "source_sha256": "75d634ab8498774f78fcda00b74243226c7fc53a07c9099d75a7cb80c10ecb64",
+      "sha256": "74c23fe13f8f9a6ec3344d012cb63f22d1d9e37d2dbdfb7c44d1ff97ad2e3661",
+      "git_sha": "b200f576c19bbfcac17319ba397ee2448e7d973d",
+      "bytes": 80296,
+      "repository_path": "router-switch/hpe/20261213_hpe/b4f9f2195e5c24d8e167b912_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "e32ace1de1d56e4038a8277e",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl557a-45-degree.webp",
+      "source_sha256": "3994058ef39f23808da752f69863450c48c569137736a7f6bcc60b966971d2f8",
+      "sha256": "fb69cccd536f7f4b4f9669374339b312e9f9283b443ff488d03dc29adcd9c2cc",
+      "git_sha": "ec3299df09bbd06615effd10b4bc683e12e69972",
+      "bytes": 85541,
+      "repository_path": "router-switch/hpe/20261213_hpe/e32ace1de1d56e4038a8277e_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "9aa32b298d3f5b3c29d3208d",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl724a.webp",
+      "source_sha256": "c369e5e237a9e63c77b1e98824e58c97db45aaecf3bfe4f12d7e3a5f8cdc9232",
+      "sha256": "c7384f1bdab712eae37ba8325acb44b1f723607f6983c2dd09b651b7429dab23",
+      "git_sha": "14f2acd410d3f898c0e78ac5c7896fd31b6ff459",
+      "bytes": 76831,
+      "repository_path": "router-switch/hpe/20261213_hpe/9aa32b298d3f5b3c29d3208d_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "77f8e90dbbb232803bca7ec5",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/r/8/r8n85a.webp",
+      "source_sha256": "4332221af9cd35a0bd162b6494f5efd0bc0d503432536ffb298b41e5d15ccca1",
+      "sha256": "fa27c01e77d9ca5d38e7f05b99b0a4b0ee21af9b128b13c89fe47a1597e68c6d",
+      "git_sha": "f7b89a6d4e634fa762e868b2ec2339b28a27f314",
+      "bytes": 85107,
+      "repository_path": "router-switch/hpe/20261213_hpe/77f8e90dbbb232803bca7ec5_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "929152ce2245c8487c771e04",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl725a.webp",
+      "source_sha256": "cf0d2190d0f7fd3920bbaaaf15ad34d1389c657d829d067d41c118b9011b33a7",
+      "sha256": "90e8c181dfae533e51a9449646314566c79480af55168ccadfe3d05d9234c32f",
+      "git_sha": "991e9b8e02a60c0a62bb16bd3bc3da57b38adef3",
+      "bytes": 78649,
+      "repository_path": "router-switch/hpe/20261213_hpe/929152ce2245c8487c771e04_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "f48abd748c813defdc6b9407",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl319a.webp",
+      "source_sha256": "8515775ba0e9b380d63b712efd0c8456bd5e666cbae1650f0f7e79b74b38efe4",
+      "sha256": "78c6d8be1289a409306216b776d64e8223ca43ac03f8d7c55c9a93082610543b",
+      "git_sha": "1db35707b33d4b2af2166564faefe733b655fc9d",
+      "bytes": 79350,
+      "repository_path": "router-switch/hpe/20261213_hpe/f48abd748c813defdc6b9407_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "1b3cffff067b1bc245392f36",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl261a-front.webp",
+      "source_sha256": "475819eced97c1fbaf432615740b0ec3f483bc22f0e9a87de3e28dbcb51d9e58",
+      "sha256": "556902229e0b49b7cfd1906be6d838adaa3e72271efe9c24e8fe53dbb162f42d",
+      "git_sha": "9637796492084e285a832d5711bda18bae3918c5",
+      "bytes": 72054,
+      "repository_path": "router-switch/hpe/20261213_hpe/1b3cffff067b1bc245392f36_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "fa91bd9aa79e831130345184",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl677a.webp",
+      "source_sha256": "25a4b7b3b702c6ece8e806c23134a22173078aba3a20b14c164ed4150d613097",
+      "sha256": "9864a6956b5872435db6157d8ef7fc4697082b100520b65231a8bbf2b65b4ec7",
+      "git_sha": "5b02cc1aea2e4cf2b4e779a3124cc94967f9c26f",
+      "bytes": 76245,
+      "repository_path": "router-switch/hpe/20261213_hpe/fa91bd9aa79e831130345184_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "38c768f22bcf55489842d7aa",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl320a.webp",
+      "source_sha256": "8515775ba0e9b380d63b712efd0c8456bd5e666cbae1650f0f7e79b74b38efe4",
+      "sha256": "78c6d8be1289a409306216b776d64e8223ca43ac03f8d7c55c9a93082610543b",
+      "git_sha": "1db35707b33d4b2af2166564faefe733b655fc9d",
+      "bytes": 79350,
+      "repository_path": "router-switch/hpe/20261213_hpe/38c768f22bcf55489842d7aa_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "63ed24160c12a95a60fd89be",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-arb-jl724b.webp",
+      "source_sha256": "24ca501c409ec52ec2017c40a4f91c9b8ffc23df742bef836975d2cfb406559f",
+      "sha256": "5c2fde58ba09861e1fe43280812aa08a786d8c07f4642b5cf271a9897e4e452c",
+      "git_sha": "1c30ec342e02b693d2c2880172d1e1c5384bb072",
+      "bytes": 56698,
+      "repository_path": "router-switch/hpe/20261213_hpe/63ed24160c12a95a60fd89be_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "db72d807801f2ee26cd5c6f0",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-aruba-2930f-j258a.webp",
+      "source_sha256": "605db61de074db81f46eefe25ee4bc60b902420df024679e511da68f31d7af6c",
+      "sha256": "5aec9589fa6ec508e976ea03db1e93269d4a040f5d5cfa968a6a6920fed94043",
+      "git_sha": "320261285e97d1309f6810e571381b1aced4672f",
+      "bytes": 120162,
+      "repository_path": "router-switch/hpe/20261213_hpe/db72d807801f2ee26cd5c6f0_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "32b0b2df680d09565e4ba70c",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl633a.webp",
+      "source_sha256": "b352d77118e8c16068718f6758ea4521a48280e83f41d6f649fe4ab85ea972b9",
+      "sha256": "0abe397d3b505d0f8f1a01c3105f4fb514e0ccb0fe232d22072a0850430a6681",
+      "git_sha": "89f268d098673f317e9ec247c0e399c300885a6f",
+      "bytes": 85500,
+      "repository_path": "router-switch/hpe/20261213_hpe/32b0b2df680d09565e4ba70c_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "0f38d04ef0a61db4ff950d11",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl169a.webp",
+      "source_sha256": "2e348c394b9dfb0713a09f21c422a3ef1ff71eb112502123ede6ce7e90709d21",
+      "sha256": "1130da49bee41676636333c2a61bf4afa79e504aaece44d5fc28c2ab380211f6",
+      "git_sha": "512bf4a82d6692d253452c4464d34eb91541f96a",
+      "bytes": 96012,
+      "repository_path": "router-switch/hpe/20261213_hpe/0f38d04ef0a61db4ff950d11_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "0504298cf7183bc847cd0bbe",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl632a.webp",
+      "source_sha256": "ce8f61f12883f89ed4b40fd00f865d21cd6f65118162d7e5116fcf95c581036d",
+      "sha256": "f53c6e6db436a6ac9908663b2c71c9c9b89996c27558d8172d5c993220447d06",
+      "git_sha": "44bf11a1c8e57b3203a614f40158687aef30ac97",
+      "bytes": 83753,
+      "repository_path": "router-switch/hpe/20261213_hpe/0504298cf7183bc847cd0bbe_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "5e48f0717c805193ee3e5fa6",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl678a.webp",
+      "source_sha256": "fd9ac6eebeb07105bcd88aa8575ff08a04b0df21b10e11fa737d0841600841d1",
+      "sha256": "85328dd9507e78114038ec9a23f1f0bbd5424054dab6ab542628bb2fc5431341",
+      "git_sha": "af7745ef6231af0a8124d7ae467bbda1b9a21442",
+      "bytes": 76649,
+      "repository_path": "router-switch/hpe/20261213_hpe/5e48f0717c805193ee3e5fa6_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "6c49ff11702916137d66b92f",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-j9773a-45-degree.webp",
+      "source_sha256": "1baa3bf215008b26a35331a1b2cd2cf9b32cf2cecbdbae1973ca992a0900a336",
+      "sha256": "f34c679546c36e425eb3dd557113606dc5daa3fb196f0d5c56f11e0cb458665e",
+      "git_sha": "9d9fb1452450b76ef84894eeb8232675630d4729",
+      "bytes": 87280,
+      "repository_path": "router-switch/hpe/20261213_hpe/6c49ff11702916137d66b92f_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "8abc1b6509fc8329627a01e6",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl679a.webp",
+      "source_sha256": "a4e7e3c1ca49f743b891c8115f88ef34e9d30d1ae031bd99fca7d3a83ab6afd9",
+      "sha256": "738e954c91b3e1bcc4d80d9b12a1410547efd68baa848f4e411dd86bc94ca5bc",
+      "git_sha": "e5a7cbaa413bbc3fa5dedb820a7b9bd1681d5a83",
+      "bytes": 145045,
+      "repository_path": "router-switch/hpe/20261213_hpe/8abc1b6509fc8329627a01e6_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "841f7c8f2c6177ded45acc44",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl354a.webp",
+      "source_sha256": "414b68472e875d0a184791ec7e191ccdf02df6f9720352cb9f2baa2999e6498b",
+      "sha256": "e8097c9300eb936e6fa963a75a181b3a28bd81630b8b9e298cca3125c9e75679",
+      "git_sha": "c2acd6e7096d820cf225f779907f822fa9b12ee1",
+      "bytes": 67119,
+      "repository_path": "router-switch/hpe/20261213_hpe/841f7c8f2c6177ded45acc44_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "93063161909650250c0846f3",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-jl708a.webp",
+      "source_sha256": "0abf56b1ce3f83966613311844827f6f6d3af18d550c90886a6c86be545ae53e",
+      "sha256": "eb445e9de3d4930341a47d6a8465f0e1064e4621bf4c4a7d64da84bababda19a",
+      "git_sha": "b52c7f2f97f1bb52bd22d8a3b1c466aa323ebeae",
+      "bytes": 186813,
+      "repository_path": "router-switch/hpe/20261213_hpe/93063161909650250c0846f3_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "773eb86d6a00d231b2fe52f7",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/r/8/r8n86a.webp",
+      "source_sha256": "b1ec368bc3e045aa59878a2bb3462350aab0fc24bff62268dfba1b05ad664776",
+      "sha256": "d71159827bcea79ee758ed0d3c0a588ca522938bce8c5fea8cf8c84c23bc2629",
+      "git_sha": "1aceffb1420e23c6bd4a25f819934e6c412b38f1",
+      "bytes": 81692,
+      "repository_path": "router-switch/hpe/20261213_hpe/773eb86d6a00d231b2fe52f7_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "3a9b1692c140d0491194664a",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/r/8/r8n87a.webp",
+      "source_sha256": "e8579abe73b9d8a23eba3f04b38cc01dc5c9d4ba90558ee9a8b8f677e6f4ea48",
+      "sha256": "cb6b0b9d7459ac57f57847c5b7957e9e8696cf4d153fc29e93ce53157de099c5",
+      "git_sha": "dcdd6727ba6b0f4847acc11133f9e66fb7314bce",
+      "bytes": 70045,
+      "repository_path": "router-switch/hpe/20261213_hpe/3a9b1692c140d0491194664a_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "6797e588b37c68d10a52b242",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/r/8/r8n89a.webp",
+      "source_sha256": "c5f775808b5e0fba08e03ab3e52220e6cf1b0df68309301759d78635098f2bf2",
+      "sha256": "f7913a4edd7aabf42519e126d996d95dcc3e983b1cbe801145f323c48a0e933c",
+      "git_sha": "b189ee3b72987d9c223a83c9e7c80083ecf447cf",
+      "bytes": 134534,
+      "repository_path": "router-switch/hpe/20261213_hpe/6797e588b37c68d10a52b242_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "ec39701f7f85d5f6379792fc",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl171a.webp",
+      "source_sha256": "84a1363a5227b7a231c414e85f52a46087dc57e1698f2241ff5a918531ec90c9",
+      "sha256": "377c8fa3fc71c863e100328f1b8be57fde016208575804d2adbb614238b1b088",
+      "git_sha": "e5f97ca412de07e5db0e173510d0553023abe2a1",
+      "bytes": 83324,
+      "repository_path": "router-switch/hpe/20261213_hpe/ec39701f7f85d5f6379792fc_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "8045268f7dad44f0438d3007",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-j9780a-45-degree.webp",
+      "source_sha256": "cb7007b7accc000c5e614689d59c7e7dcf7361c013742d7e4486b373681689aa",
+      "sha256": "437ea10c34f822805ad58c1a3337eeef16ce302b321d742273b44bddf597c0a3",
+      "git_sha": "fd666ee826573433efbb40ace2870432887206ee",
+      "bytes": 86093,
+      "repository_path": "router-switch/hpe/20261213_hpe/8045268f7dad44f0438d3007_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "5853315b88ac7c78b3d37a47",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-j9782a-45-degree.webp",
+      "source_sha256": "d5e5e27cada3d7e5761f5337026edac09e9bbe75b8b4303138c72d184f8f4375",
+      "sha256": "01b15f9691b7cd9de5ac4bf1c980e2f94a14deb49c2d86953792de06ba03f77b",
+      "git_sha": "2fdddc0da5d613165a4870f44910552c58f4b5f5",
+      "bytes": 98282,
+      "repository_path": "router-switch/hpe/20261213_hpe/5853315b88ac7c78b3d37a47_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "c2ff291670d575cfaf6d1102",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-aruba-j9774a-front-1.webp",
+      "source_sha256": "233f9b4d1b9b71305acfe99d2765b18f3934827408f32787c42ddc4cc4544a4a",
+      "sha256": "87d029d7c154fd75236cd2bde0fe7acd3330a58b69ca315f291682ee75a20e62",
+      "git_sha": "c8fe4a2346b1c6befba19310d96f4ebc423e66c7",
+      "bytes": 90031,
+      "repository_path": "router-switch/hpe/20261213_hpe/c2ff291670d575cfaf6d1102_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "529124ff591e0d405774cc15",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl170a.webp",
+      "source_sha256": "9a07c0d1681699b458f0b454e34fc2291d0918dd6fee41b77271202f07f50b26",
+      "sha256": "cf82e2135e520287d53de7c6486a030e780d63e3edce1d74d2d3d40e80085704",
+      "git_sha": "9ead51f94e3ae095aeadcb20fa7895ce9562cb17",
+      "bytes": 61471,
+      "repository_path": "router-switch/hpe/20261213_hpe/529124ff591e0d405774cc15_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "42750b7eb543b095691f1826",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-aruba-switch-jl684a.webp",
+      "source_sha256": "6865b1c82d9f162a3cd4cf274106e83246fe222288855fe72396ee2ca75ac888",
+      "sha256": "dfba55b51a1672af21ddaf446858d9c22b0d5dbff3b08061dc0c184e377cc5c7",
+      "git_sha": "74de9e2281e12ef4d2b9cd586797a9d970f57b2a",
+      "bytes": 65839,
+      "repository_path": "router-switch/hpe/20261213_hpe/42750b7eb543b095691f1826_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "d38c6574ed438d3469f63421",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl259a-front.webp",
+      "source_sha256": "6977f9eaec57874b12825b0788abe01ba9b08bb65766754af0e98cb7b0173e25",
+      "sha256": "0445b9a846cf5282d611bbf5ba1d65fb7c77d3ee62372d4f0f96268d9399c5a1",
+      "git_sha": "6ddbbdbc961cb2a5b51739491838746cb60da9e9",
+      "bytes": 77852,
+      "repository_path": "router-switch/hpe/20261213_hpe/d38c6574ed438d3469f63421_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "5c338d1e6e93e7f74b49b4eb",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-aruba-switch-jl686a.webp",
+      "source_sha256": "d7cfcf16244d2f9f7d85bb3f053c4f839180cc654576772c8ee27c5a8c3c1ed5",
+      "sha256": "7d3f5e7c6801ad4558076c5f27496a916f880d179ebe7bebd8626bcee8586579",
+      "git_sha": "21d22428c76b66665f4b26d9435e2bb2e188cd8d",
+      "bytes": 103760,
+      "repository_path": "router-switch/hpe/20261213_hpe/5c338d1e6e93e7f74b49b4eb_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "99797f11232a2cb4361c452f",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-j9776a-front.webp",
+      "source_sha256": "1bcd35fb3852e37998dbd8cbb81978a1476248606862cd40887a1b9d8bd23235",
+      "sha256": "6fcf67eac7512586eb6dd26d07653ebd536057f4e07452f6bbbe5d8e6f94be68",
+      "git_sha": "07d8c8a9cb7eb7a80c8bda9918bd18dfa36819c8",
+      "bytes": 71910,
+      "repository_path": "router-switch/hpe/20261213_hpe/99797f11232a2cb4361c452f_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "c7cb83a3c1f5ef3a26a9a956",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl260a-front.webp",
+      "source_sha256": "fb4c98901b01bc1bcb4d5dfd9b3063703b279bc12bdc19f3a45e93d47c2e235c",
+      "sha256": "0248627f39a20ff35ea3969b0658417c874ed73e621b9089fe55001c36ec3177",
+      "git_sha": "cf9fa53181426abc0a81bedd99e35791e8f2285a",
+      "bytes": 88230,
+      "repository_path": "router-switch/hpe/20261213_hpe/c7cb83a3c1f5ef3a26a9a956_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "17f96ba6c7392bccfbeb4dbd",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-j9984a-45-degree.webp",
+      "source_sha256": "39baef429aa5536eab73a68bb58318e68452efc5c4b6a44e5a8999afeea9d669",
+      "sha256": "b4e5cef9301e97d9c43b4e5f1afce277b75f78a06e97b4f66c56d924e7219dc5",
+      "git_sha": "e4d9748b7e3365f29846a04d1715b043809588d8",
+      "bytes": 105571,
+      "repository_path": "router-switch/hpe/20261213_hpe/17f96ba6c7392bccfbeb4dbd_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "411cc3e54243ecddb4c11c76",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jg960a-front.webp",
+      "source_sha256": "37effec1f7acd0cb40a403c4caede37fdfa13d0ee58536f0c5f2d19c09a02637",
+      "sha256": "49be39a1eb4331c805e96fe3e326bc494a39c73bf34e2e4fefdb9c5a9617ed76",
+      "git_sha": "9cabd6cbaa79764e562b8290b7f4071c6acd54c4",
+      "bytes": 75173,
+      "repository_path": "router-switch/hpe/20261213_hpe/411cc3e54243ecddb4c11c76_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "04bb208535997b9e25f42b86",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-j9624a-45-degree.webp",
+      "source_sha256": "b74548f06d1105b84839492a1829a8abe5b11ea3c3f84736369e45f5d025c20f",
+      "sha256": "83cfb7f180c7125287d3928fbfd9cf6ee847c66c2817ebf41b06ec30990343d2",
+      "git_sha": "5bd15e8c7911f83f4733baa0b4629ac858927825",
+      "bytes": 79296,
+      "repository_path": "router-switch/hpe/20261213_hpe/04bb208535997b9e25f42b86_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "593305f249634b4f6feacf76",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/r/8/r8n88a.webp",
+      "source_sha256": "05056bb1829d588a540c7488941c7966359ec177577d82acf323844472c31855",
+      "sha256": "6def484e56b530c1f5c72102639cf3ae1c8304f6d2ae3897a62f4f9a05e659ad",
+      "git_sha": "adc6b7545c77169ed4eff4872ef5ea5e45b2a496",
+      "bytes": 71789,
+      "repository_path": "router-switch/hpe/20261213_hpe/593305f249634b4f6feacf76_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "596d5607d681f6cfbd6aa956",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl070a.webp",
+      "source_sha256": "bf504623bf7d0275a25c6a52601729781e5f84bb634670cfe1e693bd6ba425ca",
+      "sha256": "64feceee8bf1a891c0359538e620b84dbf1c1a013a00a1e3b530fd9babdaefe3",
+      "git_sha": "efb92f5e7e9bcc310713f4374ecc3c60ad6df52d",
+      "bytes": 97677,
+      "repository_path": "router-switch/hpe/20261213_hpe/596d5607d681f6cfbd6aa956_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "e08d21ec54fdd958090feb24",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/a/r/aruba-r8r50a.webp",
+      "source_sha256": "b09d26666658056cd78983180d141a3fe2ff60c8ba60cb7bcc0a00b3b1f12521",
+      "sha256": "b1c777adedf6596fa2442799af8598c7ab5c105d7ea42d9b1c55f5d3581c8260",
+      "git_sha": "4168d7966cb7c6eed082dcbfcfc62b5cf61e871b",
+      "bytes": 85432,
+      "repository_path": "router-switch/hpe/20261213_hpe/e08d21ec54fdd958090feb24_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "a6e4cb2a8d78e84ad8ca1373",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-j9779a-45-degree.webp",
+      "source_sha256": "6eacfcb15c826b6cc10eacd6b5b78ff8d3f38f706a2b343f6a00158c2b6a5d66",
+      "sha256": "06da64a73f9108a2cf3e29284433e4cb6949354c7761e7c745a4ff8dd1bf7c3d",
+      "git_sha": "d4a5711383f41d737ca0b4be1226f6b16b122a6f",
+      "bytes": 86118,
+      "repository_path": "router-switch/hpe/20261213_hpe/a6e4cb2a8d78e84ad8ca1373_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "cbc4f4a3ee364cd2d04eac38",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl385a_1.webp",
+      "source_sha256": "f5ab97e3536476d4f7cb866136e58a4e7f8baaa7c3372792d200e0768f4be300",
+      "sha256": "ac209e969d763f12d8834998e64d0e3010cb2629c54d10a63c11535838aafac3",
+      "git_sha": "1efefda1cf1a5f479b40961d777bb6cffbe89ae0",
+      "bytes": 64686,
+      "repository_path": "router-switch/hpe/20261213_hpe/cbc4f4a3ee364cd2d04eac38_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "35203ed60f5909a70866e690",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-j9562a-45-degree.webp",
+      "source_sha256": "6657ceac1e239860d6809579a40d4bec07f5e062951f2227e9dff8e14b8a1f99",
+      "sha256": "4c0cee9edc4b8004ad8b8bd55d1327d4bea6707ef4c2f08b92e16d1e36674cb9",
+      "git_sha": "6b90cd32ee9aa330e36215491491d369d585eeeb",
+      "bytes": 112176,
+      "repository_path": "router-switch/hpe/20261213_hpe/35203ed60f5909a70866e690_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "feb6010aafc44c450abbe4e5",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl253a-45-degree.webp",
+      "source_sha256": "cdd44689c37c99723e844ffae3222b6c5c3aaf7262580510e626d043ad7619e6",
+      "sha256": "dd15bf935a2aae8dbe8a3bbc7ae1731d00ba697ca9c831c71b75cf863300c016",
+      "git_sha": "6002729c2dbd7dad39d87fe302060e8de514bfaa",
+      "bytes": 67904,
+      "repository_path": "router-switch/hpe/20261213_hpe/feb6010aafc44c450abbe4e5_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "10e4b292cdb990ebd60e2131",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-jl384a_1.webp",
+      "source_sha256": "50758cb15d68709f7304b103e263ab0c43770c637a65805668fc0cf4642621c8",
+      "sha256": "394cd1569eb24547106d35887a4b867ad2a2d1a68b8916319d94622db47e6c12",
+      "git_sha": "f5ea3f826579eb96c95af903af5393ae5ae41810",
+      "bytes": 72454,
+      "repository_path": "router-switch/hpe/20261213_hpe/10e4b292cdb990ebd60e2131_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "a5cd3e7632f32fab813de126",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-aruba-switch-jl685a.webp",
+      "source_sha256": "d7cfcf16244d2f9f7d85bb3f053c4f839180cc654576772c8ee27c5a8c3c1ed5",
+      "sha256": "7d3f5e7c6801ad4558076c5f27496a916f880d179ebe7bebd8626bcee8586579",
+      "git_sha": "21d22428c76b66665f4b26d9435e2bb2e188cd8d",
+      "bytes": 103760,
+      "repository_path": "router-switch/hpe/20261213_hpe/a5cd3e7632f32fab813de126_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "6f1b344c8a690f6966b12e52",
+      "source_url": "https://media.router-switch.com/media/mf_webp/jpg/media/catalog/product/cache/e314645ec1c2b12980a7d398d456075b/h/p/hpe-j9981a-front.webp",
+      "source_sha256": "a44a8be8722149e09731256a4ac7afe6d4325a1a01ed75f8152f8cb71fd8a6c9",
+      "sha256": "861903430833d1e1c71ba6ff34e63f12a211e52f71e6b6cc89d3f628661c0c29",
+      "git_sha": "814eb585dc042966d2a9dbe7375bdcab89b0b3c1",
+      "bytes": 113786,
+      "repository_path": "router-switch/hpe/20261213_hpe/6f1b344c8a690f6966b12e52_1254.jpg",
+      "source_size": [
+        800,
+        800
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        1254
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "key": "2f87d077cff04cda0cf6d887",
+      "source_url": "https://support.hpe.com/hpesc/public/api/document/a00029141enw#page=2&embedded-image=8320",
+      "source_sha256": "753f018d29d1c2fd6cd3b6114d991e22ae977356758fecdaad114da8b403d2f1",
+      "sha256": "114f3b2a39c2986532fb16c116029b5f2ee27f1b2b73c35094f5c59f3b5d3ebd",
+      "git_sha": "ff6d3da46f9de6a0bcb65f1a861e43f285e5b6a0",
+      "bytes": 144695,
+      "repository_path": "router-switch/hpe/20261213_hpe/2f87d077cff04cda0cf6d887_1254.jpg",
+      "source_size": [
+        1599,
+        609
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        478
+      ],
+      "offset": [
+        0,
+        388
+      ]
+    },
+    {
+      "key": "1106bd468ab0694bd0058848",
+      "source_url": "https://support.hpe.com/hpesc/public/api/document/a50004291enw#page=2&embedded-image=9300",
+      "source_sha256": "1d25bfdf2e265ff553d769722c8bec587eee87e1dee91b37719b5d295b9e30f8",
+      "sha256": "9c9ff89e5dd073e0713b756f90f6018d497cf77535351ffb975fc9ce02a32dec",
+      "git_sha": "8b34658f8ca3a98e5ab7ca9455f6a42de0755ff9",
+      "bytes": 127383,
+      "repository_path": "router-switch/hpe/20261213_hpe/1106bd468ab0694bd0058848_1254.jpg",
+      "source_size": [
+        1348,
+        256
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        238
+      ],
+      "offset": [
+        0,
+        508
+      ]
+    },
+    {
+      "key": "1d02b8acc483dac1a2cf918d",
+      "source_url": "https://cdn11.bigcommerce.com/s-2nd68nduz7/images/stencil/1280x1280/products/5361/2473/JL480A__77261.1752593495.jpg?c=1",
+      "source_sha256": "b0e958cf041d8b252fef962859efb327badd7e9f0f9a04bd20bbcd93b5670dec",
+      "sha256": "a3924ecc3dcc005be1c309c09b6269fcd0023619ceb3f5d6f90e420e186cb0f8",
+      "git_sha": "995f068fe9b3bb08f51e4b817e7bba516eea5897",
+      "bytes": 62395,
+      "repository_path": "router-switch/hpe/20261213_hpe/1d02b8acc483dac1a2cf918d_1254.jpg",
+      "source_size": [
+        500,
+        300
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "content_size": [
+        1254,
+        752
+      ],
+      "offset": [
+        0,
+        251
+      ]
+    }
+  ]
+}
